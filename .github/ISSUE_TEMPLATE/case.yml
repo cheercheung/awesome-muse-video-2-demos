@@ -1,0 +1,30 @@
+name: Suggest a case
+description: Suggest a public Muse Video 2 example with a traceable source
+title: "[Case] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original public post URL
+    validations:
+      required: true
+  - type: input
+    id: account
+    attributes:
+      label: Posting account and date
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What can readers check in the result?
+      description: Describe the role of Muse Video 2, other tools, references, editing and prompt evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Credit and permissions
+      description: Identify the creator and any public permissions, restrictions or sponsorship. Omit private details.
+    validations:
+      required: true

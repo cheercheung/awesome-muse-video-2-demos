@@ -1,0 +1,57 @@
+{
+  "namespace": {
+    "heading_prefix": "Case",
+    "anchor_prefix": "case",
+    "numbering_order": "document",
+    "menu_policy": "video-gallery",
+    "category_anchors": [
+      "category-compare",
+      "category-workflow",
+      "category-edit",
+      "category-act",
+      "category-ads",
+      "category-style",
+      "category-move",
+      "category-music",
+      "category-anim",
+      "category-story"
+    ],
+    "localized_heading_prefixes": {
+      "README_es.md": "Caso",
+      "README_pt.md": "Caso",
+      "README_ja.md": "ケース",
+      "README_ko.md": "사례",
+      "README_de.md": "Fall",
+      "README_fr.md": "Cas",
+      "README_tr.md": "Örnek",
+      "README_zh-TW.md": "案例",
+      "README_zh-CN.md": "案例",
+      "README_ru.md": "Пример"
+    }
+  },
+  "requirements": {
+    "allowed_types": [
+      "Demo",
+      "Tutorial",
+      "Evaluation",
+      "Integration",
+      "Benchmark",
+      "Limit"
+    ]
+  },
+  "structured_data": {
+    "path": "data/use-cases.json",
+    "items_key": "items"
+  },
+  "presentation": {
+    "menu_layout": "video-gallery",
+    "menu_title_policy": "exact-heading-title",
+    "show_case_notes": true,
+    "show_type_labels": true,
+    "show_quick_start": true,
+    "show_promotion": false,
+    "banner_policy": "shared-r2",
+    "banner_link": "https://evolink.ai/muse-video-2?utm_source=github&utm_medium=banner&utm_campaign=awesome-muse-video-2-demos&utm_content=readme_banner",
+    "banner_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cover-b5136e125452af2125fe.png"
+  }
+}
