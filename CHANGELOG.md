@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-20
+
+Browse all 849 examples by 12 uses across all 11 languages. The [case index](docs/browse-en.md) lists 10 techniques, 30 model comparisons and 45 complete prompts. Case numbers and media links are unchanged.
+
 ## 2026-12-19
 
 The first edition of [Muse Video 2 Demos](README.md) brings together 849 examples in 11 languages. Try [a camera move](usecases/284.md), [the same image in two models](usecases/008.md) or [four readings of one audition line](usecases/110.md).

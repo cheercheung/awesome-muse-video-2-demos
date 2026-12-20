@@ -1,5 +1,9 @@
 # Case updates
 
+## 2026-12-20
+
+Browse all 849 examples by 12 uses across all 11 languages. The [case index](browse-en.md) lists 10 techniques, 30 model comparisons and 45 complete prompts. Case numbers and media links are unchanged.
+
 ## 2026-12-19
 
 Published the first selection of 849 Muse Video 2 examples from 870 posts. The gallery credits 515 primary accounts and has ten categories. All 849 detail pages are available in English, Spanish, Portuguese, Japanese, Korean, German, French, Turkish, Traditional Chinese, Simplified Chinese and Russian.

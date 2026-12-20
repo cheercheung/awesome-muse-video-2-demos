@@ -31,7 +31,7 @@ LABELS = {
 }
 CSV_KEYS = (
     "public_number id category title author_handle source_url date type comparison takeaway "
-    "body_notes content_file gallery_preview_url videos image_urls source_urls prompt_source prompt prompt_sha256"
+    "body_notes content_file gallery_preview_url videos image_urls source_urls prompt_source prompt prompt_sha256 tags"
 ).split()
 FENCE = chr(96) * 3
 LINK = re.compile(r'\]\(([^\s)]+)\)|(?:href|src)="([^"]+)"')
@@ -68,8 +68,8 @@ def check_data(data, layout, config):
     expect(layout["categories"] == categories == list(dict.fromkeys(c["category"] for c in cases)),
            "Incorrect category order")
     expect(cases and len(layout["cases"]) == len(cases), "Missing or extra layout entries")
-    expect([c["public_number"] for c in cases] == list(range(1, len(cases) + 1)), "Check case numbers")
-    expect(cases == sorted(cases, key=lambda c: categories.index(c["category"])), "Categories interleaved")
+    expect(sorted(c["public_number"] for c in cases) == list(range(1, len(cases) + 1)), "Check case numbers")
+    expect(cases == sorted(cases, key=lambda c: (categories.index(c["category"]), c["public_number"])), "Categories interleaved")
     for key in ("id", "title", "source_url", "content_file", "gallery_preview_url", "takeaway"):
         expect(len({c[key] for c in cases}) == len(cases), f"Duplicate {key}")
     with (ROOT / "data/use-cases.csv").open(newline="", encoding="utf-8") as stream:
@@ -101,7 +101,7 @@ def check_data(data, layout, config):
                    label + "incorrect source")
             sources.add(url)
         expect(c["content_file"] == f"usecases/{number:03d}.md", label + "invalid path")
-        expect(c["comparison"] is (c["category"] == "category-compare"), label + "comparison flag")
+        expect(c["comparison"] is (number in config["comparison_numbers"]), label + "comparison flag")
         prompt = c.get("prompt")
         digest = hashlib.sha256(prompt.encode()).hexdigest() if prompt else None
         expect(c.get("prompt_sha256") == digest and (prompt is None or prompt.strip()), label + "prompt digest")
@@ -213,15 +213,18 @@ def check_gallery(cases, layout, config, locale):
     landing = MODEL_URL + f"?utm_source=github&utm_medium=banner&utm_campaign={SLUG}&utm_content=readme_banner"
     action = MODEL_URL + f"?utm_source=github&utm_medium=badge&utm_campaign={SLUG}&utm_content=model_try#playground"
     quick = MODEL_URL + f"?utm_source=github&utm_medium=quickstart&utm_campaign={SLUG}&utm_content=browser_try#playground"
-    target = MODEL_URL + "#playground"
+    for role in ("preview", "title"):
+        url = MODEL_URL + f"?utm_source=github&utm_medium=gallery&utm_campaign={SLUG}&utm_content=gallery_{role}#playground"
+        definitions = re.findall(rf"^\[mv-{role}\]: (.*)$", text, re.M)
+        expect(definitions == [url], f"{rel} incorrect gallery UTM for {role}")
     expect(menu.count("<details>") == 1 and menu.count("</details>") == 1 and
            menu.count("<summary>") == 1 and "<details open" not in text, f"{rel} invalid menu")
     expect(config["presentation"]["banner_policy"] == "shared-r2" and
            f"]({quick})" in first and first.count('width="760"') == 1, f"{rel} header and quick start")
     expect(config["presentation"]["banner_link"] == landing and banner.startswith(MEDIA + "cover-") and
            f'<a href="{html.escape(landing)}"><img src="{banner}"' in first and f"]({action})" in first and
-           text.count("https://evolink.ai/") == 3 + 2 * len(cases), f"{rel} incorrect cover or destination")
-    creators = {c["author_url"]: c["author_handle"] for c in cases}
+           text.count("https://evolink.ai/") == 5, f"{rel} incorrect cover or destination")
+    creators = {c["author_url"]: c["author_handle"] for c in sorted(cases, key=lambda c: c["public_number"])}
     credit = ", ".join(f"[@{name}]({url})" for url, name in creators.items())
     expect(credit in text.partition('<a id="acknowledge"></a>')[2] and text.count(credit) == 1,
            f"{rel} missing, repeated or reordered credits")
@@ -231,6 +234,27 @@ def check_gallery(cases, layout, config, locale):
            f"{rel} case anchors out of order")
     groups = re.findall(r'<a id="(category-[a-z-]+)"></a>\s+## ([^\n]+)\s+<table>(.*?)</table>', text, re.S)
     expect([g[0] for g in groups] == layout["categories"], f"{rel} missing or reordered categories")
+    index_path = f"docs/browse-{locale}.md"
+    index = read(index_path)
+    techniques = list(config["techniques"])
+    expect(len(groups) == 12 and len(techniques) == 10, f"{rel} taxonomy size")
+    for case in cases:
+        expect(case["tags"] == [t for t in techniques if t in case["tags"]], f"{rel} invalid tags")
+    sets = {"tag-" + t: [c for c in cases if t in c["tags"]] for t in techniques}
+    sets["comparisons"] = [c for c in cases if c["comparison"]]
+    sets["prompts"] = [c for c in cases if c.get("prompt")]
+    sets["untagged"] = [c for c in cases if not c["tags"]]
+    sections = re.split(r'<a id="([a-z-]+)"></a>', index)
+    expect(sections[1::2] == list(sets), f"{index_path} section order")
+    for key, body in zip(sections[1::2], sections[2::2]):
+        members = sorted(sets[key], key=lambda c: c["public_number"])
+        entries = [f'- [{c["public_number"]} · {html.unescape(check_detail(c, locale))}](../{detail(c, locale)})'
+                   for c in members]
+        expect([v for v in body.splitlines() if v.startswith("- ")] == entries,
+               f"{index_path} incorrect entries for {key}")
+        expect(f"](#{key}) ({len(entries)})" in sections[0], f"{index_path} count for {key}")
+    for suffix in ("", "#comparisons", "#prompts"):
+        expect(f"]({index_path}{suffix})" in first, f"{rel} missing index link {suffix}")
     for category, heading, table in groups:
         subset = [c for c in cases if c["category"] == category]
         link = f"- [{heading}](#{category}) ({len(subset)})"
@@ -245,10 +269,10 @@ def check_gallery(cases, layout, config, locale):
             path = detail(c, locale)
             case_id = f'case-{c["public_number"]}'
             urls = re.findall(r'href="([^"]+)"', cell)
-            expect(urls == [target, target, c["author_url"], path] and
-                   f'<a id="{case_id}"></a>' in cell and f'<b>{title}</b>' in cell and
+            expect(urls == [c["author_url"], path] and
+                   f'<a id="{case_id}"></a>' in cell and f'[<b>{title}</b>][mv-title]' in cell.replace('&#8203;', '') and
                    f'<sub>@{c["author_handle"]}</sub>' in cell, f"{rel} {case_id} credit, title or link differs")
-            image = f'<a href="{target}"><img src="{c["gallery_preview_url"]}" alt="№ {c["public_number"]}" width="100%"></a>'
+            image = f'[<img src="{c["gallery_preview_url"]}" alt="№ {c["public_number"]}" width="100%">][mv-preview]'
             expect(image in cell and cell.count("<img ") == 1, f"{rel} {case_id} wrong preview or target")
 
 

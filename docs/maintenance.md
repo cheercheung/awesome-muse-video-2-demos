@@ -4,6 +4,10 @@
 
 This edition records a single collection made on 19 December 2026. The [case records](../data/use-cases.json) hold posting accounts, stable source identities, dates, English text and media URLs. The [gallery map](../data/content-layout.json) connects the records to cards. The [configuration](../data/usecase-update-config.json) lists categories and accepted types. Keep drafts, research exports, credentials, local copies of media and review logs outside Git.
 
+## Finding examples
+
+Each example has one primary use. Keep the original number and sort numerically within each section. Add any supported technique tags to the JSON and CSV records. Leave the list empty when no technique fits. Update the [case index](browse-en.md) in each language, including entries for comparisons and full prompts.
+
 ## Case format
 
 Keep the case number and source ID stable. The linked heading credits the post and its account. The next link returns to the same card in the reader’s language. Follow it with a short viewing cue in bold, a source note, a type and a UTC date. Include the approved attachments and any related sources. Preserve the full original prompt between plain code fences where the source supplies it. Identify transcriptions next to the original image.
