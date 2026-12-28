@@ -33,6 +33,7 @@
 [Muse Video 2’yi tarayıcınızda deneyin](https://evolink.ai/muse-video-2?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-muse-video-2-demos&utm_content=browser_try#playground) · [Kaynak dizinine göz atın](data/use-cases.md) · [CSV dosyasını indirin](data/use-cases.csv)
 
 <a id="category-compare"></a>
+## 🎞️ Sahneye göre göz atın
 
 [Tekniğe göre göz at (10)](docs/browse-tr.md) · [Model karşılaştırmaları (32)](docs/browse-tr.md#comparisons) · [Tam istemler (48)](docs/browse-tr.md#prompts)
 

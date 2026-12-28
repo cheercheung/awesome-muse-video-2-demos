@@ -33,6 +33,7 @@
 [브라우저에서 Muse Video 2 체험하기](https://evolink.ai/muse-video-2?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-muse-video-2-demos&utm_content=browser_try#playground) · [출처 목록 보기](data/use-cases.md) · [CSV 다운로드](data/use-cases.csv)
 
 <a id="category-compare"></a>
+## 🎞️ 장면별 갤러리
 
 [표현 기법별로 보기 (10)](docs/browse-ko.md) · [모델 비교 (32)](docs/browse-ko.md#comparisons) · [프롬프트 전문 (48)](docs/browse-ko.md#prompts)
 

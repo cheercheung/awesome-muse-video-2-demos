@@ -33,6 +33,7 @@
 [在瀏覽器試用 Muse Video 2](https://evolink.ai/muse-video-2?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-muse-video-2-demos&utm_content=browser_try#playground) · [瀏覽來源索引](data/use-cases.md) · [下載 CSV](data/use-cases.csv)
 
 <a id="category-compare"></a>
+## 🎞️ 依應用情境瀏覽
 
 [依創作手法瀏覽 (10)](docs/browse-zh-TW.md) · [模型比較 (32)](docs/browse-zh-TW.md#comparisons) · [完整提示詞 (48)](docs/browse-zh-TW.md#prompts)
 

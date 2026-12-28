@@ -33,6 +33,7 @@
 [ブラウザで Muse Video 2 を試す](https://evolink.ai/muse-video-2?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-muse-video-2-demos&utm_content=browser_try#playground) · [出典一覧を見る](data/use-cases.md) · [CSVをダウンロード](data/use-cases.csv)
 
 <a id="category-compare"></a>
+## 🎞️ シーン別ギャラリー
 
 [表現技法から探す (10)](docs/browse-ja.md) · [モデル比較 (32)](docs/browse-ja.md#comparisons) · [プロンプト全文 (48)](docs/browse-ja.md#prompts)
 

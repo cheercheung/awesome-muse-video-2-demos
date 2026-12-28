@@ -33,6 +33,7 @@
 [在浏览器中试用 Muse Video 2](https://evolink.ai/muse-video-2?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-muse-video-2-demos&utm_content=browser_try#playground) · [查看来源索引](data/use-cases.md) · [下载 CSV](data/use-cases.csv)
 
 <a id="category-compare"></a>
+## 🎞️ 按应用场景浏览
 
 [玩法标签 (10)](docs/browse-zh-CN.md) · [模型对比 (32)](docs/browse-zh-CN.md#comparisons) · [完整提示词 (48)](docs/browse-zh-CN.md#prompts)
 

@@ -33,6 +33,7 @@
 [Muse Video 2 im Browser ausprobieren](https://evolink.ai/muse-video-2?utm_source=github&utm_medium=quickstart&utm_campaign=awesome-muse-video-2-demos&utm_content=browser_try#playground) · [Quellenverzeichnis ansehen](data/use-cases.md) · [CSV herunterladen](data/use-cases.csv)
 
 <a id="category-compare"></a>
+## 🎞️ Nach Szene stöbern
 
 [Nach Technik stöbern (10)](docs/browse-de.md) · [Modellvergleiche (32)](docs/browse-de.md#comparisons) · [Vollständige Prompts (48)](docs/browse-de.md#prompts)
 
