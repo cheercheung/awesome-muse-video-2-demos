@@ -4,23 +4,23 @@
 
 Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes décrivant les techniques employées. Cliquez sur le titre pour voir les détails.
 
-- [Avatars qui parlent face caméra](#tag-talking-avatar) (54)
-- [Jeu d’acteur](#tag-acting) (112)
-- [Conversations à plusieurs](#tag-dialogue) (62)
+- [Avatars qui parlent face caméra](#tag-talking-avatar) (55)
+- [Jeu d’acteur](#tag-acting) (123)
+- [Conversations à plusieurs](#tag-dialogue) (68)
 - [Continuité narrative](#tag-serial) (154)
-- [Scènes d’action](#tag-action) (125)
-- [Personnification](#tag-personification) (60)
+- [Scènes d’action](#tag-action) (129)
+- [Personnification](#tag-personification) (68)
 - [BD animées](#tag-comics) (15)
 - [Recréation de vidéos](#tag-recreation) (10)
-- [Transformation de vidéos](#tag-remix) (13)
+- [Transformation de vidéos](#tag-remix) (15)
 - [Montage au rythme de la musique](#tag-beat-sync) (10)
-- [Comparatifs de modèles](#comparisons) (30)
-- [Consignes de génération complètes](#prompts) (45)
-- [Sans étiquette](#untagged) (355)
+- [Comparatifs de modèles](#comparisons) (32)
+- [Consignes de génération complètes](#prompts) (48)
+- [Sans étiquette](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Avatars qui parlent face caméra (54)
+## Avatars qui parlent face caméra (55)
 
 - [5 · Trois versions d’un selfie en marchant](../usecases/fr/005.md)
 - [12 · Un texte de selfie, deux interprétations](../usecases/fr/012.md)
@@ -76,12 +76,13 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [273 · Essai du Walkman à Londres en 1983](../usecases/fr/273.md)
 - [285 · Un reportage de rue interrompu](../usecases/fr/285.md)
 - [602 · Une critique de pizza près du four](../usecases/fr/602.md)
+- [862 · Des soins du visage devant le téléphone](../usecases/fr/862.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-acting"></a>
 
-## Jeu d’acteur (112)
+## Jeu d’acteur (123)
 
 - [12 · Un texte de selfie, deux interprétations](../usecases/fr/012.md)
 - [13 · Une conversation sur le canapé](../usecases/fr/013.md)
@@ -195,12 +196,23 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [844 · Une grand-mère aux prises avec les revenants](../usecases/fr/844.md)
 - [845 · Un souvenir cassé à l’atelier](../usecases/fr/845.md)
 - [846 · Un pancake rencontre un ventilateur de plafond](../usecases/fr/846.md)
+- [852 · Un cadeau dans chaque main](../usecases/fr/852.md)
+- [854 · Des lunettes de soleil en boutique](../usecases/fr/854.md)
+- [856 · Une nouvelle retouche pour le monteur en peluche](../usecases/fr/856.md)
+- [857 · Des adieux au crépuscule en plan continu](../usecases/fr/857.md)
+- [858 · Six boucles à partir d’un dessin](../usecases/fr/858.md)
+- [859 · Portrait au téléphone sur support fixe](../usecases/fr/859.md)
+- [864 · Quatre modèles entre combat et ascenseur](../usecases/fr/864.md)
+- [865 · Un appel au volant](../usecases/fr/865.md)
+- [867 · Un bonjour avec Jolly](../usecases/fr/867.md)
+- [870 · Le mauvais taxi sous la pluie](../usecases/fr/870.md)
+- [872 · Le voyage nocturne du clip I Ain’t Down](../usecases/fr/872.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Conversations à plusieurs (62)
+## Conversations à plusieurs (68)
 
 - [13 · Une conversation sur le canapé](../usecases/fr/013.md)
 - [50 · Deux chefs se disputent à propos des oignons](../usecases/fr/050.md)
@@ -264,6 +276,12 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [815 · Un compositeur et un chien attendent le verdict](../usecases/fr/815.md)
 - [816 · Une conversation dans la salle des serveurs](../usecases/fr/816.md)
 - [826 · Une conversation avant le départ du train](../usecases/fr/826.md)
+- [857 · Des adieux au crépuscule en plan continu](../usecases/fr/857.md)
+- [861 · Une peluche aux rencontres express](../usecases/fr/861.md)
+- [865 · Un appel au volant](../usecases/fr/865.md)
+- [866 · Un appel multilingue dans le désert](../usecases/fr/866.md)
+- [868 · Dialogue, salto arrière et changement de tenue](../usecases/fr/868.md)
+- [874 · Dialogue en russe sur un court de tennis](../usecases/fr/874.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -430,7 +448,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="tag-action"></a>
 
-## Scènes d’action (125)
+## Scènes d’action (129)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [2 · Flammes au wok et escrime avec six modèles](../usecases/fr/002.md)
@@ -557,12 +575,16 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [825 · Une meute de chiens dans le couloir de l’école](../usecases/fr/825.md)
 - [834 · Franklin et Lincoln s’affrontent en cage](../usecases/fr/834.md)
 - [835 · Un vétéran affronte un félin sauvage géant](../usecases/fr/835.md)
+- [860 · Une peluche monte sur le ring](../usecases/fr/860.md)
+- [863 · Deux modèles filment la même course du soir](../usecases/fr/863.md)
+- [864 · Quatre modèles entre combat et ascenseur](../usecases/fr/864.md)
+- [868 · Dialogue, salto arrière et changement de tenue](../usecases/fr/868.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personnification (60)
+## Personnification (68)
 
 - [105 · Une mascotte quitte la conversation en glissant](../usecases/fr/105.md)
 - [127 · Une peluche ronde face au micro dans la rue](../usecases/fr/127.md)
@@ -624,6 +646,14 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [800 · Un robot ménager donne sa démission](../usecases/fr/800.md)
 - [833 · Une tortue s’évade sur un aspirateur robot](../usecases/fr/833.md)
 - [836 · Jour de lancement pour un chat et un chien](../usecases/fr/836.md)
+- [850 · Le traîneau de l’atelier de jouets](../usecases/fr/850.md)
+- [851 · Une chanson autour d’une tasse de thé](../usecases/fr/851.md)
+- [856 · Une nouvelle retouche pour le monteur en peluche](../usecases/fr/856.md)
+- [860 · Une peluche monte sur le ring](../usecases/fr/860.md)
+- [861 · Une peluche aux rencontres express](../usecases/fr/861.md)
+- [867 · Un bonjour avec Jolly](../usecases/fr/867.md)
+- [871 · Les coulisses du petit aventurier](../usecases/fr/871.md)
+- [873 · Jolly et l’oignon à table](../usecases/fr/873.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -668,7 +698,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="tag-remix"></a>
 
-## Transformation de vidéos (13)
+## Transformation de vidéos (15)
 
 - [46 · Changer la distribution d’une vidéo plan par plan](../usecases/fr/046.md)
 - [53 · D’une réplique à un autre visage](../usecases/fr/053.md)
@@ -683,6 +713,8 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [101 · Remplacer un personnage dans deux décors](../usecases/fr/101.md)
 - [109 · Une livraison à vélo après la tombée du jour](../usecases/fr/109.md)
 - [524 · Un personnage essaie des déguisements d’animaux](../usecases/fr/524.md)
+- [869 · Un chien géant sur le plateau](../usecases/fr/869.md)
+- [871 · Les coulisses du petit aventurier](../usecases/fr/871.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -705,7 +737,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="comparisons"></a>
 
-## Comparatifs de modèles (30)
+## Comparatifs de modèles (32)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [2 · Flammes au wok et escrime avec six modèles](../usecases/fr/002.md)
@@ -737,12 +769,14 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [28 · Deux westerns à la poursuite d’un train au départ](../usecases/fr/028.md)
 - [29 · Deux caméras-piétons au pied d’une pyramide](../usecases/fr/029.md)
 - [30 · Deux promenades avec une boisson glacée](../usecases/fr/030.md)
+- [863 · Deux modèles filment la même course du soir](../usecases/fr/863.md)
+- [864 · Quatre modèles entre combat et ascenseur](../usecases/fr/864.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="prompts"></a>
 
-## Consignes de génération complètes (45)
+## Consignes de génération complètes (48)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [37 · Six références de mode devant la tour Eiffel](../usecases/fr/037.md)
@@ -789,12 +823,15 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [684 · Un album de souvenirs pour deux](../usecases/fr/684.md)
 - [685 · Que fait l’assistant seul à la maison ?](../usecases/fr/685.md)
 - [686 · Une arrivée dans la Constantinople d’autrefois](../usecases/fr/686.md)
+- [857 · Des adieux au crépuscule en plan continu](../usecases/fr/857.md)
+- [858 · Six boucles à partir d’un dessin](../usecases/fr/858.md)
+- [859 · Portrait au téléphone sur support fixe](../usecases/fr/859.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="untagged"></a>
 
-## Sans étiquette (355)
+## Sans étiquette (357)
 
 - [3 · Un paysage à l’encre en deux longs plans](../usecases/fr/003.md)
 - [4 · Deux prises autour d’un gobelet rose](../usecases/fr/004.md)
@@ -1151,5 +1188,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [839 · Un visiteur dans la cabine voisine](../usecases/fr/839.md)
 - [842 · Une conversation au bord de la route en rallye](../usecases/fr/842.md)
 - [848 · Un rendez-vous interrompu par une chute](../usecases/fr/848.md)
+- [853 · Muse sur le toit](../usecases/fr/853.md)
+- [855 · Une mascotte au générique](../usecases/fr/855.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)

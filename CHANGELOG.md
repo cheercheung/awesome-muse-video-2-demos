@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-28
+
+The 12 scenes now open as separate GIF galleries in all 11 languages. Each detail page links back to its card. Cases 850–874 bring the collection to 874 examples, including [32 comparisons](docs/browse-en.md#comparisons) and [48 complete prompts](docs/browse-en.md#prompts).
+
 ## 2026-12-20
 
 Browse all 849 examples by 12 uses across all 11 languages. The [case index](docs/browse-en.md) lists 10 techniques, 30 model comparisons and 45 complete prompts. Case numbers and media links are unchanged.

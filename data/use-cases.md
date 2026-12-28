@@ -2,7 +2,7 @@
 
 [Video gallery](../README.md) · [CSV](use-cases.csv) · [JSON](use-cases.json)
 
-849 cases from 870 public posts. Select a title to see the example, or a post number to open its source.
+874 cases from 900 public posts. Select a title to see the example, or a post number to open its source.
 
 ## 🤳 UGC content
 
@@ -58,6 +58,9 @@
 | 341 | [A day out through a selfie camera](../usecases/341.md) | [@ZaraIrahh](https://x.com/ZaraIrahh) | 2026-12-17 | [1](https://x.com/ZaraIrahh/status/2133397895667732718) |
 | 367 | [Getting ready for a night in 1977](../usecases/367.md) | [@gelorria](https://x.com/gelorria) | 2026-12-17 | [1](https://x.com/gelorria/status/2133353489527099854) |
 | 602 | [A pizza review beside the oven](../usecases/602.md) | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) | 2026-12-17 | [1](https://x.com/CHIBIKURO_QnQ/status/2133460466999435314) |
+| 857 | [A sunset farewell in a single take](../usecases/857.md) | [@msjiaozhu](https://x.com/msjiaozhu) | 2026-12-20 | [1](https://x.com/msjiaozhu/status/2134502568089018453) · [2](https://x.com/msjiaozhu/status/2134502570999865361) |
+| 859 | [A portrait clip in a fixed phone frame](../usecases/859.md) | [@akxstcyy](https://x.com/akxstcyy) | 2026-12-19 | [1](https://x.com/akxstcyy/status/2134214504166924667) |
+| 862 | [A skincare routine at arm’s length](../usecases/862.md) | [@OriSilver](https://x.com/OriSilver) | 2026-12-20 | [1](https://x.com/OriSilver/status/2134499235877793929) |
 
 ## 🛍️ Product showcases
 
@@ -93,6 +96,8 @@
 | 270 | [White headphones on a city street](../usecases/270.md) | [@annepando](https://x.com/annepando) | 2026-12-17 | [1](https://x.com/annepando/status/2133351783905018130) |
 | 509 | [A cat and a whale in a showcase](../usecases/509.md) | [@karou2rikon](https://x.com/karou2rikon) | 2026-12-17 | [1](https://x.com/karou2rikon/status/2133407349725642872) |
 | 555 | [A bucket mascot makes a friend](../usecases/555.md) | [@FuzzbucketAI](https://x.com/FuzzbucketAI) | 2026-12-17 | [1](https://x.com/FuzzbucketAI/status/2133628978074169682) |
+| 855 | [A mascot walks into a title card](../usecases/855.md) | [@erena0220](https://x.com/erena0220) | 2026-12-21 | [1](https://x.com/erena0220/status/2134868578281357492) |
+| 866 | [A phone call across a desert language barrier](../usecases/866.md) | [@JooVoice](https://x.com/JooVoice) | 2026-12-20 | [1](https://x.com/JooVoice/status/2134687928576270430) · [2](https://x.com/thebowlboy/status/2134688691117539465) |
 
 ## 📱 Social shorts
 
@@ -236,6 +241,10 @@
 | 843 | [A road trip in thirty seconds](../usecases/843.md) | [@aresotik](https://x.com/aresotik) | 2026-12-16 | [1](https://x.com/aresotik/status/2133343433159057764) |
 | 846 | [A pancake meets a ceiling fan](../usecases/846.md) | [@zentalksai](https://x.com/zentalksai) | 2026-12-16 | [1](https://x.com/zentalksai/status/2133338183329050829) |
 | 849 | [A cat joins tax night](../usecases/849.md) | [@jdmarten](https://x.com/jdmarten) | 2026-12-16 | [1](https://x.com/jdmarten/status/2133335899744120940) |
+| 852 | [Two holiday gifts, one in each hand](../usecases/852.md) | [@EWoodswe75802](https://x.com/EWoodswe75802) | 2026-12-21 | [1](https://x.com/EWoodswe75802/status/2134883413811413446) |
+| 860 | [A plush challenger steps into the ring](../usecases/860.md) | [@Manto_ai](https://x.com/Manto_ai) | 2026-12-19 | [1](https://x.com/Manto_ai/status/2134276278115262501) |
+| 861 | [A plush guest at a speed dating show](../usecases/861.md) | [@Manto_ai](https://x.com/Manto_ai) | 2026-12-19 | [1](https://x.com/Manto_ai/status/2134275755572084770) |
+| 867 | [A morning wave with Jolly](../usecases/867.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-21 | [1](https://x.com/wagachanmini/status/2135159405109027046) |
 
 ## 🎬 Film and short drama
 
@@ -411,6 +420,8 @@
 | 844 | [A grandmother faces a haunting](../usecases/844.md) | [@monokern](https://x.com/monokern) | 2026-12-16 | [1](https://x.com/monokern/status/2133342325837574448) |
 | 845 | [A broken keepsake at the workshop](../usecases/845.md) | [@art_muse](https://x.com/art_muse) | 2026-12-16 | [1](https://x.com/art_muse/status/2133341368445817079) |
 | 847 | [A delivery rider starts at seventy-two](../usecases/847.md) | [@charlenehtz](https://x.com/charlenehtz) | 2026-12-16 | [1](https://x.com/charlenehtz/status/2133338076399243602) |
+| 865 | [A phone call from the driver’s seat](../usecases/865.md) | [@aziz4ai](https://x.com/aziz4ai) | 2026-12-20 | [1](https://x.com/aziz4ai/status/2134638981296111741) · [2](https://x.com/Saud_uq/status/2134727718679830804) |
+| 870 | [The wrong taxi on a rainy night](../usecases/870.md) | [@Distribea](https://x.com/Distribea) | 2026-12-21 | [1](https://x.com/Distribea/status/2135141397603000467) |
 
 ## 🎨 Animation and anime
 
@@ -627,6 +638,14 @@
 | 811 | [A submerged city wakes up](../usecases/811.md) | [@szounft](https://x.com/szounft) | 2026-12-17 | [1](https://x.com/szounft/status/2133367614412058972) |
 | 826 | [A conversation before the train leaves](../usecases/826.md) | [@MiaAI_lab](https://x.com/MiaAI_lab) | 2026-12-17 | [1](https://x.com/MiaAI_lab/status/2133360594610692106) |
 | 831 | [A father tries to save an old device](../usecases/831.md) | [@PUNPUNinuhime](https://x.com/PUNPUNinuhime) | 2026-12-17 | [1](https://x.com/PUNPUNinuhime/status/2133357704223789114) |
+| 850 | [A toy workshop takes flight](../usecases/850.md) | [@ikiware13](https://x.com/ikiware13) | 2026-12-21 | [1](https://x.com/ikiware13/status/2134899497377616073) |
+| 854 | [A sunglasses reveal in a clothing store](../usecases/854.md) | [@AIillust_studio](https://x.com/AIillust_studio) | 2026-12-21 | [1](https://x.com/AIillust_studio/status/2134868765259235717) |
+| 856 | [A plush editor gets another revision](../usecases/856.md) | [@yunojuno6](https://x.com/yunojuno6) | 2026-12-21 | [1](https://x.com/yunojuno6/status/2134859913293975775) |
+| 858 | [Six loops from one character drawing](../usecases/858.md) | [@MeatMETAc](https://x.com/MeatMETAc) | 2026-12-20 | [1](https://x.com/MeatMETAc/status/2134472889332089044) · [2](https://x.com/MeatMETAc/status/2134472892125429925) |
+| 869 | [A giant dog takes over the set](../usecases/869.md) | [@gogokazu](https://x.com/gogokazu) | 2026-12-21 | [1](https://x.com/gogokazu/status/2135152109733708033) |
+| 871 | [Outtakes from a tiny adventurer’s film](../usecases/871.md) | [@miho_07](https://x.com/miho_07) | 2026-12-21 | [1](https://x.com/miho_07/status/2135122752843772154) · [2](https://x.com/miho_07/status/2135367958000246955) |
+| 873 | [Jolly and an onion at the kitchen table](../usecases/873.md) | [@ikiware13](https://x.com/ikiware13) | 2026-12-21 | [1](https://x.com/ikiware13/status/2135103021529088376) |
+| 874 | [Russian dialogue on the tennis court](../usecases/874.md) | [@Scarab2000](https://x.com/Scarab2000) | 2026-12-21 | [1](https://x.com/Scarab2000/status/2135100712799604822) |
 
 ## 🎮 Game production
 
@@ -674,6 +693,8 @@
 | 496 | [A violinist stops a subway crowd](../usecases/496.md) | [@heyfredds](https://x.com/heyfredds) | 2026-12-16 | [1](https://x.com/heyfredds/status/2133347695469461667) |
 | 497 | [A robot dances onto the subway](../usecases/497.md) | [@marckessner](https://x.com/marckessner) | 2026-12-16 | [1](https://x.com/marckessner/status/2133346567239151719) |
 | 596 | [A fantasy duel at sunset](../usecases/596.md) | [@suji_pop](https://x.com/suji_pop) | 2026-12-17 | [1](https://x.com/suji_pop/status/2133482292286775577) |
+| 851 | [A kitchen song with a cup of tea](../usecases/851.md) | [@Jimmy_kkj](https://x.com/Jimmy_kkj) | 2026-12-21 | [1](https://x.com/Jimmy_kkj/status/2134897477522522499) |
+| 872 | [I Ain’t Down, a cinematic music video](../usecases/872.md) | [@ogzkblyhn](https://x.com/ogzkblyhn) | 2026-12-21 | [1](https://x.com/ogzkblyhn/status/2135113502771777741) |
 
 ## 🎙️ Interviews and news
 
@@ -716,6 +737,7 @@
 | 569 | [A little teacher opens a laptop](../usecases/569.md) | [@Mlyknj](https://x.com/Mlyknj) | 2026-12-17 | [1](https://x.com/Mlyknj/status/2133548133246206404) |
 | 581 | [A mascot clicks Follow](../usecases/581.md) | [@ItsRealAhmad_x](https://x.com/ItsRealAhmad_x) | 2026-12-17 | [1](https://x.com/ItsRealAhmad_x/status/2133524933347066317) |
 | 711 | [A guided walk around Tokyo Station](../usecases/711.md) | [@aonoshion](https://x.com/aonoshion) | 2026-12-18 | [1](https://x.com/aonoshion/status/2133800027806224555) |
+| 868 | [Dialogue, a backflip and a wardrobe change](../usecases/868.md) | [@ccb117117](https://x.com/ccb117117) | 2026-12-21 | [1](https://x.com/ccb117117/status/2135155097755631843) |
 
 ## 🏛️ Documentaries and historical reenactments
 
@@ -912,3 +934,6 @@
 | 839 | [A visitor in the next stall](../usecases/839.md) | [@anstapnever](https://x.com/anstapnever) | 2026-12-17 | [1](https://x.com/anstapnever/status/2133353469553889317) |
 | 842 | [A roadside conversation at a rally](../usecases/842.md) | [@vivistac](https://x.com/vivistac) | 2026-12-16 | [1](https://x.com/vivistac/status/2133347500925104575) |
 | 848 | [A date interrupted by a fall](../usecases/848.md) | [@brenzhills](https://x.com/brenzhills) | 2026-12-16 | [1](https://x.com/brenzhills/status/2133336441648251312) |
+| 853 | [A building sign spells out Muse](../usecases/853.md) | [@WonderCreators](https://x.com/WonderCreators) | 2026-12-21 | [1](https://x.com/WonderCreators/status/2134881636701581699) |
+| 863 | [Two models follow the same evening run](../usecases/863.md) | [@gianlucasrgnt](https://x.com/gianlucasrgnt) | 2026-12-19 | [1](https://x.com/gianlucasrgnt/status/2134334868129517668) |
+| 864 | [Four models take the fight and elevator tests](../usecases/864.md) | [@JSFILMZ0412](https://x.com/JSFILMZ0412) | 2026-12-19 | [1](https://x.com/JSFILMZ0412/status/2134429593792627180) |

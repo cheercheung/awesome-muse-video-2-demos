@@ -4,23 +4,23 @@
 
 Each example has one primary use and can have several technique tags. Select a title to open its case page.
 
-- [Talking avatars](#tag-talking-avatar) (54)
-- [Character acting](#tag-acting) (112)
-- [Group dialogue](#tag-dialogue) (62)
+- [Talking avatars](#tag-talking-avatar) (55)
+- [Character acting](#tag-acting) (123)
+- [Group dialogue](#tag-dialogue) (68)
 - [Continuous storytelling](#tag-serial) (154)
-- [Action choreography](#tag-action) (125)
-- [Personification](#tag-personification) (60)
+- [Action choreography](#tag-action) (129)
+- [Personification](#tag-personification) (68)
 - [Animated comics](#tag-comics) (15)
 - [Video recreation](#tag-recreation) (10)
-- [Video remixing](#tag-remix) (13)
+- [Video remixing](#tag-remix) (15)
 - [Editing to the beat](#tag-beat-sync) (10)
-- [Model comparisons](#comparisons) (30)
-- [Full prompts](#prompts) (45)
-- [No technique tag](#untagged) (355)
+- [Model comparisons](#comparisons) (32)
+- [Full prompts](#prompts) (48)
+- [No technique tag](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Talking avatars (54)
+## Talking avatars (55)
 
 - [5 · Three takes on a walking selfie](../usecases/005.md)
 - [12 · One selfie script, two deliveries](../usecases/012.md)
@@ -76,12 +76,13 @@ Each example has one primary use and can have several technique tags. Select a t
 - [273 · A Walkman review in 1983 London](../usecases/273.md)
 - [285 · An interruption during a street report](../usecases/285.md)
 - [602 · A pizza review beside the oven](../usecases/602.md)
+- [862 · A skincare routine at arm’s length](../usecases/862.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-acting"></a>
 
-## Character acting (112)
+## Character acting (123)
 
 - [12 · One selfie script, two deliveries](../usecases/012.md)
 - [13 · A conversation on the sofa](../usecases/013.md)
@@ -195,12 +196,23 @@ Each example has one primary use and can have several technique tags. Select a t
 - [844 · A grandmother faces a haunting](../usecases/844.md)
 - [845 · A broken keepsake at the workshop](../usecases/845.md)
 - [846 · A pancake meets a ceiling fan](../usecases/846.md)
+- [852 · Two holiday gifts, one in each hand](../usecases/852.md)
+- [854 · A sunglasses reveal in a clothing store](../usecases/854.md)
+- [856 · A plush editor gets another revision](../usecases/856.md)
+- [857 · A sunset farewell in a single take](../usecases/857.md)
+- [858 · Six loops from one character drawing](../usecases/858.md)
+- [859 · A portrait clip in a fixed phone frame](../usecases/859.md)
+- [864 · Four models take the fight and elevator tests](../usecases/864.md)
+- [865 · A phone call from the driver’s seat](../usecases/865.md)
+- [867 · A morning wave with Jolly](../usecases/867.md)
+- [870 · The wrong taxi on a rainy night](../usecases/870.md)
+- [872 · I Ain’t Down, a cinematic music video](../usecases/872.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Group dialogue (62)
+## Group dialogue (68)
 
 - [13 · A conversation on the sofa](../usecases/013.md)
 - [50 · Two chefs argue about onions](../usecases/050.md)
@@ -264,6 +276,12 @@ Each example has one primary use and can have several technique tags. Select a t
 - [815 · A composer and a dog await a verdict](../usecases/815.md)
 - [816 · A conversation in the server room](../usecases/816.md)
 - [826 · A conversation before the train leaves](../usecases/826.md)
+- [857 · A sunset farewell in a single take](../usecases/857.md)
+- [861 · A plush guest at a speed dating show](../usecases/861.md)
+- [865 · A phone call from the driver’s seat](../usecases/865.md)
+- [866 · A phone call across a desert language barrier](../usecases/866.md)
+- [868 · Dialogue, a backflip and a wardrobe change](../usecases/868.md)
+- [874 · Russian dialogue on the tennis court](../usecases/874.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -430,7 +448,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="tag-action"></a>
 
-## Action choreography (125)
+## Action choreography (129)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [2 · Wok fire and swordplay across six models](../usecases/002.md)
@@ -557,12 +575,16 @@ Each example has one primary use and can have several technique tags. Select a t
 - [825 · A pack of dogs in the school hallway](../usecases/825.md)
 - [834 · Franklin and Lincoln enter a cage match](../usecases/834.md)
 - [835 · A veteran confronts a giant wildcat](../usecases/835.md)
+- [860 · A plush challenger steps into the ring](../usecases/860.md)
+- [863 · Two models follow the same evening run](../usecases/863.md)
+- [864 · Four models take the fight and elevator tests](../usecases/864.md)
+- [868 · Dialogue, a backflip and a wardrobe change](../usecases/868.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personification (60)
+## Personification (68)
 
 - [105 · A mascot glides out of the conversation](../usecases/105.md)
 - [127 · A round plush faces a street microphone](../usecases/127.md)
@@ -624,6 +646,14 @@ Each example has one primary use and can have several technique tags. Select a t
 - [800 · A household robot hands in its notice](../usecases/800.md)
 - [833 · A tortoise escapes on a robot vacuum](../usecases/833.md)
 - [836 · Launch day for a cat and a dog](../usecases/836.md)
+- [850 · A toy workshop takes flight](../usecases/850.md)
+- [851 · A kitchen song with a cup of tea](../usecases/851.md)
+- [856 · A plush editor gets another revision](../usecases/856.md)
+- [860 · A plush challenger steps into the ring](../usecases/860.md)
+- [861 · A plush guest at a speed dating show](../usecases/861.md)
+- [867 · A morning wave with Jolly](../usecases/867.md)
+- [871 · Outtakes from a tiny adventurer’s film](../usecases/871.md)
+- [873 · Jolly and an onion at the kitchen table](../usecases/873.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -668,7 +698,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="tag-remix"></a>
 
-## Video remixing (13)
+## Video remixing (15)
 
 - [46 · Recasting a video one shot at a time](../usecases/046.md)
 - [53 · From a spoken line to a different face](../usecases/053.md)
@@ -683,6 +713,8 @@ Each example has one primary use and can have several technique tags. Select a t
 - [101 · Replacing a character across two settings](../usecases/101.md)
 - [109 · A bicycle delivery after dark](../usecases/109.md)
 - [524 · One character tries on animal costumes](../usecases/524.md)
+- [869 · A giant dog takes over the set](../usecases/869.md)
+- [871 · Outtakes from a tiny adventurer’s film](../usecases/871.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -705,7 +737,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="comparisons"></a>
 
-## Model comparisons (30)
+## Model comparisons (32)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [2 · Wok fire and swordplay across six models](../usecases/002.md)
@@ -737,12 +769,14 @@ Each example has one primary use and can have several technique tags. Select a t
 - [28 · Two Westerns chase a departing train](../usecases/028.md)
 - [29 · Two body cameras at a pyramid site](../usecases/029.md)
 - [30 · Two walks with an iced drink](../usecases/030.md)
+- [863 · Two models follow the same evening run](../usecases/863.md)
+- [864 · Four models take the fight and elevator tests](../usecases/864.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="prompts"></a>
 
-## Full prompts (45)
+## Full prompts (48)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [37 · Six fashion references in front of the Eiffel Tower](../usecases/037.md)
@@ -789,12 +823,15 @@ Each example has one primary use and can have several technique tags. Select a t
 - [684 · A memory album for two](../usecases/684.md)
 - [685 · What the assistant does home alone](../usecases/685.md)
 - [686 · An arrival in old Constantinople](../usecases/686.md)
+- [857 · A sunset farewell in a single take](../usecases/857.md)
+- [858 · Six loops from one character drawing](../usecases/858.md)
+- [859 · A portrait clip in a fixed phone frame](../usecases/859.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="untagged"></a>
 
-## No technique tag (355)
+## No technique tag (357)
 
 - [3 · An ink landscape in two long takes](../usecases/003.md)
 - [4 · Two takes on a pink tumbler](../usecases/004.md)
@@ -1151,5 +1188,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [839 · A visitor in the next stall](../usecases/839.md)
 - [842 · A roadside conversation at a rally](../usecases/842.md)
 - [848 · A date interrupted by a fall](../usecases/848.md)
+- [853 · A building sign spells out Muse](../usecases/853.md)
+- [855 · A mascot walks into a title card](../usecases/855.md)
 
 [↑ Back to gallery](../README.md#menu)

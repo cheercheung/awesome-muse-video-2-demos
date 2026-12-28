@@ -4,23 +4,23 @@
 
 Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que indicam as técnicas usadas. Clique no título para ver os detalhes.
 
-- [Avatares falando para a câmera](#tag-talking-avatar) (54)
-- [Interpretação de personagens](#tag-acting) (112)
-- [Diálogos em grupo](#tag-dialogue) (62)
+- [Avatares falando para a câmera](#tag-talking-avatar) (55)
+- [Interpretação de personagens](#tag-acting) (123)
+- [Diálogos em grupo](#tag-dialogue) (68)
 - [Continuidade narrativa](#tag-serial) (154)
-- [Cenas de ação](#tag-action) (125)
-- [Personificação](#tag-personification) (60)
+- [Cenas de ação](#tag-action) (129)
+- [Personificação](#tag-personification) (68)
 - [Quadrinhos animados](#tag-comics) (15)
 - [Recriação de vídeos](#tag-recreation) (10)
-- [Transformação de vídeos](#tag-remix) (13)
+- [Transformação de vídeos](#tag-remix) (15)
 - [Edição no ritmo da música](#tag-beat-sync) (10)
-- [Comparações entre modelos](#comparisons) (30)
-- [Instruções de geração completas](#prompts) (45)
-- [Sem etiquetas](#untagged) (355)
+- [Comparações entre modelos](#comparisons) (32)
+- [Instruções de geração completas](#prompts) (48)
+- [Sem etiquetas](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Avatares falando para a câmera (54)
+## Avatares falando para a câmera (55)
 
 - [5 · Três versões de uma selfie durante a caminhada](../usecases/pt/005.md)
 - [12 · Um roteiro de selfie, duas interpretações](../usecases/pt/012.md)
@@ -76,12 +76,13 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [273 · Uma análise do Walkman na Londres de 1983](../usecases/pt/273.md)
 - [285 · Uma interrupção durante uma reportagem de rua](../usecases/pt/285.md)
 - [602 · Uma avaliação de pizza ao lado do forno](../usecases/pt/602.md)
+- [862 · Cuidados com a pele diante do celular](../usecases/pt/862.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="tag-acting"></a>
 
-## Interpretação de personagens (112)
+## Interpretação de personagens (123)
 
 - [12 · Um roteiro de selfie, duas interpretações](../usecases/pt/012.md)
 - [13 · Uma conversa no sofá](../usecases/pt/013.md)
@@ -195,12 +196,23 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [844 · Uma avó enfrenta uma assombração](../usecases/pt/844.md)
 - [845 · Uma lembrança quebrada na oficina](../usecases/pt/845.md)
 - [846 · Uma panqueca encontra um ventilador de teto](../usecases/pt/846.md)
+- [852 · Um presente em cada mão](../usecases/pt/852.md)
+- [854 · Óculos escuros na loja de roupas](../usecases/pt/854.md)
+- [856 · Mais uma revisão para o editor de pelúcia](../usecases/pt/856.md)
+- [857 · Despedida ao pôr do sol em plano único](../usecases/pt/857.md)
+- [858 · Seis ciclos a partir de um desenho](../usecases/pt/858.md)
+- [859 · Retrato com o celular parado](../usecases/pt/859.md)
+- [864 · Quatro modelos na luta e no elevador](../usecases/pt/864.md)
+- [865 · Uma ligação no banco do motorista](../usecases/pt/865.md)
+- [867 · Um bom dia com Jolly](../usecases/pt/867.md)
+- [870 · O táxi errado numa noite de chuva](../usecases/pt/870.md)
+- [872 · A noite no clipe de I Ain’t Down](../usecases/pt/872.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Diálogos em grupo (62)
+## Diálogos em grupo (68)
 
 - [13 · Uma conversa no sofá](../usecases/pt/013.md)
 - [50 · Dois chefs discutem por causa de cebolas](../usecases/pt/050.md)
@@ -264,6 +276,12 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [815 · Um compositor e um cachorro aguardam o veredicto](../usecases/pt/815.md)
 - [816 · Uma conversa na sala de servidores](../usecases/pt/816.md)
 - [826 · Uma conversa antes da partida do trem](../usecases/pt/826.md)
+- [857 · Despedida ao pôr do sol em plano único](../usecases/pt/857.md)
+- [861 · Um convidado de pelúcia em encontros rápidos](../usecases/pt/861.md)
+- [865 · Uma ligação no banco do motorista](../usecases/pt/865.md)
+- [866 · Uma ligação entre idiomas no deserto](../usecases/pt/866.md)
+- [868 · Diálogo, salto mortal e troca de roupa](../usecases/pt/868.md)
+- [874 · Diálogo em russo na quadra de tênis](../usecases/pt/874.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
@@ -430,7 +448,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="tag-action"></a>
 
-## Cenas de ação (125)
+## Cenas de ação (129)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [2 · Fogo na wok e esgrima em seis modelos](../usecases/pt/002.md)
@@ -557,12 +575,16 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [825 · Uma matilha no corredor da escola](../usecases/pt/825.md)
 - [834 · Franklin e Lincoln entram na jaula de luta](../usecases/pt/834.md)
 - [835 · Um veterano enfrenta um felino selvagem gigante](../usecases/pt/835.md)
+- [860 · Um lutador de pelúcia no ringue](../usecases/pt/860.md)
+- [863 · Dois modelos recriam a mesma corrida noturna](../usecases/pt/863.md)
+- [864 · Quatro modelos na luta e no elevador](../usecases/pt/864.md)
+- [868 · Diálogo, salto mortal e troca de roupa](../usecases/pt/868.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personificação (60)
+## Personificação (68)
 
 - [105 · Um mascote sai deslizando da conversa](../usecases/pt/105.md)
 - [127 · Uma pelúcia redonda diante de um microfone na rua](../usecases/pt/127.md)
@@ -624,6 +646,14 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [800 · Um robô doméstico pede demissão](../usecases/pt/800.md)
 - [833 · Um jabuti foge em um robô aspirador](../usecases/pt/833.md)
 - [836 · Dia de lançamento para um gato e um cachorro](../usecases/pt/836.md)
+- [850 · O trenó da oficina de brinquedos](../usecases/pt/850.md)
+- [851 · Uma canção com uma xícara de chá](../usecases/pt/851.md)
+- [856 · Mais uma revisão para o editor de pelúcia](../usecases/pt/856.md)
+- [860 · Um lutador de pelúcia no ringue](../usecases/pt/860.md)
+- [861 · Um convidado de pelúcia em encontros rápidos](../usecases/pt/861.md)
+- [867 · Um bom dia com Jolly](../usecases/pt/867.md)
+- [871 · Bastidores de um pequeno aventureiro](../usecases/pt/871.md)
+- [873 · Jolly e a cebola na mesa](../usecases/pt/873.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
@@ -668,7 +698,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="tag-remix"></a>
 
-## Transformação de vídeos (13)
+## Transformação de vídeos (15)
 
 - [46 · Troca de elenco plano a plano](../usecases/pt/046.md)
 - [53 · De uma fala a um rosto diferente](../usecases/pt/053.md)
@@ -683,6 +713,8 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [101 · Troca de personagem em dois cenários](../usecases/pt/101.md)
 - [109 · Entrega de bicicleta depois de escurecer](../usecases/pt/109.md)
 - [524 · Um personagem experimenta fantasias de bichos](../usecases/pt/524.md)
+- [869 · Um cão gigante entra no set](../usecases/pt/869.md)
+- [871 · Bastidores de um pequeno aventureiro](../usecases/pt/871.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
@@ -705,7 +737,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="comparisons"></a>
 
-## Comparações entre modelos (30)
+## Comparações entre modelos (32)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [2 · Fogo na wok e esgrima em seis modelos](../usecases/pt/002.md)
@@ -737,12 +769,14 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [28 · Dois faroestes atrás de um trem de partida](../usecases/pt/028.md)
 - [29 · Duas câmeras corporais junto a uma pirâmide](../usecases/pt/029.md)
 - [30 · Dois passeios com uma bebida gelada](../usecases/pt/030.md)
+- [863 · Dois modelos recriam a mesma corrida noturna](../usecases/pt/863.md)
+- [864 · Quatro modelos na luta e no elevador](../usecases/pt/864.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="prompts"></a>
 
-## Instruções de geração completas (45)
+## Instruções de geração completas (48)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [37 · Seis referências de moda diante da Torre Eiffel](../usecases/pt/037.md)
@@ -789,12 +823,15 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [684 · Um álbum de memórias para dois](../usecases/pt/684.md)
 - [685 · O que o assistente faz sozinho em casa](../usecases/pt/685.md)
 - [686 · Uma chegada à antiga Constantinopla](../usecases/pt/686.md)
+- [857 · Despedida ao pôr do sol em plano único](../usecases/pt/857.md)
+- [858 · Seis ciclos a partir de um desenho](../usecases/pt/858.md)
+- [859 · Retrato com o celular parado](../usecases/pt/859.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="untagged"></a>
 
-## Sem etiquetas (355)
+## Sem etiquetas (357)
 
 - [3 · Uma paisagem a tinta em dois planos longos](../usecases/pt/003.md)
 - [4 · Duas versões de um copo rosa com alça](../usecases/pt/004.md)
@@ -1151,5 +1188,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [839 · Uma visita na cabine ao lado](../usecases/pt/839.md)
 - [842 · Uma conversa à beira da estrada em um rali](../usecases/pt/842.md)
 - [848 · Uma queda interrompe um encontro](../usecases/pt/848.md)
+- [853 · Muse no letreiro do terraço](../usecases/pt/853.md)
+- [855 · Uma mascote na abertura](../usecases/pt/855.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)

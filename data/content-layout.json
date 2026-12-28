@@ -998,6 +998,65 @@
       "prompt_sha256": null
     },
     {
+      "number": 857,
+      "category": "category-ugc",
+      "slug": "857",
+      "source": "https://x.com/msjiaozhu/status/2134502568089018453",
+      "author": "https://x.com/msjiaozhu",
+      "handle": "msjiaozhu",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d8d1fd883d072.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d8d1fd883d072.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d8d1fd883d072.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-20",
+      "prompt_sha256": "e03b2f4823971041cfae745e896bd5c6bee048337b103df32f9e665b078d06cc"
+    },
+    {
+      "number": 859,
+      "category": "category-ugc",
+      "slug": "859",
+      "source": "https://x.com/akxstcyy/status/2134214504166924667",
+      "author": "https://x.com/akxstcyy",
+      "handle": "akxstcyy",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e462da917b32b9.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e462da917b32b9.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e462da917b32b9.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dbd2f8636750e9.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-19",
+      "prompt_sha256": "b91693a6a27ee0fff507cde9a4714f909784dfe998096e0b858642cb1f499adb"
+    },
+    {
+      "number": 862,
+      "category": "category-ugc",
+      "slug": "862",
+      "source": "https://x.com/OriSilver/status/2134499235877793929",
+      "author": "https://x.com/OriSilver",
+      "handle": "OriSilver",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-20",
+      "prompt_sha256": null
+    },
+    {
       "number": 90,
       "category": "category-product",
       "slug": "090",
@@ -1474,6 +1533,44 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-17",
+      "prompt_sha256": null
+    },
+    {
+      "number": 855,
+      "category": "category-brand",
+      "slug": "855",
+      "source": "https://x.com/erena0220/status/2134868578281357492",
+      "author": "https://x.com/erena0220",
+      "handle": "erena0220",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/82cfff22a091a8.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/82cfff22a091a8.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/82cfff22a091a8.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 866,
+      "category": "category-brand",
+      "slug": "866",
+      "source": "https://x.com/JooVoice/status/2134687928576270430",
+      "author": "https://x.com/JooVoice",
+      "handle": "JooVoice",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2eaf229f0ea3b2.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2eaf229f0ea3b2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2eaf229f0ea3b2.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-20",
       "prompt_sha256": null
     },
     {
@@ -4106,6 +4203,82 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 852,
+      "category": "category-social",
+      "slug": "852",
+      "source": "https://x.com/EWoodswe75802/status/2134883413811413446",
+      "author": "https://x.com/EWoodswe75802",
+      "handle": "EWoodswe75802",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/56d6aa85e79b6f.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/56d6aa85e79b6f.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/56d6aa85e79b6f.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 860,
+      "category": "category-social",
+      "slug": "860",
+      "source": "https://x.com/Manto_ai/status/2134276278115262501",
+      "author": "https://x.com/Manto_ai",
+      "handle": "Manto_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6c7601c5a2e0f.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6c7601c5a2e0f.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6c7601c5a2e0f.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-19",
+      "prompt_sha256": null
+    },
+    {
+      "number": 861,
+      "category": "category-social",
+      "slug": "861",
+      "source": "https://x.com/Manto_ai/status/2134275755572084770",
+      "author": "https://x.com/Manto_ai",
+      "handle": "Manto_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4a1e1db1a920ee.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4a1e1db1a920ee.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4a1e1db1a920ee.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-19",
+      "prompt_sha256": null
+    },
+    {
+      "number": 867,
+      "category": "category-social",
+      "slug": "867",
+      "source": "https://x.com/wagachanmini/status/2135159405109027046",
+      "author": "https://x.com/wagachanmini",
+      "handle": "wagachanmini",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/96e1ab4febf5d2.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/96e1ab4febf5d2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/96e1ab4febf5d2.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
       "prompt_sha256": null
     },
     {
@@ -7356,6 +7529,44 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 865,
+      "category": "category-drama",
+      "slug": "865",
+      "source": "https://x.com/aziz4ai/status/2134638981296111741",
+      "author": "https://x.com/aziz4ai",
+      "handle": "aziz4ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c85783cbdf4415.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c85783cbdf4415.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c85783cbdf4415.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-20",
+      "prompt_sha256": null
+    },
+    {
+      "number": 870,
+      "category": "category-drama",
+      "slug": "870",
+      "source": "https://x.com/Distribea/status/2135141397603000467",
+      "author": "https://x.com/Distribea",
+      "handle": "Distribea",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c3231fe15fa489.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c3231fe15fa489.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c3231fe15fa489.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
       "prompt_sha256": null
     },
     {
@@ -11452,6 +11663,158 @@
       "prompt_sha256": null
     },
     {
+      "number": 850,
+      "category": "category-animation",
+      "slug": "850",
+      "source": "https://x.com/ikiware13/status/2134899497377616073",
+      "author": "https://x.com/ikiware13",
+      "handle": "ikiware13",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1500ebc39eda62.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1500ebc39eda62.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1500ebc39eda62.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 854,
+      "category": "category-animation",
+      "slug": "854",
+      "source": "https://x.com/AIillust_studio/status/2134868765259235717",
+      "author": "https://x.com/AIillust_studio",
+      "handle": "AIillust_studio",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f7bcca5a7e6be1.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f7bcca5a7e6be1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f7bcca5a7e6be1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 856,
+      "category": "category-animation",
+      "slug": "856",
+      "source": "https://x.com/yunojuno6/status/2134859913293975775",
+      "author": "https://x.com/yunojuno6",
+      "handle": "yunojuno6",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/12da6144ed18a4.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/12da6144ed18a4.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/12da6144ed18a4.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 858,
+      "category": "category-animation",
+      "slug": "858",
+      "source": "https://x.com/MeatMETAc/status/2134472889332089044",
+      "author": "https://x.com/MeatMETAc",
+      "handle": "MeatMETAc",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4ee49832e28af.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4ee49832e28af.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4ee49832e28af.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-20",
+      "prompt_sha256": "ab841735666ab87debd8bc4d0bdbc91df0f34ba8e319450343407a7a2b91d7a5"
+    },
+    {
+      "number": 869,
+      "category": "category-animation",
+      "slug": "869",
+      "source": "https://x.com/gogokazu/status/2135152109733708033",
+      "author": "https://x.com/gogokazu",
+      "handle": "gogokazu",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5cae901925044f.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5cae901925044f.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5cae901925044f.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 871,
+      "category": "category-animation",
+      "slug": "871",
+      "source": "https://x.com/miho_07/status/2135122752843772154",
+      "author": "https://x.com/miho_07",
+      "handle": "miho_07",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/28c5fcc2d6cd58.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/28c5fcc2d6cd58.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/28c5fcc2d6cd58.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 873,
+      "category": "category-animation",
+      "slug": "873",
+      "source": "https://x.com/ikiware13/status/2135103021529088376",
+      "author": "https://x.com/ikiware13",
+      "handle": "ikiware13",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1797300da9a720.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1797300da9a720.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1797300da9a720.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 874,
+      "category": "category-animation",
+      "slug": "874",
+      "source": "https://x.com/Scarab2000/status/2135100712799604822",
+      "author": "https://x.com/Scarab2000",
+      "handle": "Scarab2000",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9d53a90704483a.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9d53a90704483a.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9d53a90704483a.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
       "number": 44,
       "category": "category-game",
       "slug": "044",
@@ -12163,6 +12526,44 @@
       "prompt_sha256": null
     },
     {
+      "number": 851,
+      "category": "category-music",
+      "slug": "851",
+      "source": "https://x.com/Jimmy_kkj/status/2134897477522522499",
+      "author": "https://x.com/Jimmy_kkj",
+      "handle": "Jimmy_kkj",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f51b85a19fcb20.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f51b85a19fcb20.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f51b85a19fcb20.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 872,
+      "category": "category-music",
+      "slug": "872",
+      "source": "https://x.com/ogzkblyhn/status/2135113502771777741",
+      "author": "https://x.com/ogzkblyhn",
+      "handle": "ogzkblyhn",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
       "number": 112,
       "category": "category-interview",
       "slug": "112",
@@ -12779,6 +13180,25 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-18",
+      "prompt_sha256": null
+    },
+    {
+      "number": 868,
+      "category": "category-tutorial",
+      "slug": "868",
+      "source": "https://x.com/ccb117117/status/2135155097755631843",
+      "author": "https://x.com/ccb117117",
+      "handle": "ccb117117",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-21",
       "prompt_sha256": null
     },
     {
@@ -16367,6 +16787,63 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 853,
+      "category": "category-experiment",
+      "slug": "853",
+      "source": "https://x.com/WonderCreators/status/2134881636701581699",
+      "author": "https://x.com/WonderCreators",
+      "handle": "WonderCreators",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2d2115f802cccb.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2d2115f802cccb.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2d2115f802cccb.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-21",
+      "prompt_sha256": null
+    },
+    {
+      "number": 863,
+      "category": "category-experiment",
+      "slug": "863",
+      "source": "https://x.com/gianlucasrgnt/status/2134334868129517668",
+      "author": "https://x.com/gianlucasrgnt",
+      "handle": "gianlucasrgnt",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/193d4bfdf3995d.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/193d4bfdf3995d.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/193d4bfdf3995d.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-19",
+      "prompt_sha256": null
+    },
+    {
+      "number": 864,
+      "category": "category-experiment",
+      "slug": "864",
+      "source": "https://x.com/JSFILMZ0412/status/2134429593792627180",
+      "author": "https://x.com/JSFILMZ0412",
+      "handle": "JSFILMZ0412",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08984e9574c38a.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08984e9574c38a.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08984e9574c38a.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-19",
       "prompt_sha256": null
     }
   ]

@@ -4,23 +4,23 @@
 
 Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taşıyabilir. Ayrıntıları görmek için başlığa tıklayın.
 
-- [Kameraya konuşan dijital karakterler](#tag-talking-avatar) (54)
-- [Karakter oyunculuğu](#tag-acting) (112)
-- [Çok kişili diyaloglar](#tag-dialogue) (62)
+- [Kameraya konuşan dijital karakterler](#tag-talking-avatar) (55)
+- [Karakter oyunculuğu](#tag-acting) (123)
+- [Çok kişili diyaloglar](#tag-dialogue) (68)
 - [Birbirini izleyen sahneler](#tag-serial) (154)
-- [Aksiyon sahneleri](#tag-action) (125)
-- [Kişileştirme](#tag-personification) (60)
+- [Aksiyon sahneleri](#tag-action) (129)
+- [Kişileştirme](#tag-personification) (68)
 - [Çizgi romanları canlandırma](#tag-comics) (15)
 - [Videoyu yeniden çekme](#tag-recreation) (10)
-- [Videoyu dönüştürme](#tag-remix) (13)
+- [Videoyu dönüştürme](#tag-remix) (15)
 - [Müziğin ritmine göre kurgu](#tag-beat-sync) (10)
-- [Model karşılaştırmaları](#comparisons) (30)
-- [Tam istemler](#prompts) (45)
-- [Etiketsiz](#untagged) (355)
+- [Model karşılaştırmaları](#comparisons) (32)
+- [Tam istemler](#prompts) (48)
+- [Etiketsiz](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Kameraya konuşan dijital karakterler (54)
+## Kameraya konuşan dijital karakterler (55)
 
 - [5 · Yürürken üç özçekim](../usecases/tr/005.md)
 - [12 · Tek özçekim metni, iki anlatım](../usecases/tr/012.md)
@@ -76,12 +76,13 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [273 · 1983 Londra’sında Walkman incelemesi](../usecases/tr/273.md)
 - [285 · Sokak haberine beklenmedik müdahale](../usecases/tr/285.md)
 - [602 · Fırının yanında pizza değerlendirmesi](../usecases/tr/602.md)
+- [862 · Telefon karşısında cilt bakımı](../usecases/tr/862.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-acting"></a>
 
-## Karakter oyunculuğu (112)
+## Karakter oyunculuğu (123)
 
 - [12 · Tek özçekim metni, iki anlatım](../usecases/tr/012.md)
 - [13 · Kanepede sohbet](../usecases/tr/013.md)
@@ -195,12 +196,23 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [844 · Büyükanne hayaletle karşı karşıya](../usecases/tr/844.md)
 - [845 · Atölyede kırık hatıra eşyası](../usecases/tr/845.md)
 - [846 · Tavan vantilatörüne çarpan pankek](../usecases/tr/846.md)
+- [852 · Her elde bir hediye](../usecases/tr/852.md)
+- [854 · Giyim mağazasında güneş gözlüğü](../usecases/tr/854.md)
+- [856 · Pelüş kurgucuya bir düzeltme daha](../usecases/tr/856.md)
+- [857 · Gün batımında tek çekim veda](../usecases/tr/857.md)
+- [858 · Tek çizimden altı hareket döngüsü](../usecases/tr/858.md)
+- [859 · Sabit telefonla portre çekimi](../usecases/tr/859.md)
+- [864 · Dört modelle dövüş ve asansör sahneleri](../usecases/tr/864.md)
+- [865 · Direksiyon başında bir telefon](../usecases/tr/865.md)
+- [867 · Jolly ile sabah selamı](../usecases/tr/867.md)
+- [870 · Yağmurlu gecede yanlış taksi](../usecases/tr/870.md)
+- [872 · I Ain’t Down klibinde gece yolculuğu](../usecases/tr/872.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Çok kişili diyaloglar (62)
+## Çok kişili diyaloglar (68)
 
 - [13 · Kanepede sohbet](../usecases/tr/013.md)
 - [50 · Soğan tartışmasına giren iki aşçı](../usecases/tr/050.md)
@@ -264,6 +276,12 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [815 · Besteciyle köpek kararı bekliyor](../usecases/tr/815.md)
 - [816 · Sunucu odasında sohbet](../usecases/tr/816.md)
 - [826 · Tren kalkmadan önce konuşma](../usecases/tr/826.md)
+- [857 · Gün batımında tek çekim veda](../usecases/tr/857.md)
+- [861 · Hızlı tanışma programında pelüş konuk](../usecases/tr/861.md)
+- [865 · Direksiyon başında bir telefon](../usecases/tr/865.md)
+- [866 · Çölde diller arasında bir telefon görüşmesi](../usecases/tr/866.md)
+- [868 · Diyalog, ters takla ve kıyafet değişimi](../usecases/tr/868.md)
+- [874 · Tenis kortunda Rusça diyalog](../usecases/tr/874.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -430,7 +448,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="tag-action"></a>
 
-## Aksiyon sahneleri (125)
+## Aksiyon sahneleri (129)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [2 · Altı modelde wok alevleri ve kılıç dövüşü](../usecases/tr/002.md)
@@ -557,12 +575,16 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [825 · Okul koridorunda köpek sürüsü](../usecases/tr/825.md)
 - [834 · Franklin ve Lincoln kafes maçında](../usecases/tr/834.md)
 - [835 · Deneyimli askerin dev yaban kedisiyle yüzleşmesi](../usecases/tr/835.md)
+- [860 · Pelüş dövüşçü ringde](../usecases/tr/860.md)
+- [863 · İki modelle aynı akşam koşusu](../usecases/tr/863.md)
+- [864 · Dört modelle dövüş ve asansör sahneleri](../usecases/tr/864.md)
+- [868 · Diyalog, ters takla ve kıyafet değişimi](../usecases/tr/868.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-personification"></a>
 
-## Kişileştirme (60)
+## Kişileştirme (68)
 
 - [105 · Sohbetten kayarak uzaklaşan maskot](../usecases/tr/105.md)
 - [127 · Yuvarlak pelüş sokak mikrofonunda](../usecases/tr/127.md)
@@ -624,6 +646,14 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [800 · Ev robotu istifasını veriyor](../usecases/tr/800.md)
 - [833 · Robot süpürgeyle kaçan kara kaplumbağası](../usecases/tr/833.md)
 - [836 · Kedi ve köpek için çıkış günü](../usecases/tr/836.md)
+- [850 · Oyuncak atölyesinden havalanan kızak](../usecases/tr/850.md)
+- [851 · Mutfakta bir fincan çayla şarkı](../usecases/tr/851.md)
+- [856 · Pelüş kurgucuya bir düzeltme daha](../usecases/tr/856.md)
+- [860 · Pelüş dövüşçü ringde](../usecases/tr/860.md)
+- [861 · Hızlı tanışma programında pelüş konuk](../usecases/tr/861.md)
+- [867 · Jolly ile sabah selamı](../usecases/tr/867.md)
+- [871 · Küçük maceracının kamera arkası](../usecases/tr/871.md)
+- [873 · Jolly ve masadaki soğan](../usecases/tr/873.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -668,7 +698,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="tag-remix"></a>
 
-## Videoyu dönüştürme (13)
+## Videoyu dönüştürme (15)
 
 - [46 · Oyuncuları plan plan değiştirmek](../usecases/tr/046.md)
 - [53 · Bir replikten farklı bir yüze](../usecases/tr/053.md)
@@ -683,6 +713,8 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [101 · İki mekânda karakter değişimi](../usecases/tr/101.md)
 - [109 · Hava karardıktan sonra bisikletli teslimat](../usecases/tr/109.md)
 - [524 · Hayvan kostümleri deneyen karakter](../usecases/tr/524.md)
+- [869 · Sete giren dev köpek](../usecases/tr/869.md)
+- [871 · Küçük maceracının kamera arkası](../usecases/tr/871.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -705,7 +737,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="comparisons"></a>
 
-## Model karşılaştırmaları (30)
+## Model karşılaştırmaları (32)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [2 · Altı modelde wok alevleri ve kılıç dövüşü](../usecases/tr/002.md)
@@ -737,12 +769,14 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [28 · İki kovboy filminde trenin peşinde](../usecases/tr/028.md)
 - [29 · Piramit sahasında iki yaka kamerası](../usecases/tr/029.md)
 - [30 · Buzlu içecekle iki yürüyüş](../usecases/tr/030.md)
+- [863 · İki modelle aynı akşam koşusu](../usecases/tr/863.md)
+- [864 · Dört modelle dövüş ve asansör sahneleri](../usecases/tr/864.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="prompts"></a>
 
-## Tam istemler (45)
+## Tam istemler (48)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [37 · Eyfel Kulesi önünde altı moda referansı](../usecases/tr/037.md)
@@ -789,12 +823,15 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [684 · İki kişilik anı albümü](../usecases/tr/684.md)
 - [685 · Asistan evde yalnızken ne yapıyor?](../usecases/tr/685.md)
 - [686 · Eski Konstantinopolis’e varış](../usecases/tr/686.md)
+- [857 · Gün batımında tek çekim veda](../usecases/tr/857.md)
+- [858 · Tek çizimden altı hareket döngüsü](../usecases/tr/858.md)
+- [859 · Sabit telefonla portre çekimi](../usecases/tr/859.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="untagged"></a>
 
-## Etiketsiz (355)
+## Etiketsiz (357)
 
 - [3 · İki uzun planda mürekkep manzarası](../usecases/tr/003.md)
 - [4 · Pembe bardağın iki yorumu](../usecases/tr/004.md)
@@ -1151,5 +1188,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [839 · Yan kabindeki ziyaretçi](../usecases/tr/839.md)
 - [842 · Rallide yol kenarı sohbeti](../usecases/tr/842.md)
 - [848 · Düşmeyle bölünen buluşma](../usecases/tr/848.md)
+- [853 · Çatıda beliren Muse yazısı](../usecases/tr/853.md)
+- [855 · Açılışta pembe maskot](../usecases/tr/855.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)

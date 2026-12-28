@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "model": "Muse Video 2",
-  "updated_at": "2026-12-20",
-  "expected_public_visual_count": 923,
+  "updated_at": "2026-12-28",
+  "expected_public_visual_count": 949,
   "items": [
     {
       "id": "x-2133602561181856024",
@@ -1642,6 +1642,112 @@
       ]
     },
     {
+      "id": "x-2134502568089018453",
+      "title": "A sunset farewell in a single take",
+      "takeaway": "Match the whisper to the movement of her lips.",
+      "body_notes": "She leans toward the camera, steps back into the crowd and waves in a single thirty-second shot.",
+      "date": "2026-12-20",
+      "source_url": "https://x.com/msjiaozhu/status/2134502568089018453",
+      "source_urls": [
+        "https://x.com/msjiaozhu/status/2134502568089018453",
+        "https://x.com/msjiaozhu/status/2134502570999865361"
+      ],
+      "dedup_key": "https://x.com/msjiaozhu/status/2134502568089018453",
+      "category": "category-ugc",
+      "content_file": "usecases/857.md",
+      "public_number": 857,
+      "type": "Demo",
+      "author_handle": "msjiaozhu",
+      "author_url": "https://x.com/msjiaozhu",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d8d1fd883d072.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d8d1fd883d072.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d8d1fd883d072.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "dialogue"
+      ],
+      "prompt": "30 秒、16:9，一次直出，一镜到底，不要切镜，不要拆成多段。全程同一个人，人物一致性最高优先级：同一张脸、同一发型、同一套衣服，不许换脸、换发型、换装。无字幕、无水印、不要配乐；声音是她本人的中文原声台词和笑声，口型与台词同步，环境音（风声、人群远处低语）打底。她的声音是年轻女性自然清亮的普通话，语气亲切俏皮。\n人像锁定（按附件图序）：第一张人物参考表锁定身份、发型、服装；第二张场景参考锁定暮色观景平台布局与光线；第三张原始照片锁定身份、发型、服装；第四、五张只强化面部，不要采用其服装场景。她是年轻成年东亚女性：深棕低盘发、脸侧碎发，白色针织开衫内搭米色罗纹吊带，珍珠耳钉，细链珍珠吊坠项链，清淡妆容。\n场景：太阳下山后的观景平台，左缘金属栏杆，右后方冬装人群深色剪影，浅米色长外套观景者抬臂举手机，灰棕针织帽背影；蓝灰低云，云底淡灰粉亮带，天边有晚霞。蓝灰环境光打底，人物正面柔和略暖近轴光，压低曝光，白开衫柔和发亮不过曝。镜头与眼睛齐平，中长焦，平稳运动带轻微手持感，真实运动模糊。这一版画面要动起来：表情丰富、有笑声和台词、镜头有远近变化、人物有走动，不要长时间静止凝视。\n分段动作（30 秒连续完成）：\n0.0–2.0 秒：虚焦开场，背景栏杆与人群较清晰，人物脸大幅失焦，模糊脸在画面中左。\n2.0–4.0 秒：拉焦到双眼，她发现镜头，眼睛亮起来，嘴角扬起笑意，碎发搭上鼻梁。\n4.0–8.0 秒：镜头拉远到中景，露出更多栏杆、人群与暮色天空。她正对镜头笑，头轻歪，开口说：「你来啦？等你好久了。」\n8.0–12.0 秒：俏皮鬼脸。她鼓起腮帮、皱鼻眨眼做鬼脸，随即笑出声，抬手朝镜头轻轻摆了摆，边笑边说：「别拍啦，我还没准备好呢。」镜头缓推近。\n12.0–17.0 秒：看夕阳。她转身扶着栏杆望向天边晚霞，沿栏杆缓步走两步，侧脸被暖光勾勒，碎发被风吹起；镜头拉远带出晚霞与人群剪影。她轻声感叹：「今天的晚霞真好看。」\n17.0–22.0 秒：回头互动。她回头看镜头大笑，镜头推到近景；她头一歪、双手在脸侧比了个小爱心，笑着问：「好看吗？」\n22.0–26.0 秒：凑近说悄悄话。她俯身凑近镜头，压低声音：「凑近一点，我跟你说个秘密。」说完自己先笑起来，退开半步，笑得肩膀轻抖。\n26.0–30.0 秒：收尾。她退回中景，转身朝人群与晚霞方向走两步，停下回头越过肩膀看镜头，挥手道别：「走啦，下次还陪我看日落。」保持笑容到结束，不要定格。",
+      "prompt_sha256": "e03b2f4823971041cfae745e896bd5c6bee048337b103df32f9e665b078d06cc",
+      "prompt_source": "post"
+    },
+    {
+      "id": "x-2134214504166924667",
+      "title": "A portrait clip in a fixed phone frame",
+      "takeaway": "Check the hairline as the head turns.",
+      "body_notes": "The performer adjusts her hair and tilts her head in front of a fixed phone. The reference photo is below.",
+      "date": "2026-12-19",
+      "source_url": "https://x.com/akxstcyy/status/2134214504166924667",
+      "source_urls": [
+        "https://x.com/akxstcyy/status/2134214504166924667"
+      ],
+      "dedup_key": "https://x.com/akxstcyy/status/2134214504166924667",
+      "category": "category-ugc",
+      "content_file": "usecases/859.md",
+      "public_number": 859,
+      "type": "Demo",
+      "author_handle": "akxstcyy",
+      "author_url": "https://x.com/akxstcyy",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e462da917b32b9.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e462da917b32b9.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e462da917b32b9.mp4"
+        }
+      ],
+      "image_urls": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dbd2f8636750e9.jpg"
+      ],
+      "expected_public_visual_count": 2,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ],
+      "prompt": "Vertical 9:16 handheld-style static smartphone video, 15 seconds, single continuous unbroken shot. The subject is the exact young woman shown in {image1}, strictly preserving her facial structure, eyes, nose, lips, skin tone, hair color, hairstyle, bangs, body proportions, and any defining features from {image1} across every frame with complete identity consistency.\n\nCAMERA & LIGHTING: Locked-off front-facing smartphone camera placed slightly below eye level, tilted subtly upward. Natural, authentic smartphone camera quality with soft diffused daylight coming from an off-camera window on the left side of the frame, creating gentle, flattering illumination across her face and shoulders and soft shadows on the right. Clean everyday mobile video texture, natural micro-grain, realistic skin texture, no cinematic color grading or artificial studio glow.\n\nCONTINUOUS MOTION & ACTION TIMELINE:\n\n- 0s to 1.5s: Opens in a chest close-up as she leans slightly forward toward the lens, head subtly tilted left, holding relaxed, direct eye contact with softly parted lips. She then smoothly straightens up and steps one pace back into a centered waist-up medium shot.\n\n- 1.5s to 2.5s: She stands squarely facing the camera at waist-up framing, arms relaxed at her sides, chin level, calm confident gaze locked on the lens.\n\n- 2.5s to 5.0s: She raises both hands symmetrically to her jawline, hooks her fingers gently under the sides of her hair to push it back behind her shoulders, then lifts both hands slightly to smooth the top and sides of her hair neatly down around her face before lowering both arms naturally back to her sides\n\n- 5.0s to 7.0s: She slowly leans and steps back toward the camera into a closer chest-up shot, gently tilting her head toward the right side of the frame while keeping soft, composed eye contact with the lens\n\n- 7.0s to 10.5s: She briefly lowers her eyelids as she lifts the hand on the right side of the frame up to the top of her head, slowly gliding her fingers back through the side of her hair while turning her face and gaze upward and off-camera to the upper left in a natural, candid pause. At 9 seconds she smoothly brings her eyes back down to lock onto the camera while her hand finishes brushing through her hair and lowers out of frame.\n\n- 10.5s to 12.5s: Remaining in a close chest-up framing, she makes a subtle natural shoulder sway and flashes a very faint, effortless closed-mouth smile, then straightens her head upright facing the camera directly\n\n- 12.5s to 14.0s: She holds steady, poised direct eye contact with the lens, lips slightly parted, showing subtle natural breathing and a relaxed blink\n\n- 14.0s to 15.0s: She gracefully raises her hand from the lower right of the frame and lightly rests the tip of her index finger against her lower lip, maintaining a cool, direct stare into the camera until the clip ends.\n\nPERFORMANCE & PHYSICS: Fluid, natural human micro-movements, realistic hair inertia and strand flow when touched, organic finger articulation, natural eye blinks, and subtle chest breathing. Generate the entire video with no audio. No dialogue, singing, lip-syncing\n\nAudio: subtle room tone,atmospheric reverb and light clothing movement",
+      "prompt_sha256": "b91693a6a27ee0fff507cde9a4714f909784dfe998096e0b858642cb1f499adb",
+      "prompt_source": "post"
+    },
+    {
+      "id": "x-2134499235877793929",
+      "title": "A skincare routine at arm’s length",
+      "takeaway": "Watch the eyes when the cotton pad covers half the face.",
+      "body_notes": "The camera stays close enough to follow the hands through each step of the skincare routine.",
+      "date": "2026-12-20",
+      "source_url": "https://x.com/OriSilver/status/2134499235877793929",
+      "source_urls": [
+        "https://x.com/OriSilver/status/2134499235877793929"
+      ],
+      "dedup_key": "https://x.com/OriSilver/status/2134499235877793929",
+      "category": "category-ugc",
+      "content_file": "usecases/862.md",
+      "public_number": 862,
+      "type": "Demo",
+      "author_handle": "OriSilver",
+      "author_url": "https://x.com/OriSilver",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "talking-avatar"
+      ]
+    },
+    {
       "id": "x-2133627788649234902",
       "title": "Replacing a fashion presenter while keeping the soundtrack",
       "takeaway": "Compare the outfit change against the original movement cues.",
@@ -2428,6 +2534,69 @@
       "comparison": false,
       "tags": [
         "personification"
+      ]
+    },
+    {
+      "id": "x-2134868578281357492",
+      "title": "A mascot walks into a title card",
+      "takeaway": "Look between the two figures as they meet.",
+      "body_notes": "A girl and a pink mascot meet on a street corner, framing the logo for an opening sequence.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/erena0220/status/2134868578281357492",
+      "source_urls": [
+        "https://x.com/erena0220/status/2134868578281357492"
+      ],
+      "dedup_key": "https://x.com/erena0220/status/2134868578281357492",
+      "category": "category-brand",
+      "content_file": "usecases/855.md",
+      "public_number": 855,
+      "type": "Demo",
+      "author_handle": "erena0220",
+      "author_url": "https://x.com/erena0220",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/82cfff22a091a8.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/82cfff22a091a8.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/82cfff22a091a8.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": []
+    },
+    {
+      "id": "x-2134687928576270430",
+      "title": "A phone call across a desert language barrier",
+      "takeaway": "Listen for the switch between languages.",
+      "body_notes": "A desert expedition calls for help communicating with a giant worm in this voice service ad.",
+      "date": "2026-12-20",
+      "source_url": "https://x.com/JooVoice/status/2134687928576270430",
+      "source_urls": [
+        "https://x.com/JooVoice/status/2134687928576270430",
+        "https://x.com/thebowlboy/status/2134688691117539465"
+      ],
+      "dedup_key": "https://x.com/JooVoice/status/2134687928576270430",
+      "category": "category-brand",
+      "content_file": "usecases/866.md",
+      "public_number": 866,
+      "type": "Demo",
+      "author_handle": "JooVoice",
+      "author_url": "https://x.com/JooVoice",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2eaf229f0ea3b2.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2eaf229f0ea3b2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2eaf229f0ea3b2.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "dialogue"
       ]
     },
     {
@@ -6803,6 +6972,137 @@
       "comparison": false,
       "tags": [
         "serial"
+      ]
+    },
+    {
+      "id": "x-2134883413811413446",
+      "title": "Two holiday gifts, one in each hand",
+      "takeaway": "Watch both hands at the same time.",
+      "body_notes": "Santa and the God of Wealth each hand over a different stack of bills.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/EWoodswe75802/status/2134883413811413446",
+      "source_urls": [
+        "https://x.com/EWoodswe75802/status/2134883413811413446"
+      ],
+      "dedup_key": "https://x.com/EWoodswe75802/status/2134883413811413446",
+      "category": "category-social",
+      "content_file": "usecases/852.md",
+      "public_number": 852,
+      "type": "Demo",
+      "author_handle": "EWoodswe75802",
+      "author_url": "https://x.com/EWoodswe75802",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/56d6aa85e79b6f.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/56d6aa85e79b6f.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/56d6aa85e79b6f.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ]
+    },
+    {
+      "id": "x-2134276278115262501",
+      "title": "A plush challenger steps into the ring",
+      "takeaway": "Watch the pause between the slap and the fall.",
+      "body_notes": "The plush fighter knocks down a much larger opponent, then raises a hand in victory.",
+      "date": "2026-12-19",
+      "source_url": "https://x.com/Manto_ai/status/2134276278115262501",
+      "source_urls": [
+        "https://x.com/Manto_ai/status/2134276278115262501"
+      ],
+      "dedup_key": "https://x.com/Manto_ai/status/2134276278115262501",
+      "category": "category-social",
+      "content_file": "usecases/860.md",
+      "public_number": 860,
+      "type": "Demo",
+      "author_handle": "Manto_ai",
+      "author_url": "https://x.com/Manto_ai",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6c7601c5a2e0f.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6c7601c5a2e0f.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6c7601c5a2e0f.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "action",
+        "personification"
+      ]
+    },
+    {
+      "id": "x-2134275755572084770",
+      "title": "A plush guest at a speed dating show",
+      "takeaway": "Follow the microphone and the red balloons.",
+      "body_notes": "The edit cuts between the plush guest, the host and the contestants as they react.",
+      "date": "2026-12-19",
+      "source_url": "https://x.com/Manto_ai/status/2134275755572084770",
+      "source_urls": [
+        "https://x.com/Manto_ai/status/2134275755572084770"
+      ],
+      "dedup_key": "https://x.com/Manto_ai/status/2134275755572084770",
+      "category": "category-social",
+      "content_file": "usecases/861.md",
+      "public_number": 861,
+      "type": "Demo",
+      "author_handle": "Manto_ai",
+      "author_url": "https://x.com/Manto_ai",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4a1e1db1a920ee.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4a1e1db1a920ee.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4a1e1db1a920ee.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "dialogue",
+        "personification"
+      ]
+    },
+    {
+      "id": "x-2135159405109027046",
+      "title": "A morning wave with Jolly",
+      "takeaway": "Time Jolly’s jump against the greeting.",
+      "body_notes": "An office worker waves at the camera and Jolly jumps up in response.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/wagachanmini/status/2135159405109027046",
+      "source_urls": [
+        "https://x.com/wagachanmini/status/2135159405109027046"
+      ],
+      "dedup_key": "https://x.com/wagachanmini/status/2135159405109027046",
+      "category": "category-social",
+      "content_file": "usecases/867.md",
+      "public_number": 867,
+      "type": "Demo",
+      "author_handle": "wagachanmini",
+      "author_url": "https://x.com/wagachanmini",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/96e1ab4febf5d2.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/96e1ab4febf5d2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/96e1ab4febf5d2.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "personification"
       ]
     },
     {
@@ -12265,6 +12565,72 @@
       "comparison": false,
       "tags": [
         "serial"
+      ]
+    },
+    {
+      "id": "x-2134638981296111741",
+      "title": "A phone call from the driver’s seat",
+      "takeaway": "Watch the driver’s smile fade.",
+      "body_notes": "The creator describes generating this phone conversation from text without a reference image.",
+      "date": "2026-12-20",
+      "source_url": "https://x.com/aziz4ai/status/2134638981296111741",
+      "source_urls": [
+        "https://x.com/aziz4ai/status/2134638981296111741",
+        "https://x.com/Saud_uq/status/2134727718679830804"
+      ],
+      "dedup_key": "https://x.com/aziz4ai/status/2134638981296111741",
+      "category": "category-drama",
+      "content_file": "usecases/865.md",
+      "public_number": 865,
+      "type": "Demo",
+      "author_handle": "aziz4ai",
+      "author_url": "https://x.com/aziz4ai",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c85783cbdf4415.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c85783cbdf4415.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c85783cbdf4415.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "x-2135141397603000467",
+      "title": "The wrong taxi on a rainy night",
+      "takeaway": "Follow the cut from the door handle to the back seat.",
+      "body_notes": "A passenger grabs a taxi in the rain and only then takes a closer look at the driver.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/Distribea/status/2135141397603000467",
+      "source_urls": [
+        "https://x.com/Distribea/status/2135141397603000467"
+      ],
+      "dedup_key": "https://x.com/Distribea/status/2135141397603000467",
+      "category": "category-drama",
+      "content_file": "usecases/870.md",
+      "public_number": 870,
+      "type": "Demo",
+      "author_handle": "Distribea",
+      "author_url": "https://x.com/Distribea",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c3231fe15fa489.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c3231fe15fa489.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c3231fe15fa489.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
       ]
     },
     {
@@ -19004,6 +19370,269 @@
       ]
     },
     {
+      "id": "x-2134899497377616073",
+      "title": "A toy workshop takes flight",
+      "takeaway": "Follow the sleigh out of the workshop.",
+      "body_notes": "Rows of toys work under warm lights before the reindeer carry the sleigh toward the moon.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/ikiware13/status/2134899497377616073",
+      "source_urls": [
+        "https://x.com/ikiware13/status/2134899497377616073"
+      ],
+      "dedup_key": "https://x.com/ikiware13/status/2134899497377616073",
+      "category": "category-animation",
+      "content_file": "usecases/850.md",
+      "public_number": 850,
+      "type": "Demo",
+      "author_handle": "ikiware13",
+      "author_url": "https://x.com/ikiware13",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1500ebc39eda62.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1500ebc39eda62.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1500ebc39eda62.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "personification"
+      ]
+    },
+    {
+      "id": "x-2134868765259235717",
+      "title": "A sunglasses reveal in a clothing store",
+      "takeaway": "Follow the eyelines across the close-ups.",
+      "body_notes": "The cut from the sunglasses to a friend’s reaction sets up a wider shot of the clothing store.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/AIillust_studio/status/2134868765259235717",
+      "source_urls": [
+        "https://x.com/AIillust_studio/status/2134868765259235717"
+      ],
+      "dedup_key": "https://x.com/AIillust_studio/status/2134868765259235717",
+      "category": "category-animation",
+      "content_file": "usecases/854.md",
+      "public_number": 854,
+      "type": "Demo",
+      "author_handle": "AIillust_studio",
+      "author_url": "https://x.com/AIillust_studio",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f7bcca5a7e6be1.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f7bcca5a7e6be1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f7bcca5a7e6be1.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ]
+    },
+    {
+      "id": "x-2134859913293975775",
+      "title": "A plush editor gets another revision",
+      "takeaway": "Watch the editor sink into the chair.",
+      "body_notes": "A request for another revision pulls the plush character’s attention away from the editing screen.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/yunojuno6/status/2134859913293975775",
+      "source_urls": [
+        "https://x.com/yunojuno6/status/2134859913293975775"
+      ],
+      "dedup_key": "https://x.com/yunojuno6/status/2134859913293975775",
+      "category": "category-animation",
+      "content_file": "usecases/856.md",
+      "public_number": 856,
+      "type": "Demo",
+      "author_handle": "yunojuno6",
+      "author_url": "https://x.com/yunojuno6",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/12da6144ed18a4.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/12da6144ed18a4.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/12da6144ed18a4.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "personification"
+      ]
+    },
+    {
+      "id": "x-2134472889332089044",
+      "title": "Six loops from one character drawing",
+      "takeaway": "Compare how each loop returns to its starting pose.",
+      "body_notes": "Six panels show Jolly waving, walking and reacting, all from the same front view.",
+      "date": "2026-12-20",
+      "source_url": "https://x.com/MeatMETAc/status/2134472889332089044",
+      "source_urls": [
+        "https://x.com/MeatMETAc/status/2134472889332089044",
+        "https://x.com/MeatMETAc/status/2134472892125429925"
+      ],
+      "dedup_key": "https://x.com/MeatMETAc/status/2134472889332089044",
+      "category": "category-animation",
+      "content_file": "usecases/858.md",
+      "public_number": 858,
+      "type": "Demo",
+      "author_handle": "MeatMETAc",
+      "author_url": "https://x.com/MeatMETAc",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4ee49832e28af.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4ee49832e28af.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4ee49832e28af.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ],
+      "prompt": "Start from one clean front view image of Jolly. Muse Video 2, image to video, square, 5 seconds (Walk 6). Paste the identity block, then one movement.\n\nIDENTITY BLOCK\nJolly, a small living creature about the size of a 3 year old child, not a toy or a doll. Keep him exactly as in the first frame: one rounded bean shaped body with no neck, light cream fur, smooth face plate, glossy black bead eyes, soft pink blush, tiny closed smile, mitten paws, stubby legs, no ears, no nose, no tail. The camera is locked and does not move or zoom. Plain clean studio background, nothing else in frame. Movements are small, soft and eased, scaled to his short limbs, never stretched to human proportions. His face stays smooth and never wrinkles, his eyes stay the same size, his mouth stays a tiny closed smile. He does not sway side to side. He ends in exactly the same pose and position as the first frame.\n\nWAVE\n0 to 1 second: he looks right at the viewer, happy to see them. 1 to 3.5 seconds: he raises one paw up beside his head, palm facing out, and waves twice, small and slow and friendly. 3.5 to 5 seconds: he lowers the paw back down to his side and stands still.\n\nWALK (6s)\n0 to 0.5 seconds: he turns to his left. 0.5 to 2.5 seconds: he takes three short steps to the side with a gentle weight shift from foot to foot, his body tipping very slightly with each step. 2.5 to 3.5 seconds: he turns around in a small curve. 3.5 to 5.5 seconds: he walks three short steps back to exactly where he started. 5.5 to 6 seconds: he turns to face the viewer again and stands still.\n\nCURIOUS\n0 to 1 second: he stands still facing the viewer. 1 to 1.5 seconds: his eyes catch something interesting just off frame to the left. 1.5 to 3 seconds: he tilts his whole body to one side like a puppy tilting its head, takes one small step toward it, and gives one slow blink. 3 to 3.8 seconds: he holds the tilt for a moment, wondering. 3.8 to 5 seconds: he straightens up, steps back to where he started and faces the viewer again.\n\nEXCITED\n0 to 1 second: he stands still facing the viewer. 1 to 1.5 seconds: he sees something wonderful right in front of him and his eyes close into happy upturned arcs, like ^^. 1.5 to 3.5 seconds: he claps his mitten paws together quickly three times in front of his chest and does a happy little stomp in place, left foot then right foot, his feet staying on the ground. 3.5 to 4.2 seconds: his eyes open again, still delighted. 4.2 to 5 seconds: his paws go back to his sides and he stands still, facing the viewer.\n\nSHY\n0 to 1 second: he stands still facing the viewer. 1 to 2 seconds: he gets bashful and brings both paws up to his cheeks. 2 to 3.5 seconds: he tucks himself in a little and turns his body slightly away, his eyes glancing back at the viewer. 3.5 to 5 seconds: he slowly turns back to face the viewer and lowers his paws to his sides.\n\nTURNAROUND\n0 to 5 seconds: he turns slowly in place a full 360 degrees with small shuffling steps, arms relaxed at his sides: first his side, then his smooth rounded back with no tail, then his other side, and he ends facing the viewer, standing still.",
+      "prompt_sha256": "ab841735666ab87debd8bc4d0bdbc91df0f34ba8e319450343407a7a2b91d7a5",
+      "prompt_source": "post"
+    },
+    {
+      "id": "x-2135152109733708033",
+      "title": "A giant dog takes over the set",
+      "takeaway": "Use the parked cars to judge the dog’s size.",
+      "body_notes": "After the clapperboard snaps, a giant dog enters the street and lowers its head toward the crew.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/gogokazu/status/2135152109733708033",
+      "source_urls": [
+        "https://x.com/gogokazu/status/2135152109733708033"
+      ],
+      "dedup_key": "https://x.com/gogokazu/status/2135152109733708033",
+      "category": "category-animation",
+      "content_file": "usecases/869.md",
+      "public_number": 869,
+      "type": "Demo",
+      "author_handle": "gogokazu",
+      "author_url": "https://x.com/gogokazu",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5cae901925044f.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5cae901925044f.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5cae901925044f.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "remix"
+      ]
+    },
+    {
+      "id": "x-2135122752843772154",
+      "title": "Outtakes from a tiny adventurer’s film",
+      "takeaway": "Watch what the pullback reveals around the sleeping hero.",
+      "body_notes": "The frame widens to include the crew, a camera and the equipment making the wind.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/miho_07/status/2135122752843772154",
+      "source_urls": [
+        "https://x.com/miho_07/status/2135122752843772154",
+        "https://x.com/miho_07/status/2135367958000246955"
+      ],
+      "dedup_key": "https://x.com/miho_07/status/2135122752843772154",
+      "category": "category-animation",
+      "content_file": "usecases/871.md",
+      "public_number": 871,
+      "type": "Demo",
+      "author_handle": "miho_07",
+      "author_url": "https://x.com/miho_07",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/28c5fcc2d6cd58.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/28c5fcc2d6cd58.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/28c5fcc2d6cd58.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "personification",
+        "remix"
+      ]
+    },
+    {
+      "id": "x-2135103021529088376",
+      "title": "Jolly and an onion at the kitchen table",
+      "takeaway": "Compare the outlines of Jolly and the onion.",
+      "body_notes": "Jolly holds the onion up at the table and changes expression while facing the camera.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/ikiware13/status/2135103021529088376",
+      "source_urls": [
+        "https://x.com/ikiware13/status/2135103021529088376"
+      ],
+      "dedup_key": "https://x.com/ikiware13/status/2135103021529088376",
+      "category": "category-animation",
+      "content_file": "usecases/873.md",
+      "public_number": 873,
+      "type": "Demo",
+      "author_handle": "ikiware13",
+      "author_url": "https://x.com/ikiware13",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1797300da9a720.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1797300da9a720.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1797300da9a720.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "personification"
+      ]
+    },
+    {
+      "id": "x-2135100712799604822",
+      "title": "Russian dialogue on the tennis court",
+      "takeaway": "Match the Russian dialogue to the animated mouths.",
+      "body_notes": "The creator tested lip sync with Muse Video 2 and used Seed Audio for voices and ambience on the tennis court.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/Scarab2000/status/2135100712799604822",
+      "source_urls": [
+        "https://x.com/Scarab2000/status/2135100712799604822"
+      ],
+      "dedup_key": "https://x.com/Scarab2000/status/2135100712799604822",
+      "category": "category-animation",
+      "content_file": "usecases/874.md",
+      "public_number": 874,
+      "type": "Demo",
+      "author_handle": "Scarab2000",
+      "author_url": "https://x.com/Scarab2000",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9d53a90704483a.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9d53a90704483a.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9d53a90704483a.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "dialogue"
+      ]
+    },
+    {
       "id": "x-2133850212523479528",
       "title": "From horror footage to a playable corridor",
       "takeaway": "Compare the screen movement with the controller input.",
@@ -20180,6 +20809,70 @@
       ]
     },
     {
+      "id": "x-2134897477522522499",
+      "title": "A kitchen song with a cup of tea",
+      "takeaway": "Watch the cup as the singer moves.",
+      "body_notes": "A white toy holds its tea in both hands at the kitchen counter while singing.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/Jimmy_kkj/status/2134897477522522499",
+      "source_urls": [
+        "https://x.com/Jimmy_kkj/status/2134897477522522499"
+      ],
+      "dedup_key": "https://x.com/Jimmy_kkj/status/2134897477522522499",
+      "category": "category-music",
+      "content_file": "usecases/851.md",
+      "public_number": 851,
+      "type": "Demo",
+      "author_handle": "Jimmy_kkj",
+      "author_url": "https://x.com/Jimmy_kkj",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f51b85a19fcb20.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f51b85a19fcb20.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f51b85a19fcb20.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "personification"
+      ]
+    },
+    {
+      "id": "x-2135113502771777741",
+      "title": "I Ain’t Down, a cinematic music video",
+      "takeaway": "Track the same figure through different night scenes.",
+      "body_notes": "The creator credits Muse Video 2, Midjourney and Suno and describes editing the music video in Resolve.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/ogzkblyhn/status/2135113502771777741",
+      "source_urls": [
+        "https://x.com/ogzkblyhn/status/2135113502771777741"
+      ],
+      "dedup_key": "https://x.com/ogzkblyhn/status/2135113502771777741",
+      "category": "category-music",
+      "content_file": "usecases/872.md",
+      "public_number": 872,
+      "type": "Demo",
+      "author_handle": "ogzkblyhn",
+      "author_url": "https://x.com/ogzkblyhn",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ]
+    },
+    {
       "id": "x-2134084510405046445",
       "title": "Four interviews away from the studio",
       "takeaway": "Listen for pauses as each speaker turns toward the microphone.",
@@ -21204,6 +21897,39 @@
       "expected_public_visual_count": 1,
       "comparison": false,
       "tags": []
+    },
+    {
+      "id": "x-2135155097755631843",
+      "title": "Dialogue, a backflip and a wardrobe change",
+      "takeaway": "Compare speech, body movement and clothing in one edit.",
+      "body_notes": "The vertical video moves from a conversation at a bun shop to a backflip and a wardrobe change.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/ccb117117/status/2135155097755631843",
+      "source_urls": [
+        "https://x.com/ccb117117/status/2135155097755631843"
+      ],
+      "dedup_key": "https://x.com/ccb117117/status/2135155097755631843",
+      "category": "category-tutorial",
+      "content_file": "usecases/868.md",
+      "public_number": 868,
+      "type": "Tutorial",
+      "author_handle": "ccb117117",
+      "author_url": "https://x.com/ccb117117",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "dialogue",
+        "action"
+      ]
     },
     {
       "id": "x-2133382600681209881",
@@ -26963,6 +27689,101 @@
       "expected_public_visual_count": 1,
       "comparison": false,
       "tags": []
+    },
+    {
+      "id": "x-2134881636701581699",
+      "title": "A building sign spells out Muse",
+      "takeaway": "Keep an eye on the roofline.",
+      "body_notes": "The camera stays still as the letters of Muse appear on a rooftop sign.",
+      "date": "2026-12-21",
+      "source_url": "https://x.com/WonderCreators/status/2134881636701581699",
+      "source_urls": [
+        "https://x.com/WonderCreators/status/2134881636701581699"
+      ],
+      "dedup_key": "https://x.com/WonderCreators/status/2134881636701581699",
+      "category": "category-experiment",
+      "content_file": "usecases/853.md",
+      "public_number": 853,
+      "type": "Demo",
+      "author_handle": "WonderCreators",
+      "author_url": "https://x.com/WonderCreators",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2d2115f802cccb.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2d2115f802cccb.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2d2115f802cccb.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": []
+    },
+    {
+      "id": "x-2134334868129517668",
+      "title": "Two models follow the same evening run",
+      "takeaway": "Compare the stride as the runner reaches the water.",
+      "body_notes": "Muse Video 2 is on the left and Seedance 2.5 on the right. Both sequences start indoors with the shoes.",
+      "date": "2026-12-19",
+      "source_url": "https://x.com/gianlucasrgnt/status/2134334868129517668",
+      "source_urls": [
+        "https://x.com/gianlucasrgnt/status/2134334868129517668"
+      ],
+      "dedup_key": "https://x.com/gianlucasrgnt/status/2134334868129517668",
+      "category": "category-experiment",
+      "content_file": "usecases/863.md",
+      "public_number": 863,
+      "type": "Evaluation",
+      "author_handle": "gianlucasrgnt",
+      "author_url": "https://x.com/gianlucasrgnt",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/193d4bfdf3995d.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/193d4bfdf3995d.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/193d4bfdf3995d.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": true,
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "id": "x-2134429593792627180",
+      "title": "Four models take the fight and elevator tests",
+      "takeaway": "Compare the fight choreography with the silent exchange.",
+      "body_notes": "Four labeled versions move from a fight to an elevator scene in which gestures replace dialogue.",
+      "date": "2026-12-19",
+      "source_url": "https://x.com/JSFILMZ0412/status/2134429593792627180",
+      "source_urls": [
+        "https://x.com/JSFILMZ0412/status/2134429593792627180"
+      ],
+      "dedup_key": "https://x.com/JSFILMZ0412/status/2134429593792627180",
+      "category": "category-experiment",
+      "content_file": "usecases/864.md",
+      "public_number": 864,
+      "type": "Evaluation",
+      "author_handle": "JSFILMZ0412",
+      "author_url": "https://x.com/JSFILMZ0412",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08984e9574c38a.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08984e9574c38a.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08984e9574c38a.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": true,
+      "tags": [
+        "acting",
+        "action"
+      ]
     }
   ]
 }

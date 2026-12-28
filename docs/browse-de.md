@@ -4,23 +4,23 @@
 
 Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die verwendeten Techniken haben. Klicke auf den Titel, um die Details zu sehen.
 
-- [Sprechende Avatare vor der Kamera](#tag-talking-avatar) (54)
-- [Rollendarstellung](#tag-acting) (112)
-- [Gespräche mit mehreren Personen](#tag-dialogue) (62)
+- [Sprechende Avatare vor der Kamera](#tag-talking-avatar) (55)
+- [Rollendarstellung](#tag-acting) (123)
+- [Gespräche mit mehreren Personen](#tag-dialogue) (68)
 - [Fortlaufende Handlung](#tag-serial) (154)
-- [Actionszenen](#tag-action) (125)
-- [Personifizierung](#tag-personification) (60)
+- [Actionszenen](#tag-action) (129)
+- [Personifizierung](#tag-personification) (68)
 - [Animierte Comics](#tag-comics) (15)
 - [Videos nachstellen](#tag-recreation) (10)
-- [Videos umgestalten](#tag-remix) (13)
+- [Videos umgestalten](#tag-remix) (15)
 - [Schnitt im Takt der Musik](#tag-beat-sync) (10)
-- [Modellvergleiche](#comparisons) (30)
-- [Vollständige Prompts](#prompts) (45)
-- [Ohne Tags](#untagged) (355)
+- [Modellvergleiche](#comparisons) (32)
+- [Vollständige Prompts](#prompts) (48)
+- [Ohne Tags](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Sprechende Avatare vor der Kamera (54)
+## Sprechende Avatare vor der Kamera (55)
 
 - [5 · Drei Selfies im Gehen](../usecases/de/005.md)
 - [12 · Ein Selfie-Text, zwei Vortragsweisen](../usecases/de/012.md)
@@ -76,12 +76,13 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [273 · Ein Walkman-Test in London 1983](../usecases/de/273.md)
 - [285 · Störung bei einer Straßenreportage](../usecases/de/285.md)
 - [602 · Pizzatest direkt am Ofen](../usecases/de/602.md)
+- [862 · Hautpflege vor der Handykamera](../usecases/de/862.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-acting"></a>
 
-## Rollendarstellung (112)
+## Rollendarstellung (123)
 
 - [12 · Ein Selfie-Text, zwei Vortragsweisen](../usecases/de/012.md)
 - [13 · Ein Gespräch auf dem Sofa](../usecases/de/013.md)
@@ -195,12 +196,23 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [844 · Eine Großmutter erlebt einen Spuk](../usecases/de/844.md)
 - [845 · Ein kaputtes Andenken in der Werkstatt](../usecases/de/845.md)
 - [846 · Ein Pfannkuchen trifft auf einen Deckenventilator](../usecases/de/846.md)
+- [852 · Ein Geschenk für jede Hand](../usecases/de/852.md)
+- [854 · Sonnenbrille im Modegeschäft](../usecases/de/854.md)
+- [856 · Noch eine Änderung für den Plüschcutter](../usecases/de/856.md)
+- [857 · Abschied bei Sonnenuntergang in einer Einstellung](../usecases/de/857.md)
+- [858 · Sechs Schleifen aus einer Zeichnung](../usecases/de/858.md)
+- [859 · Porträt mit feststehendem Handy](../usecases/de/859.md)
+- [864 · Vier Modelle im Kampf und im Aufzug](../usecases/de/864.md)
+- [865 · Ein Anruf am Steuer](../usecases/de/865.md)
+- [867 · Morgengruß mit Jolly](../usecases/de/867.md)
+- [870 · Das falsche Taxi im Regen](../usecases/de/870.md)
+- [872 · Nachtbilder im Musikvideo I Ain’t Down](../usecases/de/872.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Gespräche mit mehreren Personen (62)
+## Gespräche mit mehreren Personen (68)
 
 - [13 · Ein Gespräch auf dem Sofa](../usecases/de/013.md)
 - [50 · Zwei Köche streiten über Zwiebeln](../usecases/de/050.md)
@@ -264,6 +276,12 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [815 · Ein Komponist und ein Hund erwarten das Urteil](../usecases/de/815.md)
 - [816 · Ein Gespräch im Serverraum](../usecases/de/816.md)
 - [826 · Ein Gespräch vor der Abfahrt des Zugs](../usecases/de/826.md)
+- [857 · Abschied bei Sonnenuntergang in einer Einstellung](../usecases/de/857.md)
+- [861 · Ein Plüschgast beim Speeddating](../usecases/de/861.md)
+- [865 · Ein Anruf am Steuer](../usecases/de/865.md)
+- [866 · Ein Anruf über Sprachgrenzen hinweg](../usecases/de/866.md)
+- [868 · Dialog, Rückwärtssalto und Kostümwechsel](../usecases/de/868.md)
+- [874 · Russischer Dialog auf dem Tennisplatz](../usecases/de/874.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -430,7 +448,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="tag-action"></a>
 
-## Actionszenen (125)
+## Actionszenen (129)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [2 · Sechs Modelle für Wokfeuer und Schwertkampf](../usecases/de/002.md)
@@ -557,12 +575,16 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [825 · Ein Hunderudel im Schulflur](../usecases/de/825.md)
 - [834 · Franklin und Lincoln treten zum Käfigkampf an](../usecases/de/834.md)
 - [835 · Ein Veteran trifft auf eine riesige Wildkatze](../usecases/de/835.md)
+- [860 · Ein Plüschtier im Ring](../usecases/de/860.md)
+- [863 · Zwei Modelle zeigen denselben Abendlauf](../usecases/de/863.md)
+- [864 · Vier Modelle im Kampf und im Aufzug](../usecases/de/864.md)
+- [868 · Dialog, Rückwärtssalto und Kostümwechsel](../usecases/de/868.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personifizierung (60)
+## Personifizierung (68)
 
 - [105 · Ein Maskottchen gleitet aus dem Gespräch](../usecases/de/105.md)
 - [127 · Runder Plüsch am Straßenmikrofon](../usecases/de/127.md)
@@ -624,6 +646,14 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [800 · Ein Haushaltsroboter kündigt](../usecases/de/800.md)
 - [833 · Eine Schildkröte flieht auf dem Saugroboter](../usecases/de/833.md)
 - [836 · Katze und Hund veröffentlichen ihre Software](../usecases/de/836.md)
+- [850 · Der Schlitten aus der Spielzeugwerkstatt](../usecases/de/850.md)
+- [851 · Ein Lied mit einer Tasse Tee](../usecases/de/851.md)
+- [856 · Noch eine Änderung für den Plüschcutter](../usecases/de/856.md)
+- [860 · Ein Plüschtier im Ring](../usecases/de/860.md)
+- [861 · Ein Plüschgast beim Speeddating](../usecases/de/861.md)
+- [867 · Morgengruß mit Jolly](../usecases/de/867.md)
+- [871 · Pannen beim Dreh mit einem kleinen Abenteurer](../usecases/de/871.md)
+- [873 · Jolly und die Zwiebel am Tisch](../usecases/de/873.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -668,7 +698,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="tag-remix"></a>
 
-## Videos umgestalten (13)
+## Videos umgestalten (15)
 
 - [46 · Ein Video Einstellung für Einstellung neu besetzen](../usecases/de/046.md)
 - [53 · Vom gesprochenen Satz zum anderen Gesicht](../usecases/de/053.md)
@@ -683,6 +713,8 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [101 · Figurentausch an zwei Orten](../usecases/de/101.md)
 - [109 · Fahrradlieferung nach Einbruch der Dunkelheit](../usecases/de/109.md)
 - [524 · Eine Figur probiert Tierkostüme an](../usecases/de/524.md)
+- [869 · Ein riesiger Hund am Filmset](../usecases/de/869.md)
+- [871 · Pannen beim Dreh mit einem kleinen Abenteurer](../usecases/de/871.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -705,7 +737,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="comparisons"></a>
 
-## Modellvergleiche (30)
+## Modellvergleiche (32)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [2 · Sechs Modelle für Wokfeuer und Schwertkampf](../usecases/de/002.md)
@@ -737,12 +769,14 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [28 · Zwei Western auf der Jagd nach dem Zug](../usecases/de/028.md)
 - [29 · Zwei Körperkameras an der Pyramidenbaustelle](../usecases/de/029.md)
 - [30 · Zwei Spaziergänge mit einem Getränk auf Eis](../usecases/de/030.md)
+- [863 · Zwei Modelle zeigen denselben Abendlauf](../usecases/de/863.md)
+- [864 · Vier Modelle im Kampf und im Aufzug](../usecases/de/864.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="prompts"></a>
 
-## Vollständige Prompts (45)
+## Vollständige Prompts (48)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [37 · Sechs Modevorlagen vor dem Eiffelturm](../usecases/de/037.md)
@@ -789,12 +823,15 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [684 · Ein Erinnerungsalbum für zwei](../usecases/de/684.md)
 - [685 · Was der Assistent allein zu Hause macht](../usecases/de/685.md)
 - [686 · Ankunft im alten Konstantinopel](../usecases/de/686.md)
+- [857 · Abschied bei Sonnenuntergang in einer Einstellung](../usecases/de/857.md)
+- [858 · Sechs Schleifen aus einer Zeichnung](../usecases/de/858.md)
+- [859 · Porträt mit feststehendem Handy](../usecases/de/859.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="untagged"></a>
 
-## Ohne Tags (355)
+## Ohne Tags (357)
 
 - [3 · Eine Tuschelandschaft in zwei langen Einstellungen](../usecases/de/003.md)
 - [4 · Zwei Varianten eines rosa Trinkbechers](../usecases/de/004.md)
@@ -1151,5 +1188,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [839 · Besuch aus der Nachbarkabine](../usecases/de/839.md)
 - [842 · Ein Gespräch am Rand der Rallyestrecke](../usecases/de/842.md)
 - [848 · Ein Sturz unterbricht die Verabredung](../usecases/de/848.md)
+- [853 · Muse erscheint auf dem Dach](../usecases/de/853.md)
+- [855 · Ein Maskottchen im Vorspann](../usecases/de/855.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)

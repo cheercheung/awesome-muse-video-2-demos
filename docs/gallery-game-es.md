@@ -1,0 +1,102 @@
+# Muse Video 2 · 07 / 12
+
+[← 🎨 Animación y anime](gallery-animation-es.md) · [Volver a la galería](../README_es.md#menu) · [🎵 Videoclips musicales →](gallery-music-es.md)
+
+[en](gallery-game-en.md) · **es** · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
+
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (32)](browse-es.md#comparisons) · [Instrucciones de generación completas (48)](browse-es.md#prompts)
+
+<a id="category-game"></a>
+
+## 🎮 Creación de videojuegos
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-44"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a3f1959b9d63d7.gif" alt="№ 44" width="100%">][mv-preview]
+
+<div>
+
+[<b>De un vídeo de terror a un pasil&#8203;lo jugab&#8203;le</b>][mv-title]
+
+</div><a href="https://x.com/badxstudio"><div><sub>@badxstudio</sub></div></a><a href="../usecases/es/044.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-49"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/538422a910d4ff.gif" alt="№ 49" width="100%">][mv-preview]
+
+<div>
+
+[<b>Del comba&#8203;te con el jefe a la hoja de recur&#8203;sos</b>][mv-title]
+
+</div><a href="https://x.com/_MaxBlade"><div><sub>@_MaxBlade</sub></div></a><a href="../usecases/es/049.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-54"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/86944345c402b7.gif" alt="№ 54" width="100%">][mv-preview]
+
+<div>
+
+[<b>Cinco efect&#8203;os del fotog&#8203;rama clave al sombr&#8203;eador de video&#8203;juego&#8203;s</b>][mv-title]
+
+</div><a href="https://x.com/kevin_t_ngo"><div><sub>@kevin_t_ngo</sub></div></a><a href="../usecases/es/054.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-57"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3aa0a8dd87053b.gif" alt="№ 57" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un encue&#8203;ntro con una criat&#8203;ura recre&#8203;ado en código</b>][mv-title]
+
+</div><a href="https://x.com/anshuc"><div><sub>@anshuc</sub></div></a><a href="../usecases/es/057.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-58"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e33b99ee5dd60b.gif" alt="№ 58" width="100%">][mv-preview]
+
+<div>
+
+[<b>De estal&#8203;lido mágico a efecto de video&#8203;juego</b>][mv-title]
+
+</div><a href="https://x.com/kevin_t_ngo"><div><sub>@kevin_t_ngo</sub></div></a><a href="../usecases/es/058.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-505"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ff8c53ee0402e9.gif" alt="№ 505" width="100%">][mv-preview]
+
+<div>
+
+[<b>Dos robots en un juego de lucha pixel&#8203;ado</b>][mv-title]
+
+</div><a href="https://x.com/Ror_Fly"><div><sub>@Ror_Fly</sub></div></a><a href="../usecases/es/505.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-552"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/983b27b0808b63.gif" alt="№ 552" width="100%">][mv-preview]
+
+<div>
+
+[<b>Una batal&#8203;la isomé&#8203;trica con una criat&#8203;ura gelat&#8203;inosa</b>][mv-title]
+
+</div><a href="https://x.com/gamemangaanime"><div><sub>@gamemangaanime</sub></div></a><a href="../usecases/es/552.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-571"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/29e0354a8d34b3.gif" alt="№ 571" width="100%">][mv-preview]
+
+<div>
+
+[<b>Cuatro perso&#8203;najes de juego entran en un bosque</b>][mv-title]
+
+</div><a href="https://x.com/drops609"><div><sub>@drops609</sub></div></a><a href="../usecases/es/571.md">Detalles</a>
+
+</td><td width="33%" valign="top"></td></tr>
+</table>
+
+[← 🎨 Animación y anime](gallery-animation-es.md) · [Volver a la galería](../README_es.md#menu) · [🎵 Videoclips musicales →](gallery-music-es.md)
+
+[mv-preview]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_preview#playground
+[mv-title]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_title#playground

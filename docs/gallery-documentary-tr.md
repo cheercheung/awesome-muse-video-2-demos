@@ -1,0 +1,288 @@
+# Muse Video 2 · 11 / 12
+
+[← 📚 Eğitim ve bilim videoları](gallery-tutorial-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🧪 Yaratıcı denemeler →](gallery-experiment-tr.md)
+
+[en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · **tr** · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
+
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (48)](browse-tr.md#prompts)
+
+<a id="category-documentary"></a>
+
+## 🏛️ Belgeseller ve tarihî canlandırmalar
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-29"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/327df94ee60fb5.gif" alt="№ 29" width="100%">][mv-preview]
+
+<div>
+
+[<b>Piram&#8203;it sahas&#8203;ında iki yaka kamer&#8203;ası</b>][mv-title]
+
+</div><a href="https://x.com/0xPrajwal_"><div><sub>@0xPrajwal_</sub></div></a><a href="../usecases/tr/029.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-68"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7935245e4d4bd8.gif" alt="№ 68" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sonra&#8203;dan sesle&#8203;ndiri&#8203;len dağ yürüy&#8203;üşü</b>][mv-title]
+
+</div><a href="https://x.com/lyra_x_jp"><div><sub>@lyra_x_jp</sub></div></a><a href="../usecases/tr/068.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-71"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9682e13900d082.gif" alt="№ 71" width="100%">][mv-preview]
+
+<div>
+
+[<b>Çekim tasla&#8203;ğında bir yaz günü</b>][mv-title]
+
+</div><a href="https://x.com/SDT_side"><div><sub>@SDT_side</sub></div></a><a href="../usecases/tr/071.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-77"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/219ae0895565c4.gif" alt="№ 77" width="100%">][mv-preview]
+
+<div>
+
+[<b>Yerel haber arşiv&#8203;ini canla&#8203;ndırm&#8203;ak</b>][mv-title]
+
+</div><a href="https://x.com/gavinpurcell"><div><sub>@gavinpurcell</sub></div></a><a href="../usecases/tr/077.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-95"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d3fa93b811445a.gif" alt="№ 95" width="100%">][mv-preview]
+
+<div>
+
+[<b>İki yüzyı&#8203;lda trenin gelişi</b>][mv-title]
+
+</div><a href="https://x.com/MeganTec"><div><sub>@MeganTec</sub></div></a><a href="../usecases/tr/095.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-276"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3444dd46eba595.gif" alt="№ 276" width="100%">][mv-preview]
+
+<div>
+
+[<b>1970’lerde Tokyo</b>][mv-title]
+
+</div><a href="https://x.com/BariqRifki"><div><sub>@BariqRifki</sub></div></a><a href="../usecases/tr/276.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-277"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dc2002a8c37cfe.gif" alt="№ 277" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tribü&#8203;nden bir 1986 golü</b>][mv-title]
+
+</div><a href="https://x.com/maxescu"><div><sub>@maxescu</sub></div></a><a href="../usecases/tr/277.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-279"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/59e219a32f45ca.gif" alt="№ 279" width="100%">][mv-preview]
+
+<div>
+
+[<b>Paris’te 14-bis’in kalkı&#8203;şını izlem&#8203;ek</b>][mv-title]
+
+</div><a href="https://x.com/Preda2005"><div><sub>@Preda2005</sub></div></a><a href="../usecases/tr/279.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-280"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1577f1c76dd215.gif" alt="№ 280" width="100%">][mv-preview]
+
+<div>
+
+[<b>Pompe&#8203;ii üzeri&#8203;nde hayalî patla&#8203;ma</b>][mv-title]
+
+</div><a href="https://x.com/DerwinPrieto"><div><sub>@DerwinPrieto</sub></div></a><a href="../usecases/tr/280.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-281"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a4134ee5ac783.gif" alt="№ 281" width="100%">][mv-preview]
+
+<div>
+
+[<b>Türki&#8203;ye’de hayal edilen bir kasım sabahı</b>][mv-title]
+
+</div><a href="https://x.com/WolfRiccardo"><div><sub>@WolfRiccardo</sub></div></a><a href="../usecases/tr/281.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-294"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7ade06fe1d9fe5.gif" alt="№ 294" width="100%">][mv-preview]
+
+<div>
+
+[<b>El kamer&#8203;asınd&#8203;an tarihî buluş&#8203;ma</b>][mv-title]
+
+</div><a href="https://x.com/maxescu"><div><sub>@maxescu</sub></div></a><a href="../usecases/tr/294.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-296"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a386b6155c8cd1.gif" alt="№ 296" width="100%">][mv-preview]
+
+<div>
+
+[<b>Minya&#8203;türde dört nehir geçişi</b>][mv-title]
+
+</div><a href="https://x.com/cgnot996"><div><sub>@cgnot996</sub></div></a><a href="../usecases/tr/296.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-303"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/764b8d0ea03f4b.gif" alt="№ 303" width="100%">][mv-preview]
+
+<div>
+
+[<b>Eski pazar&#8203;da siyah beyaz yürüy&#8203;üş</b>][mv-title]
+
+</div><a href="https://x.com/gizakdag"><div><sub>@gizakdag</sub></div></a><a href="../usecases/tr/303.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-316"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ac6d168024798e.gif" alt="№ 316" width="100%">][mv-preview]
+
+<div>
+
+[<b>Eski telef&#8203;ondan ramen molası</b>][mv-title]
+
+</div><a href="https://x.com/itsshara_ai"><div><sub>@itsshara_ai</sub></div></a><a href="../usecases/tr/316.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-326"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cd84c513264a7f.gif" alt="№ 326" width="100%">][mv-preview]
+
+<div>
+
+[<b>At sırtı&#8203;ndan dağ geçişi</b>][mv-title]
+
+</div><a href="https://x.com/servasyy_ai"><div><sub>@servasyy_ai</sub></div></a><a href="../usecases/tr/326.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-327"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/66b37e9f0fcdbd.gif" alt="№ 327" width="100%">][mv-preview]
+
+<div>
+
+[<b>Dereyi geçen benek&#8203;li kedi</b>][mv-title]
+
+</div><a href="https://x.com/ZaraIrahh"><div><sub>@ZaraIrahh</sub></div></a><a href="../usecases/tr/327.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-344"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4877f5f8cb3622.gif" alt="№ 344" width="100%">][mv-preview]
+
+<div>
+
+[<b>Göğüs kamer&#8203;asınd&#8203;an kıyıya çıkış</b>][mv-title]
+
+</div><a href="https://x.com/slash1sol"><div><sub>@slash1sol</sub></div></a><a href="../usecases/tr/344.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-346"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0191562915b9ae.gif" alt="№ 346" width="100%">][mv-preview]
+
+<div>
+
+[<b>Ressa&#8203;mın gözün&#8203;den yıldı&#8203;zlı gökyü&#8203;zü</b>][mv-title]
+
+</div><a href="https://x.com/madmadhere"><div><sub>@madmadhere</sub></div></a><a href="../usecases/tr/346.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-368"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/27a2bbec3f63a2.gif" alt="№ 368" width="100%">][mv-preview]
+
+<div>
+
+[<b>Jura kıyıl&#8203;arınd&#8203;a doğa belge&#8203;seli</b>][mv-title]
+
+</div><a href="https://x.com/alextalksai"><div><sub>@alextalksai</sub></div></a><a href="../usecases/tr/368.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-371"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f6ed7ad35b0349.gif" alt="№ 371" width="100%">][mv-preview]
+
+<div>
+
+[<b>Taraf&#8203;tar 1986 maçını kayde&#8203;diyor</b>][mv-title]
+
+</div><a href="https://x.com/bruceradley"><div><sub>@bruceradley</sub></div></a><a href="../usecases/tr/371.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-373"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ff86da2d5f9386.gif" alt="№ 373" width="100%">][mv-preview]
+
+<div>
+
+[<b>New York’ta güver&#8203;cin hizas&#8203;ında bir gün</b>][mv-title]
+
+</div><a href="https://x.com/mattknowsai"><div><sub>@mattknowsai</sub></div></a><a href="../usecases/tr/373.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-386"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6aca380085d590.gif" alt="№ 386" width="100%">][mv-preview]
+
+<div>
+
+[<b>Yanlış ayakla gol</b>][mv-title]
+
+</div><a href="https://x.com/yushihu98"><div><sub>@yushihu98</sub></div></a><a href="../usecases/tr/386.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-457"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a48fb79323ca02.gif" alt="№ 457" width="100%">][mv-preview]
+
+<div>
+
+[<b>Klasik ralli otomo&#8203;bili keskin viraj&#8203;da</b>][mv-title]
+
+</div><a href="https://x.com/OchoaLabs"><div><sub>@OchoaLabs</sub></div></a><a href="../usecases/tr/457.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-465"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d6dd8750c9005c.gif" alt="№ 465" width="100%">][mv-preview]
+
+<div>
+
+[<b>Stady&#8203;um kamer&#8203;asınd&#8203;a bir taraf&#8203;tar</b>][mv-title]
+
+</div><a href="https://x.com/swiat_ai"><div><sub>@swiat_ai</sub></div></a><a href="../usecases/tr/465.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-481"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/752c9f359cdc7c.gif" alt="№ 481" width="100%">][mv-preview]
+
+<div>
+
+[<b>Bir seyir&#8203;cinin gözün&#8203;den 1985’te Wembl&#8203;ey</b>][mv-title]
+
+</div><a href="https://x.com/marcvidal"><div><sub>@marcvidal</sub></div></a><a href="../usecases/tr/481.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-492"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a3238ba2234c6.gif" alt="№ 492" width="100%">][mv-preview]
+
+<div>
+
+[<b>Şefin gözün&#8203;den orkes&#8203;tra</b>][mv-title]
+
+</div><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="../usecases/tr/492.md">Detay</a>
+
+</td><td width="33%" valign="top"></td></tr>
+</table>
+
+[← 📚 Eğitim ve bilim videoları](gallery-tutorial-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🧪 Yaratıcı denemeler →](gallery-experiment-tr.md)
+
+[mv-preview]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_preview#playground
+[mv-title]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_title#playground

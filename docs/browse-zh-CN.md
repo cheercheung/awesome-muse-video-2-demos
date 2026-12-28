@@ -4,23 +4,23 @@
 
 每个案例归入一个应用场景，可以有多个玩法标签。点击标题查看详情。
 
-- [数字人口播](#tag-talking-avatar) (54)
-- [角色表演](#tag-acting) (112)
-- [多人对话](#tag-dialogue) (62)
+- [数字人口播](#tag-talking-avatar) (55)
+- [角色表演](#tag-acting) (123)
+- [多人对话](#tag-dialogue) (68)
 - [连续剧情](#tag-serial) (154)
-- [动作演绎](#tag-action) (125)
-- [万物拟人](#tag-personification) (60)
+- [动作演绎](#tag-action) (129)
+- [万物拟人](#tag-personification) (68)
 - [漫画动起来](#tag-comics) (15)
 - [视频复刻](#tag-recreation) (10)
-- [视频改造](#tag-remix) (13)
+- [视频改造](#tag-remix) (15)
 - [音乐卡点](#tag-beat-sync) (10)
-- [模型对比](#comparisons) (30)
-- [完整提示词](#prompts) (45)
-- [未标注玩法](#untagged) (355)
+- [模型对比](#comparisons) (32)
+- [完整提示词](#prompts) (48)
+- [未标注玩法](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## 数字人口播 (54)
+## 数字人口播 (55)
 
 - [5 · 三段边走边说的自拍](../usecases/zh-CN/005.md)
 - [12 · 同一段自拍台词的两种说法](../usecases/zh-CN/012.md)
@@ -76,12 +76,13 @@
 - [273 · 1983 年伦敦街头的随身听评测](../usecases/zh-CN/273.md)
 - [285 · 街头报道中的意外插曲](../usecases/zh-CN/285.md)
 - [602 · 烤炉边的披萨试吃](../usecases/zh-CN/602.md)
+- [862 · 对着手机演示护肤步骤](../usecases/zh-CN/862.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="tag-acting"></a>
 
-## 角色表演 (112)
+## 角色表演 (123)
 
 - [12 · 同一段自拍台词的两种说法](../usecases/zh-CN/012.md)
 - [13 · 沙发上的双人对话](../usecases/zh-CN/013.md)
@@ -195,12 +196,23 @@
 - [844 · 奶奶遇上闹鬼](../usecases/zh-CN/844.md)
 - [845 · 作坊里的破损纪念品](../usecases/zh-CN/845.md)
 - [846 · 煎饼撞上吊扇](../usecases/zh-CN/846.md)
+- [852 · 两只手接住两份节日礼物](../usecases/zh-CN/852.md)
+- [854 · 服装店里的墨镜表情戏](../usecases/zh-CN/854.md)
+- [856 · 毛绒剪辑师又要返工](../usecases/zh-CN/856.md)
+- [857 · 日落前的三十秒告别](../usecases/zh-CN/857.md)
+- [858 · 一张角色图做出六种循环动作](../usecases/zh-CN/858.md)
+- [859 · 固定手机机位下的人像短片](../usecases/zh-CN/859.md)
+- [864 · 四款模型的打斗戏与电梯戏](../usecases/zh-CN/864.md)
+- [865 · 驾驶座上的一通电话](../usecases/zh-CN/865.md)
+- [867 · 和 Jolly 一起挥手说早安](../usecases/zh-CN/867.md)
+- [870 · 雨夜抢错了出租车](../usecases/zh-CN/870.md)
+- [872 · 《I Ain’t Down》叙事音乐短片](../usecases/zh-CN/872.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## 多人对话 (62)
+## 多人对话 (68)
 
 - [13 · 沙发上的双人对话](../usecases/zh-CN/013.md)
 - [50 · 两名厨师为洋葱争吵](../usecases/zh-CN/050.md)
@@ -264,6 +276,12 @@
 - [815 · 作曲家和狗等候结果](../usecases/zh-CN/815.md)
 - [816 · 服务器机房里的交谈](../usecases/zh-CN/816.md)
 - [826 · 列车开走前的对话](../usecases/zh-CN/826.md)
+- [857 · 日落前的三十秒告别](../usecases/zh-CN/857.md)
+- [861 · 毛绒嘉宾参加速配节目](../usecases/zh-CN/861.md)
+- [865 · 驾驶座上的一通电话](../usecases/zh-CN/865.md)
+- [866 · 沙漠里的跨语言电话](../usecases/zh-CN/866.md)
+- [868 · 包子铺对白、后空翻和换装](../usecases/zh-CN/868.md)
+- [874 · 网球场上的俄语对白](../usecases/zh-CN/874.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
@@ -430,7 +448,7 @@
 
 <a id="tag-action"></a>
 
-## 动作演绎 (125)
+## 动作演绎 (129)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [2 · 六款模型演绎锅火与剑招](../usecases/zh-CN/002.md)
@@ -557,12 +575,16 @@
 - [825 · 学校走廊里的一群狗](../usecases/zh-CN/825.md)
 - [834 · 富兰克林和林肯参加笼斗](../usecases/zh-CN/834.md)
 - [835 · 老兵迎战巨型野猫](../usecases/zh-CN/835.md)
+- [860 · 毛绒选手上擂台](../usecases/zh-CN/860.md)
+- [863 · 同一段夜跑的双模型对照](../usecases/zh-CN/863.md)
+- [864 · 四款模型的打斗戏与电梯戏](../usecases/zh-CN/864.md)
+- [868 · 包子铺对白、后空翻和换装](../usecases/zh-CN/868.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="tag-personification"></a>
 
-## 万物拟人 (60)
+## 万物拟人 (68)
 
 - [105 · 吉祥物滑出谈话现场](../usecases/zh-CN/105.md)
 - [127 · 圆滚滚的毛绒玩偶接受街访](../usecases/zh-CN/127.md)
@@ -624,6 +646,14 @@
 - [800 · 家用机器人递交辞呈](../usecases/zh-CN/800.md)
 - [833 · 陆龟坐扫地机器人出逃](../usecases/zh-CN/833.md)
 - [836 · 猫狗搭档的产品发布日](../usecases/zh-CN/836.md)
+- [850 · 玩偶工坊的圣诞雪橇](../usecases/zh-CN/850.md)
+- [851 · 小厨房里的茶杯歌](../usecases/zh-CN/851.md)
+- [856 · 毛绒剪辑师又要返工](../usecases/zh-CN/856.md)
+- [860 · 毛绒选手上擂台](../usecases/zh-CN/860.md)
+- [861 · 毛绒嘉宾参加速配节目](../usecases/zh-CN/861.md)
+- [867 · 和 Jolly 一起挥手说早安](../usecases/zh-CN/867.md)
+- [871 · 小冒险家的拍摄花絮](../usecases/zh-CN/871.md)
+- [873 · Jolly 和餐桌上的洋葱](../usecases/zh-CN/873.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
@@ -668,7 +698,7 @@
 
 <a id="tag-remix"></a>
 
-## 视频改造 (13)
+## 视频改造 (15)
 
 - [46 · 逐镜头换人重拍](../usecases/zh-CN/046.md)
 - [53 · 从人物原声到换脸示例](../usecases/zh-CN/053.md)
@@ -683,6 +713,8 @@
 - [101 · 在两个场景里换掉同一角色](../usecases/zh-CN/101.md)
 - [109 · 入夜后的自行车配送](../usecases/zh-CN/109.md)
 - [524 · 同一个角色试穿动物装](../usecases/zh-CN/524.md)
+- [869 · 巨型小狗闯入城市片场](../usecases/zh-CN/869.md)
+- [871 · 小冒险家的拍摄花絮](../usecases/zh-CN/871.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
@@ -705,7 +737,7 @@
 
 <a id="comparisons"></a>
 
-## 模型对比 (30)
+## 模型对比 (32)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [2 · 六款模型演绎锅火与剑招](../usecases/zh-CN/002.md)
@@ -737,12 +769,14 @@
 - [28 · 两部西部片里追赶火车的人](../usecases/zh-CN/028.md)
 - [29 · 两台随身相机记录金字塔工地](../usecases/zh-CN/029.md)
 - [30 · 手拿冰饮走过街头的两段竖屏视频](../usecases/zh-CN/030.md)
+- [863 · 同一段夜跑的双模型对照](../usecases/zh-CN/863.md)
+- [864 · 四款模型的打斗戏与电梯戏](../usecases/zh-CN/864.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="prompts"></a>
 
-## 完整提示词 (45)
+## 完整提示词 (48)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [37 · 埃菲尔铁塔前的六组时装参考](../usecases/zh-CN/037.md)
@@ -789,12 +823,15 @@
 - [684 · 两个人的回忆相册](../usecases/zh-CN/684.md)
 - [685 · 助手独自在家做什么](../usecases/zh-CN/685.md)
 - [686 · 抵达古代君士坦丁堡](../usecases/zh-CN/686.md)
+- [857 · 日落前的三十秒告别](../usecases/zh-CN/857.md)
+- [858 · 一张角色图做出六种循环动作](../usecases/zh-CN/858.md)
+- [859 · 固定手机机位下的人像短片](../usecases/zh-CN/859.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="untagged"></a>
 
-## 未标注玩法 (355)
+## 未标注玩法 (357)
 
 - [3 · 两个长镜头里的水墨山水](../usecases/zh-CN/003.md)
 - [4 · 同一只粉色随行杯的两种拍法](../usecases/zh-CN/004.md)
@@ -1151,5 +1188,7 @@
 - [839 · 隔壁隔间的访客](../usecases/zh-CN/839.md)
 - [842 · 拉力赛路旁的对话](../usecases/zh-CN/842.md)
 - [848 · 一跤打断了约会](../usecases/zh-CN/848.md)
+- [853 · 楼顶招牌逐字拼出 Muse](../usecases/zh-CN/853.md)
+- [855 · 吉祥物走进片头](../usecases/zh-CN/855.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)

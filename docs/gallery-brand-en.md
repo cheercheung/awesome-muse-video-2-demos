@@ -1,0 +1,185 @@
+# Muse Video 2 · 03 / 12
+
+[← 🛍️ Product showcases](gallery-product-en.md) · [Back to gallery](../README.md#menu) · [📱 Social shorts →](gallery-social-en.md)
+
+**en** · [es](gallery-brand-es.md) · [pt](gallery-brand-pt.md) · [ja](gallery-brand-ja.md) · [ko](gallery-brand-ko.md) · [de](gallery-brand-de.md) · [fr](gallery-brand-fr.md) · [tr](gallery-brand-tr.md) · [zh-TW](gallery-brand-zh-TW.md) · [zh-CN](gallery-brand-zh-CN.md) · [ru](gallery-brand-ru.md)
+
+[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (48)](browse-en.md#prompts)
+
+<a id="category-brand"></a>
+
+## 📣 Brand campaigns
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-48"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d3189b16eb04bd.gif" alt="№ 48" width="100%">][mv-preview]
+
+<div>
+
+[<b>A five-minute drama from a refer&#8203;ence ad</b>][mv-title]
+
+</div><a href="https://x.com/mikefutia"><div><sub>@mikefutia</sub></div></a><a href="../usecases/048.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-55"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/043664565180d8.gif" alt="№ 55" width="100%">][mv-preview]
+
+<div>
+
+[<b>A narra&#8203;ted guide to produ&#8203;cing an ad</b>][mv-title]
+
+</div><a href="https://x.com/wjsidiss"><div><sub>@wjsidiss</sub></div></a><a href="../usecases/055.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-221"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/30f3155fe910b4.gif" alt="№ 221" width="100%">][mv-preview]
+
+<div>
+
+[<b>A snack bag becom&#8203;es a comme&#8203;rcial</b>][mv-title]
+
+</div><a href="https://x.com/uroborosu_ai"><div><sub>@uroborosu_ai</sub></div></a><a href="../usecases/221.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-237"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8c1146ac178ead.gif" alt="№ 237" width="100%">][mv-preview]
+
+<div>
+
+[<b>A dog drives a pink conve&#8203;rtibl&#8203;e</b>][mv-title]
+
+</div><a href="https://x.com/abulu8"><div><sub>@abulu8</sub></div></a><a href="../usecases/237.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-246"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe558da1539e8.gif" alt="№ 246" width="100%">][mv-preview]
+
+<div>
+
+[<b>A produ&#8203;ct demo gets a second prese&#8203;nter</b>][mv-title]
+
+</div><a href="https://x.com/oggii_0"><div><sub>@oggii_0</sub></div></a><a href="../usecases/246.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-248"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/24f532e9e6c8be.gif" alt="№ 248" width="100%">][mv-preview]
+
+<div>
+
+[<b>Three tradi&#8203;ng cards come to life</b>][mv-title]
+
+</div><a href="https://x.com/0x0funky"><div><sub>@0x0funky</sub></div></a><a href="../usecases/248.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-257"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6b16e94b928b7c.gif" alt="№ 257" width="100%">][mv-preview]
+
+<div>
+
+[<b>A mascot sells a crois&#8203;sant</b>][mv-title]
+
+</div><a href="https://x.com/TSinvests"><div><sub>@TSinvests</sub></div></a><a href="../usecases/257.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-258"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0a9182301705cc.gif" alt="№ 258" width="100%">][mv-preview]
+
+<div>
+
+[<b>A mirror scene opens a skinc&#8203;are story</b>][mv-title]
+
+</div><a href="https://x.com/RonRauwerda"><div><sub>@RonRauwerda</sub></div></a><a href="../usecases/258.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-262"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/de1b891fe6bb18.gif" alt="№ 262" width="100%">][mv-preview]
+
+<div>
+
+[<b>A tooth&#8203;brush ends a battle scene</b>][mv-title]
+
+</div><a href="https://x.com/vikktorrrre"><div><sub>@vikktorrrre</sub></div></a><a href="../usecases/262.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-265"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/46f326eee5d4c8.gif" alt="№ 265" width="100%">][mv-preview]
+
+<div>
+
+[<b>One last surpr&#8203;ise at the car wash</b>][mv-title]
+
+</div><a href="https://x.com/ChillaiKalan__"><div><sub>@ChillaiKalan__</sub></div></a><a href="../usecases/265.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-268"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9274f5e98cfd1a.gif" alt="№ 268" width="100%">][mv-preview]
+
+<div>
+
+[<b>A noisy parrot sells headp&#8203;hones</b>][mv-title]
+
+</div><a href="https://x.com/gnzzalo_"><div><sub>@gnzzalo_</sub></div></a><a href="../usecases/268.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-270"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0c3f458441dd6a.gif" alt="№ 270" width="100%">][mv-preview]
+
+<div>
+
+[<b>White headp&#8203;hones on a city street</b>][mv-title]
+
+</div><a href="https://x.com/annepando"><div><sub>@annepando</sub></div></a><a href="../usecases/270.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-509"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2fe352192637a7.gif" alt="№ 509" width="100%">][mv-preview]
+
+<div>
+
+[<b>A cat and a whale in a showc&#8203;ase</b>][mv-title]
+
+</div><a href="https://x.com/karou2rikon"><div><sub>@karou2rikon</sub></div></a><a href="../usecases/509.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-555"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/01887b7e10ac50.gif" alt="№ 555" width="100%">][mv-preview]
+
+<div>
+
+[<b>A bucket mascot makes a friend</b>][mv-title]
+
+</div><a href="https://x.com/FuzzbucketAI"><div><sub>@FuzzbucketAI</sub></div></a><a href="../usecases/555.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-855"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/82cfff22a091a8.gif" alt="№ 855" width="100%">][mv-preview]
+
+<div>
+
+[<b>A mascot walks into a title card</b>][mv-title]
+
+</div><a href="https://x.com/erena0220"><div><sub>@erena0220</sub></div></a><a href="../usecases/855.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-866"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2eaf229f0ea3b2.gif" alt="№ 866" width="100%">][mv-preview]
+
+<div>
+
+[<b>A phone call across a desert langu&#8203;age barri&#8203;er</b>][mv-title]
+
+</div><a href="https://x.com/JooVoice"><div><sub>@JooVoice</sub></div></a><a href="../usecases/866.md">Details</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
+
+[← 🛍️ Product showcases](gallery-product-en.md) · [Back to gallery](../README.md#menu) · [📱 Social shorts →](gallery-social-en.md)
+
+[mv-preview]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_preview#playground
+[mv-title]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_title#playground

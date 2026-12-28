@@ -1,0 +1,567 @@
+# Muse Video 2 · 01 / 12
+
+[← 🧪 映像表現の実験](gallery-experiment-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [🛍️ 商品紹介 →](gallery-product-ja.md)
+
+[en](gallery-ugc-en.md) · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · **ja** · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · [fr](gallery-ugc-fr.md) · [tr](gallery-ugc-tr.md) · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
+
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (48)](browse-ja.md#prompts)
+
+<a id="category-ugc"></a>
+
+## 🤳 UGC（ユーザー投稿風）
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-5"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f2aedeaae6bef1.gif" alt="№ 5" width="100%">][mv-preview]
+
+<div>
+
+[<b>歩きながら&#8203;の自撮り3例</b>][mv-title]
+
+</div><a href="https://x.com/ladprofit"><div><sub>@ladprofit</sub></div></a><a href="../usecases/ja/005.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-23"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/010c74f674caab.gif" alt="№ 23" width="100%">][mv-preview]
+
+<div>
+
+[<b>車内の独白を2通りに演じる</b>][mv-title]
+
+</div><a href="https://x.com/meetshukla_"><div><sub>@meetshukla_</sub></div></a><a href="../usecases/ja/023.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-51"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d9e0d809d4558c.gif" alt="№ 51" width="100%">][mv-preview]
+
+<div>
+
+[<b>浜辺のイン&#8203;タビューに&#8203;響く2人の声</b>][mv-title]
+
+</div><a href="https://x.com/vladdubchak_x"><div><sub>@vladdubchak_x</sub></div></a><a href="../usecases/ja/051.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-100"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cf6a0f22725d26.gif" alt="№ 100" width="100%">][mv-preview]
+
+<div>
+
+[<b>2言語で紹介&#8203;する同じス&#8203;キンケア商&#8203;品</b>][mv-title]
+
+</div><a href="https://x.com/RonRauwerda"><div><sub>@RonRauwerda</sub></div></a><a href="../usecases/ja/100.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-111"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6b1b241e115f16.gif" alt="№ 111" width="100%">][mv-preview]
+
+<div>
+
+[<b>人物写真1枚から駐車&#8203;場での自撮&#8203;りへ</b>][mv-title]
+
+</div><a href="https://x.com/chrisonss"><div><sub>@chrisonss</sub></div></a><a href="../usecases/ja/111.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-114"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d4100f07ab7c9b.gif" alt="№ 114" width="100%">][mv-preview]
+
+<div>
+
+[<b>髪を結びな&#8203;がら話す</b>][mv-title]
+
+</div><a href="https://x.com/AiwithVinay"><div><sub>@AiwithVinay</sub></div></a><a href="../usecases/ja/114.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-123"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cf0b044331e991.gif" alt="№ 123" width="100%">][mv-preview]
+
+<div>
+
+[<b>髪をかき上&#8203;げる自撮り&#8203;のアップ</b>][mv-title]
+
+</div><a href="https://x.com/spwfeijen"><div><sub>@spwfeijen</sub></div></a><a href="../usecases/ja/123.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-128"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/375f2e12bf685d.gif" alt="№ 128" width="100%">][mv-preview]
+
+<div>
+
+[<b>暗がりで語&#8203;る旅の独白</b>][mv-title]
+
+</div><a href="https://x.com/jatinsapra"><div><sub>@jatinsapra</sub></div></a><a href="../usecases/ja/128.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-132"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5e1e01ca03b00e.gif" alt="№ 132" width="100%">][mv-preview]
+
+<div>
+
+[<b>寝室の窓辺&#8203;でのワンカ&#8203;ット</b>][mv-title]
+
+</div><a href="https://x.com/sakatayasha"><div><sub>@sakatayasha</sub></div></a><a href="../usecases/ja/132.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-154"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5591436aea89fc.gif" alt="№ 154" width="100%">][mv-preview]
+
+<div>
+
+[<b>笑顔からし&#8203;かめ面へ</b>][mv-title]
+
+</div><a href="https://x.com/matthieu_ai"><div><sub>@matthieu_ai</sub></div></a><a href="../usecases/ja/154.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-158"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5eef1140c09e84.gif" alt="№ 158" width="100%">][mv-preview]
+
+<div>
+
+[<b>文章の指示&#8203;だけで犬の&#8203;散歩</b>][mv-title]
+
+</div><a href="https://x.com/venturetwins"><div><sub>@venturetwins</sub></div></a><a href="../usecases/ja/158.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-159"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bab0e7661d5908.gif" alt="№ 159" width="100%">][mv-preview]
+
+<div>
+
+[<b>グループ通&#8203;話のフラン&#8203;ス語</b>][mv-title]
+
+</div><a href="https://x.com/MyBrainMoney"><div><sub>@MyBrainMoney</sub></div></a><a href="../usecases/ja/159.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-161"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d5ced7a55f0b31.gif" alt="№ 161" width="100%">][mv-preview]
+
+<div>
+
+[<b>自撮りから&#8203;まばたきと&#8203;指さしへ</b>][mv-title]
+
+</div><a href="https://x.com/mes28io"><div><sub>@mes28io</sub></div></a><a href="../usecases/ja/161.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-162"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/017e4d5a8cb0f1.gif" alt="№ 162" width="100%">][mv-preview]
+
+<div>
+
+[<b>手振りを交&#8203;えた台所の&#8203;自撮り</b>][mv-title]
+
+</div><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="../usecases/ja/162.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-167"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/df4d3b6f02cfd3.gif" alt="№ 167" width="100%">][mv-preview]
+
+<div>
+
+[<b>薄暗いレス&#8203;トランの人&#8203;物像</b>][mv-title]
+
+</div><a href="https://x.com/arcads_ai"><div><sub>@arcads_ai</sub></div></a><a href="../usecases/ja/167.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-169"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/451c016c538fea.gif" alt="№ 169" width="100%">][mv-preview]
+
+<div>
+
+[<b>赤い贈り物&#8203;を開ける</b>][mv-title]
+
+</div><a href="https://x.com/billelxyz"><div><sub>@billelxyz</sub></div></a><a href="../usecases/ja/169.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-172"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6e95c9524b7bb8.gif" alt="№ 172" width="100%">][mv-preview]
+
+<div>
+
+[<b>明るい部屋&#8203;を横切りな&#8203;がら話す</b>][mv-title]
+
+</div><a href="https://x.com/abxxai"><div><sub>@abxxai</sub></div></a><a href="../usecases/ja/172.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-175"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c967316ba94dc3.gif" alt="№ 175" width="100%">][mv-preview]
+
+<div>
+
+[<b>自宅から飾&#8203;らず伝える&#8203;近況</b>][mv-title]
+
+</div><a href="https://x.com/lukecarry_"><div><sub>@lukecarry_</sub></div></a><a href="../usecases/ja/175.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-184"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1ee70490b2cad1.gif" alt="№ 184" width="100%">][mv-preview]
+
+<div>
+
+[<b>反応のアッ&#8203;プから全身&#8203;の画へ</b>][mv-title]
+
+</div><a href="https://x.com/ErnestoSOFTWARE"><div><sub>@ErnestoSOFTWARE</sub></div></a><a href="../usecases/ja/184.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-218"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7dd415e4bb4e82.gif" alt="№ 218" width="100%">][mv-preview]
+
+<div>
+
+[<b>居間からカ&#8203;メラに向か&#8203;って商品紹&#8203;介</b>][mv-title]
+
+</div><a href="https://x.com/Mho_23"><div><sub>@Mho_23</sub></div></a><a href="../usecases/ja/218.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-220"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6f65c43cd136a9.gif" alt="№ 220" width="100%">][mv-preview]
+
+<div>
+
+[<b>照明1灯の下でフ&#8203;ィットネス&#8203;商品を紹介</b>][mv-title]
+
+</div><a href="https://x.com/rom1trs"><div><sub>@rom1trs</sub></div></a><a href="../usecases/ja/220.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-225"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/28b72e71b5aff9.gif" alt="№ 225" width="100%">][mv-preview]
+
+<div>
+
+[<b>自撮り風の&#8203;開封動画</b>][mv-title]
+
+</div><a href="https://x.com/Midhunnnnk"><div><sub>@Midhunnnnk</sub></div></a><a href="../usecases/ja/225.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-226"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/064687365ef558.gif" alt="№ 226" width="100%">][mv-preview]
+
+<div>
+
+[<b>商品画像1枚からヘア&#8203;ケアの手順&#8203;へ</b>][mv-title]
+
+</div><a href="https://x.com/LinusEkenstam"><div><sub>@LinusEkenstam</sub></div></a><a href="../usecases/ja/226.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-227"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/426b22a953fa01.gif" alt="№ 227" width="100%">][mv-preview]
+
+<div>
+
+[<b>おなじみの&#8203;構成で新商&#8203;品を紹介</b>][mv-title]
+
+</div><a href="https://x.com/tsumulog_ai"><div><sub>@tsumulog_ai</sub></div></a><a href="../usecases/ja/227.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-228"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c1e0c07d36bd59.gif" alt="№ 228" width="100%">][mv-preview]
+
+<div>
+
+[<b>自宅の自撮&#8203;りに入って&#8203;くるボトル</b>][mv-title]
+
+</div><a href="https://x.com/Ciri_ai"><div><sub>@Ciri_ai</sub></div></a><a href="../usecases/ja/228.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-229"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3ce5a92c8980d7.gif" alt="№ 229" width="100%">][mv-preview]
+
+<div>
+
+[<b>台所での実&#8203;演をアップ&#8203;で</b>][mv-title]
+
+</div><a href="https://x.com/Ciri_ai"><div><sub>@Ciri_ai</sub></div></a><a href="../usecases/ja/229.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-230"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e6132003ff21b7.gif" alt="№ 230" width="100%">][mv-preview]
+
+<div>
+
+[<b>薄暗い自撮&#8203;りを変える&#8203;卓上ランプ</b>][mv-title]
+
+</div><a href="https://x.com/Ciri_ai"><div><sub>@Ciri_ai</sub></div></a><a href="../usecases/ja/230.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-231"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c41e9351efc761.gif" alt="№ 231" width="100%">][mv-preview]
+
+<div>
+
+[<b>3つの視点か&#8203;ら見る調理&#8203;台のテスト</b>][mv-title]
+
+</div><a href="https://x.com/Ciri_ai"><div><sub>@Ciri_ai</sub></div></a><a href="../usecases/ja/231.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-232"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8e4078a2fa2e8b.gif" alt="№ 232" width="100%">][mv-preview]
+
+<div>
+
+[<b>自宅トレー&#8203;ニングのゴ&#8203;ムバンド</b>][mv-title]
+
+</div><a href="https://x.com/Ciri_ai"><div><sub>@Ciri_ai</sub></div></a><a href="../usecases/ja/232.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-233"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e9877831a67913.gif" alt="№ 233" width="100%">][mv-preview]
+
+<div>
+
+[<b>公園のベン&#8203;チに水のボ&#8203;トル</b>][mv-title]
+
+</div><a href="https://x.com/Ciri_ai"><div><sub>@Ciri_ai</sub></div></a><a href="../usecases/ja/233.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-234"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6a01a7af89f090.gif" alt="№ 234" width="100%">][mv-preview]
+
+<div>
+
+[<b>洗濯機の前&#8203;で洗濯用品&#8203;を紹介</b>][mv-title]
+
+</div><a href="https://x.com/Ciri_ai"><div><sub>@Ciri_ai</sub></div></a><a href="../usecases/ja/234.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-239"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/94875bbe100c2b.gif" alt="№ 239" width="100%">][mv-preview]
+
+<div>
+
+[<b>参照画像2枚からスキ&#8203;ンケア商品&#8203;を紹介</b>][mv-title]
+
+</div><a href="https://x.com/mr_alexlogan"><div><sub>@mr_alexlogan</sub></div></a><a href="../usecases/ja/239.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-240"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9dce36908e6489.gif" alt="№ 240" width="100%">][mv-preview]
+
+<div>
+
+[<b>帽子を主役&#8203;にした街頭&#8203;取材</b>][mv-title]
+
+</div><a href="https://x.com/nico16184"><div><sub>@nico16184</sub></div></a><a href="../usecases/ja/240.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-242"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/33f619c4d879bc.gif" alt="№ 242" width="100%">][mv-preview]
+
+<div>
+
+[<b>曲線を描く&#8203;黒い香水瓶</b>][mv-title]
+
+</div><a href="https://x.com/ShamsAmin56"><div><sub>@ShamsAmin56</sub></div></a><a href="../usecases/ja/242.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-243"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3856a73fa72708.gif" alt="№ 243" width="100%">][mv-preview]
+
+<div>
+
+[<b>スキンケア&#8203;を売り込む3つの方法</b>][mv-title]
+
+</div><a href="https://x.com/ichardrv"><div><sub>@ichardrv</sub></div></a><a href="../usecases/ja/243.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-244"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7a95c7ee6381bb.gif" alt="№ 244" width="100%">][mv-preview]
+
+<div>
+
+[<b>窓辺でワン&#8203;カットの商&#8203;品紹介</b>][mv-title]
+
+</div><a href="https://x.com/ladprofit"><div><sub>@ladprofit</sub></div></a><a href="../usecases/ja/244.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-247"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1b6915bbeba334.gif" alt="№ 247" width="100%">][mv-preview]
+
+<div>
+
+[<b>運転席から&#8203;スキンケア&#8203;の助言</b>][mv-title]
+
+</div><a href="https://x.com/zedmadeit"><div><sub>@zedmadeit</sub></div></a><a href="../usecases/ja/247.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-250"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2f52f51cbd89ad.gif" alt="№ 250" width="100%">][mv-preview]
+
+<div>
+
+[<b>6カットのス&#8203;キンケアC&#8203;M</b>][mv-title]
+
+</div><a href="https://x.com/rezkhere"><div><sub>@rezkhere</sub></div></a><a href="../usecases/ja/250.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-251"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ef3fc12e069acc.gif" alt="№ 251" width="100%">][mv-preview]
+
+<div>
+
+[<b>アイスコー&#8203;ヒーとさま&#8203;ようカメラ</b>][mv-title]
+
+</div><a href="https://x.com/alexconia"><div><sub>@alexconia</sub></div></a><a href="../usecases/ja/251.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-252"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3eda5e0ef4fb87.gif" alt="№ 252" width="100%">][mv-preview]
+
+<div>
+
+[<b>参照素材2点でシャツ&#8203;を実演</b>][mv-title]
+
+</div><a href="https://x.com/Parsats_eth"><div><sub>@Parsats_eth</sub></div></a><a href="../usecases/ja/252.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-254"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e7c835c86ce143.gif" alt="№ 254" width="100%">][mv-preview]
+
+<div>
+
+[<b>カールアイ&#8203;ロンのアッ&#8203;プ</b>][mv-title]
+
+</div><a href="https://x.com/hrithwik_"><div><sub>@hrithwik_</sub></div></a><a href="../usecases/ja/254.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-255"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/04a2f9ff696e2b.gif" alt="№ 255" width="100%">][mv-preview]
+
+<div>
+
+[<b>台所の食卓&#8203;で商品を紹&#8203;介</b>][mv-title]
+
+</div><a href="https://x.com/heyrobinai"><div><sub>@heyrobinai</sub></div></a><a href="../usecases/ja/255.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-256"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a263a736a64c3e.gif" alt="№ 256" width="100%">][mv-preview]
+
+<div>
+
+[<b>自動字幕付&#8203;きの青いボ&#8203;トル紹介</b>][mv-title]
+
+</div><a href="https://x.com/gangadhar__s"><div><sub>@gangadhar__s</sub></div></a><a href="../usecases/ja/256.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-260"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a51be858a3ac5c.gif" alt="№ 260" width="100%">][mv-preview]
+
+<div>
+
+[<b>ベロニカが&#8203;試す異色の&#8203;小道具2点</b>][mv-title]
+
+</div><a href="https://x.com/manxlab"><div><sub>@manxlab</sub></div></a><a href="../usecases/ja/260.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-261"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/585d4db69e7337.gif" alt="№ 261" width="100%">][mv-preview]
+
+<div>
+
+[<b>自宅で容器&#8203;のふたを開&#8203;ける</b>][mv-title]
+
+</div><a href="https://x.com/rjrazzle"><div><sub>@rjrazzle</sub></div></a><a href="../usecases/ja/261.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-267"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4d6c2470216f8c.gif" alt="№ 267" width="100%">][mv-preview]
+
+<div>
+
+[<b>ピンクのマ&#8203;スコットが&#8203;美容液を紹&#8203;介</b>][mv-title]
+
+</div><a href="https://x.com/1_picomimi"><div><sub>@1_picomimi</sub></div></a><a href="../usecases/ja/267.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-269"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9a7bb56ee7bd65.gif" alt="№ 269" width="100%">][mv-preview]
+
+<div>
+
+[<b>洗面所の鏡&#8203;に映る美顔&#8203;器</b>][mv-title]
+
+</div><a href="https://x.com/RonRauwerda"><div><sub>@RonRauwerda</sub></div></a><a href="../usecases/ja/269.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-341"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9b50b0bc8e5c5e.gif" alt="№ 341" width="100%">][mv-preview]
+
+<div>
+
+[<b>自撮りカメ&#8203;ラで巡る休&#8203;日</b>][mv-title]
+
+</div><a href="https://x.com/ZaraIrahh"><div><sub>@ZaraIrahh</sub></div></a><a href="../usecases/ja/341.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-367"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c2aafe1454c510.gif" alt="№ 367" width="100%">][mv-preview]
+
+<div>
+
+[<b>1977年の夜遊び&#8203;の支度</b>][mv-title]
+
+</div><a href="https://x.com/gelorria"><div><sub>@gelorria</sub></div></a><a href="../usecases/ja/367.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-602"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/aecf84c47a2e2f.gif" alt="№ 602" width="100%">][mv-preview]
+
+<div>
+
+[<b>窯のそばで&#8203;ピザを試食</b>][mv-title]
+
+</div><a href="https://x.com/CHIBIKURO_QnQ"><div><sub>@CHIBIKURO_QnQ</sub></div></a><a href="../usecases/ja/602.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-857"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d8d1fd883d072.gif" alt="№ 857" width="100%">][mv-preview]
+
+<div>
+
+[<b>夕暮れの別&#8203;れをワンカ&#8203;ットで</b>][mv-title]
+
+</div><a href="https://x.com/msjiaozhu"><div><sub>@msjiaozhu</sub></div></a><a href="../usecases/ja/857.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-859"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e462da917b32b9.gif" alt="№ 859" width="100%">][mv-preview]
+
+<div>
+
+[<b>固定したス&#8203;マホで撮る&#8203;ポートレー&#8203;ト</b>][mv-title]
+
+</div><a href="https://x.com/akxstcyy"><div><sub>@akxstcyy</sub></div></a><a href="../usecases/ja/859.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-862"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.gif" alt="№ 862" width="100%">][mv-preview]
+
+<div>
+
+[<b>スマホで見&#8203;せるスキン&#8203;ケア</b>][mv-title]
+
+</div><a href="https://x.com/OriSilver"><div><sub>@OriSilver</sub></div></a><a href="../usecases/ja/862.md">詳細</a>
+
+</td><td width="33%" valign="top"></td></tr>
+</table>
+
+[← 🧪 映像表現の実験](gallery-experiment-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [🛍️ 商品紹介 →](gallery-product-ja.md)
+
+[mv-preview]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_preview#playground
+[mv-title]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_title#playground

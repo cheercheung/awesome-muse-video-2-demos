@@ -54,7 +54,8 @@
     "show_promotion": false,
     "banner_policy": "shared-r2",
     "banner_link": "https://evolink.ai/muse-video-2?utm_source=github&utm_medium=banner&utm_campaign=awesome-muse-video-2-demos&utm_content=readme_banner",
-    "banner_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cover-b5136e125452af2125fe.png"
+    "banner_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cover-b5136e125452af2125fe.png",
+    "gallery_pagination": "scene-pages"
   },
   "techniques": {
     "talking-avatar": "Talking avatars",
@@ -98,6 +99,8 @@
     27,
     28,
     29,
-    30
+    30,
+    863,
+    864
   ]
 }

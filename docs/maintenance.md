@@ -2,11 +2,11 @@
 
 ## Source of truth
 
-This edition records a single collection made on 19 December 2026. The [case records](../data/use-cases.json) hold posting accounts, stable source identities, dates, English text and media URLs. The [gallery map](../data/content-layout.json) connects the records to cards. The [configuration](../data/usecase-update-config.json) lists categories and accepted types. Keep drafts, research exports, credentials, local copies of media and review logs outside Git.
+The collection began on 19 December 2026. The [case records](../data/use-cases.json) hold posting accounts, stable source identities, dates, English text and media URLs. The [gallery map](../data/content-layout.json) connects the records to cards. The [configuration](../data/usecase-update-config.json) lists categories and accepted types. Keep drafts, research exports, credentials, local copies of media and review logs outside Git.
 
 ## Finding examples
 
-Each example has one primary use. Keep the original number and sort numerically within each section. Add any supported technique tags to the JSON and CSV records. Leave the list empty when no technique fits. Update the [case index](browse-en.md) in each language, including entries for comparisons and full prompts.
+Each example belongs to one of 12 scenes. Keep one GIF example per scene on each README. Put the full set of cards on the corresponding scene page and link each detail back to its own card. Keep the original number and sort numerically within each section. Add any supported technique tags to the JSON and CSV records. Leave the list empty when no technique fits. Update the [case index](browse-en.md) in each language, including entries for comparisons and full prompts.
 
 ## Case format
 

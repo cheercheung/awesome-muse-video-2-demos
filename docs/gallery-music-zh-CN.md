@@ -1,0 +1,340 @@
+# Muse Video 2 · 08 / 12
+
+[← 🎮 游戏制作](gallery-game-zh-CN.md) · [返回案例集](../README_zh-CN.md#menu) · [🎙️ 访谈与播报 →](gallery-interview-zh-CN.md)
+
+[en](gallery-music-en.md) · [es](gallery-music-es.md) · [pt](gallery-music-pt.md) · [ja](gallery-music-ja.md) · [ko](gallery-music-ko.md) · [de](gallery-music-de.md) · [fr](gallery-music-fr.md) · [tr](gallery-music-tr.md) · [zh-TW](gallery-music-zh-TW.md) · **zh-CN** · [ru](gallery-music-ru.md)
+
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (48)](browse-zh-CN.md#prompts)
+
+<a id="category-music"></a>
+
+## 🎵 音乐 MV
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-59"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b39a8eca588e9f.gif" alt="№ 59" width="100%">][mv-preview]
+
+<div>
+
+[<b>给动态人像&#8203;配上声音</b>][mv-title]
+
+</div><a href="https://x.com/NyxYujin"><div><sub>@NyxYujin</sub></div></a><a href="../usecases/zh-CN/059.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-93"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/729b69f70dd379.gif" alt="№ 93" width="100%">][mv-preview]
+
+<div>
+
+[<b>把跳错的舞&#8203;步剪成音乐&#8203;短片</b>][mv-title]
+
+</div><a href="https://x.com/ninsuke_03"><div><sub>@ninsuke_03</sub></div></a><a href="../usecases/zh-CN/093.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-383"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c2b15f68124a6.gif" alt="№ 383" width="100%">][mv-preview]
+
+<div>
+
+[<b>狭小房间里&#8203;的转身</b>][mv-title]
+
+</div><a href="https://x.com/morganxu45"><div><sub>@morganxu45</sub></div></a><a href="../usecases/zh-CN/383.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-387"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4132604e876ea8.gif" alt="№ 387" width="100%">][mv-preview]
+
+<div>
+
+[<b>狭窄走廊里&#8203;的舞蹈</b>][mv-title]
+
+</div><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="../usecases/zh-CN/387.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-461"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/76804ac7597aa5.gif" alt="№ 461" width="100%">][mv-preview]
+
+<div>
+
+[<b>节日舞蹈里&#8203;的大小搭档</b>][mv-title]
+
+</div><a href="https://x.com/alexandr_wang"><div><sub>@alexandr_wang</sub></div></a><a href="../usecases/zh-CN/461.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-462"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a900feaf41f937.gif" alt="№ 462" width="100%">][mv-preview]
+
+<div>
+
+[<b>每分钟 120 拍的竖屏舞蹈</b>][mv-title]
+
+</div><a href="https://x.com/mike17651711"><div><sub>@mike17651711</sub></div></a><a href="../usecases/zh-CN/462.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-463"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8a08e14aa1e5ab.gif" alt="№ 463" width="100%">][mv-preview]
+
+<div>
+
+[<b>抱着小乐器&#8203;的毛绒歌手</b>][mv-title]
+
+</div><a href="https://x.com/mominoki0824"><div><sub>@mominoki0824</sub></div></a><a href="../usecases/zh-CN/463.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-467"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9d2d712f9c0961.gif" alt="№ 467" width="100%">][mv-preview]
+
+<div>
+
+[<b>月下与幽灵&#8203;共舞的圆舞&#8203;曲</b>][mv-title]
+
+</div><a href="https://x.com/kantakanta1233"><div><sub>@kantakanta1233</sub></div></a><a href="../usecases/zh-CN/467.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-468"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f347b9ebffd84d.gif" alt="№ 468" width="100%">][mv-preview]
+
+<div>
+
+[<b>樱花下的雷&#8203;鼓手</b>][mv-title]
+
+</div><a href="https://x.com/tsukuyomi2021"><div><sub>@tsukuyomi2021</sub></div></a><a href="../usecases/zh-CN/468.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-471"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/98c4509579b63a.gif" alt="№ 471" width="100%">][mv-preview]
+
+<div>
+
+[<b>六个镜头拍&#8203;卧室吉他手</b>][mv-title]
+
+</div><a href="https://x.com/tsukuyomi2021"><div><sub>@tsukuyomi2021</sub></div></a><a href="../usecases/zh-CN/471.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-474"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c794c1290e4bcd.gif" alt="№ 474" width="100%">][mv-preview]
+
+<div>
+
+[<b>蓝色舞台上&#8203;的现代舞</b>][mv-title]
+
+</div><a href="https://x.com/CHIBIKURO_QnQ"><div><sub>@CHIBIKURO_QnQ</sub></div></a><a href="../usecases/zh-CN/474.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-475"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d432002310e173.gif" alt="№ 475" width="100%">][mv-preview]
+
+<div>
+
+[<b>配上 Lyria 4 音乐的毛绒&#8203;表演</b>][mv-title]
+
+</div><a href="https://x.com/29meat_ai"><div><sub>@29meat_ai</sub></div></a><a href="../usecases/zh-CN/475.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-476"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9c2506e3ab3880.gif" alt="№ 476" width="100%">][mv-preview]
+
+<div>
+
+[<b>围绕巨幕设&#8203;计的演唱会</b>][mv-title]
+
+</div><a href="https://x.com/shin_roumei"><div><sub>@shin_roumei</sub></div></a><a href="../usecases/zh-CN/476.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-479"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c1939f8dfc519c.gif" alt="№ 479" width="100%">][mv-preview]
+
+<div>
+
+[<b>一首歌在书&#8203;桌前成形</b>][mv-title]
+
+</div><a href="https://x.com/tsukuyomi2021"><div><sub>@tsukuyomi2021</sub></div></a><a href="../usecases/zh-CN/479.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-480"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/476baf64b085fc.gif" alt="№ 480" width="100%">][mv-preview]
+
+<div>
+
+[<b>市集里的冬&#8203;日歌曲</b>][mv-title]
+
+</div><a href="https://x.com/karatademada"><div><sub>@karatademada</sub></div></a><a href="../usecases/zh-CN/480.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-482"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a5edf7db3e744.gif" alt="№ 482" width="100%">][mv-preview]
+
+<div>
+
+[<b>一首英语歌&#8203;和一首土耳&#8203;其语歌</b>][mv-title]
+
+</div><a href="https://x.com/ozansihay"><div><sub>@ozansihay</sub></div></a><a href="../usecases/zh-CN/482.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-483"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d7724a6cdf05ee.gif" alt="№ 483" width="100%">][mv-preview]
+
+<div>
+
+[<b>单独配乐的&#8203;冬日漫步</b>][mv-title]
+
+</div><a href="https://x.com/imhaotian"><div><sub>@imhaotian</sub></div></a><a href="../usecases/zh-CN/483.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-484"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1f7254b1519e87.gif" alt="№ 484" width="100%">][mv-preview]
+
+<div>
+
+[<b>车程变成大&#8203;合唱</b>][mv-title]
+
+</div><a href="https://x.com/Ciri_ai"><div><sub>@Ciri_ai</sub></div></a><a href="../usecases/zh-CN/484.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-485"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ad956fb3bb01c0.gif" alt="№ 485" width="100%">][mv-preview]
+
+<div>
+
+[<b>第一堂吉他&#8203;课突然热闹&#8203;起来</b>][mv-title]
+
+</div><a href="https://x.com/xc5_"><div><sub>@xc5_</sub></div></a><a href="../usecases/zh-CN/485.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-486"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2064c0d639d5f3.gif" alt="№ 486" width="100%">][mv-preview]
+
+<div>
+
+[<b>节拍点亮城&#8203;市天际线</b>][mv-title]
+
+</div><a href="https://x.com/ZaraIrahh"><div><sub>@ZaraIrahh</sub></div></a><a href="../usecases/zh-CN/486.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-487"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ffa065aecee56a.gif" alt="№ 487" width="100%">][mv-preview]
+
+<div>
+
+[<b>城市灯光下&#8203;的双人表演</b>][mv-title]
+
+</div><a href="https://x.com/ZaraIrahh"><div><sub>@ZaraIrahh</sub></div></a><a href="../usecases/zh-CN/487.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-489"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/89acc4b89f5abc.gif" alt="№ 489" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物领舞&#8203;的银色舞团</b>][mv-title]
+
+</div><a href="https://x.com/alaiacode"><div><sub>@alaiacode</sub></div></a><a href="../usecases/zh-CN/489.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-490"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9f1549fa09ceeb.gif" alt="№ 490" width="100%">][mv-preview]
+
+<div>
+
+[<b>屋顶上的吉&#8203;他演奏</b>][mv-title]
+
+</div><a href="https://x.com/gokayfem"><div><sub>@gokayfem</sub></div></a><a href="../usecases/zh-CN/490.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-493"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/46c724efbe3bd3.gif" alt="№ 493" width="100%">][mv-preview]
+
+<div>
+
+[<b>电视直播里&#8203;的班卓琴试&#8203;演</b>][mv-title]
+
+</div><a href="https://x.com/heymireia"><div><sub>@heymireia</sub></div></a><a href="../usecases/zh-CN/493.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-494"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0e55b31c9a4ae2.gif" alt="№ 494" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物初次&#8203;街头卖艺</b>][mv-title]
+
+</div><a href="https://x.com/thewahkeen"><div><sub>@thewahkeen</sub></div></a><a href="../usecases/zh-CN/494.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-495"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dc86beb69c755c.gif" alt="№ 495" width="100%">][mv-preview]
+
+<div>
+
+[<b>霓虹灯下的&#8203;舞蹈试镜</b>][mv-title]
+
+</div><a href="https://x.com/karlarboledas"><div><sub>@karlarboledas</sub></div></a><a href="../usecases/zh-CN/495.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-496"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/66a5785c995a01.gif" alt="№ 496" width="100%">][mv-preview]
+
+<div>
+
+[<b>让地铁乘客&#8203;停步的小提&#8203;琴手</b>][mv-title]
+
+</div><a href="https://x.com/heyfredds"><div><sub>@heyfredds</sub></div></a><a href="../usecases/zh-CN/496.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-497"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/98591130b444f5.gif" alt="№ 497" width="100%">][mv-preview]
+
+<div>
+
+[<b>机器人跳着&#8203;舞上地铁</b>][mv-title]
+
+</div><a href="https://x.com/marckessner"><div><sub>@marckessner</sub></div></a><a href="../usecases/zh-CN/497.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-596"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9feea5cdb6b0.gif" alt="№ 596" width="100%">][mv-preview]
+
+<div>
+
+[<b>夕阳下的奇&#8203;幻对决</b>][mv-title]
+
+</div><a href="https://x.com/suji_pop"><div><sub>@suji_pop</sub></div></a><a href="../usecases/zh-CN/596.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-851"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f51b85a19fcb20.gif" alt="№ 851" width="100%">][mv-preview]
+
+<div>
+
+[<b>小厨房里的&#8203;茶杯歌</b>][mv-title]
+
+</div><a href="https://x.com/Jimmy_kkj"><div><sub>@Jimmy_kkj</sub></div></a><a href="../usecases/zh-CN/851.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-872"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.gif" alt="№ 872" width="100%">][mv-preview]
+
+<div>
+
+[<b>《I Ain’t Down》叙事音乐短片</b>][mv-title]
+
+</div><a href="https://x.com/ogzkblyhn"><div><sub>@ogzkblyhn</sub></div></a><a href="../usecases/zh-CN/872.md">详情</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</table>
+
+[← 🎮 游戏制作](gallery-game-zh-CN.md) · [返回案例集](../README_zh-CN.md#menu) · [🎙️ 访谈与播报 →](gallery-interview-zh-CN.md)
+
+[mv-preview]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_preview#playground
+[mv-title]: https://evolink.ai/muse-video-2?utm_source=github&utm_medium=gallery&utm_campaign=awesome-muse-video-2-demos&utm_content=gallery_title#playground

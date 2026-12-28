@@ -55,6 +55,10 @@ def gallery(locale):
     return "README.md" if locale == "en" else f"README_{locale}.md"
 
 
+def scene(category, locale):
+    return f"docs/gallery-{category.removeprefix('category-')}-{locale}.md"
+
+
 def detail(case, locale):
     subfolder = "" if locale == "en" else locale + "/"
     return "usecases/" + subfolder + Path(case["content_file"]).name
@@ -149,7 +153,7 @@ def check_detail(case, locale):
     number = case["public_number"]
     title_label, by, kind, day, prompt_label = LABELS[locale]
     anchor = f"case-{number}"
-    prefix = ("../" if locale == "en" else "../../") + gallery(locale)
+    prefix = ("../" if locale == "en" else "../../") + scene(case["category"], locale)
     prompt = case.get("prompt")
     body = content.partition("\n\n" + FENCE)[0]
     parts = body.strip().split("\n\n")
@@ -228,6 +232,34 @@ def check_gallery(cases, layout, config, locale):
     credit = ", ".join(f"[@{name}]({url})" for url, name in creators.items())
     expect(credit in text.partition('<a id="acknowledge"></a>')[2] and text.count(credit) == 1,
            f"{rel} missing, repeated or reordered credits")
+    expect(config["presentation"]["gallery_pagination"] == "scene-pages", "Missing pagination policy")
+    expect(text.count("<table>") == 1 and text.count("<td ") == 12, f"{rel} scene preview grid")
+    docs = []
+    for category in layout["categories"]:
+        name = scene(category, locale)
+        doc = read(name)
+        docs.append(doc)
+        expect(len(doc.encode()) < 450 * 1024, f"{name} too large")
+        expect(doc.count("<table>") == doc.count("</table>") == 1 and
+               f"](../{rel}#menu)" in doc and f'<a id="{category}"></a>' in doc,
+               f"{name} wrong scene page or home link")
+        for role in ("title", "preview"):
+            refs = rf"^\[mv-{role}\]: (.*)$"
+            expect(re.findall(refs, doc, re.M) == re.findall(refs, text, re.M),
+                   f"{name} wrong {role} UTM")
+        expect(doc.count("https://evolink.ai/") == 2, f"{name} unexpected external target")
+        subset = [c for c in cases if c["category"] == category]
+        ids = re.findall(r'<a id="case-(\d+)"></a>', doc)
+        expect(ids == [str(c["public_number"]) for c in subset], f"{name} cases misplaced")
+        cell = next((v for v in re.findall(r"<td [^>]+>(.*?)</td>", text, re.S)
+                     if f'href="{name}"' in v), "")
+        sample = next((c for c in subset if c["gallery_preview_url"] in cell), None)
+        expect(sample and sample["videos"] and f'href="{detail(sample, locale)}"' in cell
+               and f'href="{sample["author_url"]}"' in cell
+               and f'[<b>{check_detail(sample, locale)}</b>][mv-title]' in cell.replace('&#8203;', '')
+               and cell.count("][mv-preview]") == 1 and cell.count("<img ") == 1,
+               f"{rel} missing or incorrect scene example {category}")
+    text = "\n".join(docs)
     anchors = re.findall(r'<a id="([^"]+)"></a>', text)
     expect(len(anchors) == len(set(anchors)), f"{rel} repeated anchor")
     expect([v for v in anchors if v.startswith("case-")] == [f'case-{c["public_number"]}' for c in cases],
@@ -257,7 +289,7 @@ def check_gallery(cases, layout, config, locale):
         expect(f"]({index_path}{suffix})" in first, f"{rel} missing index link {suffix}")
     for category, heading, table in groups:
         subset = [c for c in cases if c["category"] == category]
-        link = f"- [{heading}](#{category}) ({len(subset)})"
+        link = f"- [{heading}]({scene(category, locale)}) ({len(subset)})"
         expect(menu.splitlines().count(link) == 1, f"{rel} incorrect menu for {category}")
         rows = re.findall(r"<tr>(.*?)</tr>", table, re.S)
         expect(len(rows) == (len(subset) + 2) // 3 and all(row.count("<td ") == 3 for row in rows),
@@ -266,7 +298,7 @@ def check_gallery(cases, layout, config, locale):
         expect(len(cells) == len(rows) * 3 and not any(cells[len(subset):]), f"{rel} unexpected cells")
         for cell, c in zip(cells, subset):
             title = check_detail(c, locale)
-            path = detail(c, locale)
+            path = "../" + detail(c, locale)
             case_id = f'case-{c["public_number"]}'
             urls = re.findall(r'href="([^"]+)"', cell)
             expect(urls == [c["author_url"], path] and
@@ -287,6 +319,7 @@ def anchors(rel):
 
 def check_links(paths):
     for rel in paths:
+        expect(len(read(rel).encode()) < 450 * 1024, f"{rel} Markdown exceeds limit")
         body = read(rel).partition("\n" + FENCE)[0]
         expect(not re.search(r"<(?:video|source|iframe)\b", body, re.I), f"{rel} unsupported player")
         for pair in LINK.findall(body):
@@ -319,6 +352,10 @@ def main():
               if not args.english_only or p.parent == ROOT / "usecases"}
     expect(actual == pages, "Case file set differs from the data")
     expect({p.name for p in ROOT.glob("README*.md")} == {gallery(l) for l in LABELS}, "Incorrect edition set")
+    if not args.english_only:
+        expected_scenes = {scene(cat, loc) for loc in locales for cat in layout["categories"]}
+        found = {p.relative_to(ROOT).as_posix() for p in (ROOT / "docs").glob("gallery-*.md")}
+        expect(found == expected_scenes, "Scene page set differs")
     for locale in locales:
         check_gallery(cases, layout, config, locale)
     ancillary = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*.md")
@@ -332,7 +369,7 @@ def main():
     prompts = sum(bool(c.get("prompt")) for c in cases)
     comparisons = sum(c["comparison"] for c in cases)
     print(f"PASS: {len(cases)} cases, {sources} posts, {comparisons} comparisons, {prompts} full prompts, "
-          f"{media} case assets, galleries checked {len(locales)}, {len(pages)} detail pages, exports and local links.")
+          f"{media} case assets, {len(locales)} galleries, {12 * len(locales)} scene pages, {len(pages)} detail pages, exports and local links.")
     return 0
 
 
