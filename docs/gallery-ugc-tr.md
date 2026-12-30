@@ -4,7 +4,7 @@
 
 [en](gallery-ugc-en.md) · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · [ja](gallery-ugc-ja.md) · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · [fr](gallery-ugc-fr.md) · **tr** · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (48)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (49)](browse-tr.md#prompts)
 
 <a id="category-ugc"></a>
 
@@ -558,7 +558,17 @@
 
 </div><a href="https://x.com/OriSilver"><div><sub>@OriSilver</sub></div></a><a href="../usecases/tr/862.md">Detay</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-875"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.gif" alt="№ 875" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tekra&#8203;rları sayan spor ayakk&#8203;abısı</b>][mv-title]
+
+</div><a href="https://x.com/iamcodemagician"><div><sub>@iamcodemagician</sub></div></a><a href="../usecases/tr/875.md">Detay</a>
+
+</td></tr>
 </table>
 
 [← 🧪 Yaratıcı denemeler](gallery-experiment-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🛍️ Ürün tanıtımı →](gallery-product-tr.md)

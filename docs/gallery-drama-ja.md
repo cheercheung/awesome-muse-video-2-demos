@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · **ja** · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (48)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (49)](browse-ja.md#prompts)
 
 <a id="category-drama"></a>
 

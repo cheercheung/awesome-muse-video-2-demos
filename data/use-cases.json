@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "model": "Muse Video 2",
-  "updated_at": "2026-12-28",
-  "expected_public_visual_count": 949,
+  "updated_at": "2026-12-30",
+  "expected_public_visual_count": 950,
   "items": [
     {
       "id": "x-2133602561181856024",
@@ -1746,6 +1746,41 @@
       "tags": [
         "talking-avatar"
       ]
+    },
+    {
+      "id": "x-2138066503752683675",
+      "title": "A squeaky sneaker counts the reps",
+      "takeaway": "The joke lands when a sneaker squeaks in reply.",
+      "body_notes": "A gym routine turns into a conversation. The athlete pauses after a noisy landing, looks down and asks her shoes to count the reps. The creator used a single character reference and published the shot timings and sound cues below.",
+      "date": "2026-12-30",
+      "source_url": "https://x.com/iamcodemagician/status/2138066503752683675",
+      "source_urls": [
+        "https://x.com/iamcodemagician/status/2138066503752683675"
+      ],
+      "dedup_key": "https://x.com/iamcodemagician/status/2138066503752683675",
+      "category": "category-ugc",
+      "content_file": "usecases/875.md",
+      "public_number": 875,
+      "type": "Demo",
+      "author_handle": "iamcodemagician",
+      "author_url": "https://x.com/iamcodemagician",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ],
+      "prompt": "FORMAT\n\nGenerate a new standalone 15-second 16:9 Muse Video 2 video with native sound. Use the attached photo only for adult Romy's identity, hair and red outfit.\n\nOriginal candid comedy: her squeaky sneakers become her accidental workout partner.\n\nCAMERA & LOOK\n\nBright gym studio, pale wooden floor, white trainers. A friend films from standing chest height on a slightly soft handheld DV camcorder. Two imperfect reframes, mild highlight bloom. Stay upright throughout. No selfies, mat or floor exercises.\n\nAUDIO\n\nOne natural American female voice. Romy visibly speaks each line once, lip synced. Rubber shoe squeaks match foot contact, room echo, real breathing. No voiceover or music.\n\nSTORYBOARD\n\n0–3s — Wide shot\n\nRomy does two jumping jacks. One surprisingly loud sneaker squeak on landing makes her freeze and look down.\n\n3–6s — Camera reaction\n\nPan up as she glances at her friend, mock serious:\n\nROMY: “That was the shoe.”\n\n6–10s — Wide shot\n\nShe does two lateral skater steps, each landing squeaks at a different pitch. She starts to grin.\n\n10–13s — Direct interaction\n\nFacing the lens she asks her sneakers:\n\nROMY: “You wanna count the reps?”\n\n13–15s — Comedic payoff\n\nShe taps one toe. A tiny answering squeak. She breaks into laughter and walks out of frame.\n\nCut mid-laugh. No text, captions, logos or outro.",
+      "prompt_sha256": "4e3b7b760b02cd7baf1b7f308046102c7df5274c05027a6e4cd22a5960b145ba",
+      "prompt_source": "post"
     },
     {
       "id": "x-2133627788649234902",

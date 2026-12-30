@@ -4,7 +4,7 @@
 
 [en](gallery-ugc-en.md) · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · [ja](gallery-ugc-ja.md) · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · [fr](gallery-ugc-fr.md) · [tr](gallery-ugc-tr.md) · **zh-TW** · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (32)](browse-zh-TW.md#comparisons) · [完整提示詞 (48)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (32)](browse-zh-TW.md#comparisons) · [完整提示詞 (49)](browse-zh-TW.md#prompts)
 
 <a id="category-ugc"></a>
 
@@ -558,7 +558,17 @@
 
 </div><a href="https://x.com/OriSilver"><div><sub>@OriSilver</sub></div></a><a href="../usecases/zh-TW/862.md">詳情</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-875"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.gif" alt="№ 875" width="100%">][mv-preview]
+
+<div>
+
+[<b>一雙會幫忙&#8203;計次的運動&#8203;鞋</b>][mv-title]
+
+</div><a href="https://x.com/iamcodemagician"><div><sub>@iamcodemagician</sub></div></a><a href="../usecases/zh-TW/875.md">詳情</a>
+
+</td></tr>
 </table>
 
 [← 🧪 創意實驗](gallery-experiment-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [🛍️ 商品展示 →](gallery-product-zh-TW.md)

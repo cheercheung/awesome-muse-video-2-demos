@@ -4,7 +4,7 @@
 
 [en](gallery-tutorial-en.md) · [es](gallery-tutorial-es.md) · [pt](gallery-tutorial-pt.md) · [ja](gallery-tutorial-ja.md) · [ko](gallery-tutorial-ko.md) · [de](gallery-tutorial-de.md) · [fr](gallery-tutorial-fr.md) · **tr** · [zh-TW](gallery-tutorial-zh-TW.md) · [zh-CN](gallery-tutorial-zh-CN.md) · [ru](gallery-tutorial-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (48)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (49)](browse-tr.md#prompts)
 
 <a id="category-tutorial"></a>
 

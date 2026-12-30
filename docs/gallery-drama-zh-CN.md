@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · **zh-CN** · [ru](gallery-drama-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (48)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (49)](browse-zh-CN.md#prompts)
 
 <a id="category-drama"></a>
 

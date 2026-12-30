@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · [ja](gallery-interview-ja.md) · [ko](gallery-interview-ko.md) · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · **zh-TW** · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (32)](browse-zh-TW.md#comparisons) · [完整提示詞 (48)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (32)](browse-zh-TW.md#comparisons) · [完整提示詞 (49)](browse-zh-TW.md#prompts)
 
 <a id="category-interview"></a>
 

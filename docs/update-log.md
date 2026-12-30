@@ -1,5 +1,9 @@
 # Case updates
 
+## 2026-12-30
+
+Added [case 875](../usecases/875.md), a gym sketch built around the squeak of a sneaker. The creator’s full prompt includes camera moves and sound cues for each beat.
+
 ## 2026-12-28
 
 The 12 scenes now open as separate GIF galleries in all 11 languages. Each detail page links back to its card. Cases 850–874 bring the collection to 874 examples, including [32 comparisons](browse-en.md#comparisons) and [48 complete prompts](browse-en.md#prompts).

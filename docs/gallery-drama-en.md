@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (48)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (49)](browse-en.md#prompts)
 
 <a id="category-drama"></a>
 

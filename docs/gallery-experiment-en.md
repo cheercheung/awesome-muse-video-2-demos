@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-experiment-es.md) · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (48)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (49)](browse-en.md#prompts)
 
 <a id="category-experiment"></a>
 

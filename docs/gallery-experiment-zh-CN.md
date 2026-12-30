@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · [es](gallery-experiment-es.md) · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · **zh-CN** · [ru](gallery-experiment-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (48)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (49)](browse-zh-CN.md#prompts)
 
 <a id="category-experiment"></a>
 

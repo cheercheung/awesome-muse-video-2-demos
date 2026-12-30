@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · **ko** · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (48)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (49)](browse-ko.md#prompts)
 
 <a id="category-animation"></a>
 

@@ -5,7 +5,7 @@
 每个案例归入一个应用场景，可以有多个玩法标签。点击标题查看详情。
 
 - [数字人口播](#tag-talking-avatar) (55)
-- [角色表演](#tag-acting) (123)
+- [角色表演](#tag-acting) (124)
 - [多人对话](#tag-dialogue) (68)
 - [连续剧情](#tag-serial) (154)
 - [动作演绎](#tag-action) (129)
@@ -15,7 +15,7 @@
 - [视频改造](#tag-remix) (15)
 - [音乐卡点](#tag-beat-sync) (10)
 - [模型对比](#comparisons) (32)
-- [完整提示词](#prompts) (48)
+- [完整提示词](#prompts) (49)
 - [未标注玩法](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@
 
 <a id="tag-acting"></a>
 
-## 角色表演 (123)
+## 角色表演 (124)
 
 - [12 · 同一段自拍台词的两种说法](../usecases/zh-CN/012.md)
 - [13 · 沙发上的双人对话](../usecases/zh-CN/013.md)
@@ -207,6 +207,7 @@
 - [867 · 和 Jolly 一起挥手说早安](../usecases/zh-CN/867.md)
 - [870 · 雨夜抢错了出租车](../usecases/zh-CN/870.md)
 - [872 · 《I Ain’t Down》叙事音乐短片](../usecases/zh-CN/872.md)
+- [875 · 一双会帮忙计数的运动鞋](../usecases/zh-CN/875.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
@@ -776,7 +777,7 @@
 
 <a id="prompts"></a>
 
-## 完整提示词 (48)
+## 完整提示词 (49)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [37 · 埃菲尔铁塔前的六组时装参考](../usecases/zh-CN/037.md)
@@ -826,6 +827,7 @@
 - [857 · 日落前的三十秒告别](../usecases/zh-CN/857.md)
 - [858 · 一张角色图做出六种循环动作](../usecases/zh-CN/858.md)
 - [859 · 固定手机机位下的人像短片](../usecases/zh-CN/859.md)
+- [875 · 一双会帮忙计数的运动鞋](../usecases/zh-CN/875.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 

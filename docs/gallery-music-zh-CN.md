@@ -4,7 +4,7 @@
 
 [en](gallery-music-en.md) · [es](gallery-music-es.md) · [pt](gallery-music-pt.md) · [ja](gallery-music-ja.md) · [ko](gallery-music-ko.md) · [de](gallery-music-de.md) · [fr](gallery-music-fr.md) · [tr](gallery-music-tr.md) · [zh-TW](gallery-music-zh-TW.md) · **zh-CN** · [ru](gallery-music-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (48)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (49)](browse-zh-CN.md#prompts)
 
 <a id="category-music"></a>
 

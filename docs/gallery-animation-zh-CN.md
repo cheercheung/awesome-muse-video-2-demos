@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · **zh-CN** · [ru](gallery-animation-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (48)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (49)](browse-zh-CN.md#prompts)
 
 <a id="category-animation"></a>
 

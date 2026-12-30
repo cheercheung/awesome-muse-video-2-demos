@@ -5,7 +5,7 @@
 Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die verwendeten Techniken haben. Klicke auf den Titel, um die Details zu sehen.
 
 - [Sprechende Avatare vor der Kamera](#tag-talking-avatar) (55)
-- [Rollendarstellung](#tag-acting) (123)
+- [Rollendarstellung](#tag-acting) (124)
 - [Gespräche mit mehreren Personen](#tag-dialogue) (68)
 - [Fortlaufende Handlung](#tag-serial) (154)
 - [Actionszenen](#tag-action) (129)
@@ -15,7 +15,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [Videos umgestalten](#tag-remix) (15)
 - [Schnitt im Takt der Musik](#tag-beat-sync) (10)
 - [Modellvergleiche](#comparisons) (32)
-- [Vollständige Prompts](#prompts) (48)
+- [Vollständige Prompts](#prompts) (49)
 - [Ohne Tags](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="tag-acting"></a>
 
-## Rollendarstellung (123)
+## Rollendarstellung (124)
 
 - [12 · Ein Selfie-Text, zwei Vortragsweisen](../usecases/de/012.md)
 - [13 · Ein Gespräch auf dem Sofa](../usecases/de/013.md)
@@ -207,6 +207,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [867 · Morgengruß mit Jolly](../usecases/de/867.md)
 - [870 · Das falsche Taxi im Regen](../usecases/de/870.md)
 - [872 · Nachtbilder im Musikvideo I Ain’t Down](../usecases/de/872.md)
+- [875 · Ein Turnschuh zählt die Wiederholungen](../usecases/de/875.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -776,7 +777,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="prompts"></a>
 
-## Vollständige Prompts (48)
+## Vollständige Prompts (49)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [37 · Sechs Modevorlagen vor dem Eiffelturm](../usecases/de/037.md)
@@ -826,6 +827,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [857 · Abschied bei Sonnenuntergang in einer Einstellung](../usecases/de/857.md)
 - [858 · Sechs Schleifen aus einer Zeichnung](../usecases/de/858.md)
 - [859 · Porträt mit feststehendem Handy](../usecases/de/859.md)
+- [875 · Ein Turnschuh zählt die Wiederholungen](../usecases/de/875.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 

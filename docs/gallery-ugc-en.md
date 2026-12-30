@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · [ja](gallery-ugc-ja.md) · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · [fr](gallery-ugc-fr.md) · [tr](gallery-ugc-tr.md) · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (48)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (49)](browse-en.md#prompts)
 
 <a id="category-ugc"></a>
 
@@ -558,7 +558,17 @@
 
 </div><a href="https://x.com/OriSilver"><div><sub>@OriSilver</sub></div></a><a href="../usecases/862.md">Details</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-875"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.gif" alt="№ 875" width="100%">][mv-preview]
+
+<div>
+
+[<b>A squea&#8203;ky sneak&#8203;er counts the reps</b>][mv-title]
+
+</div><a href="https://x.com/iamcodemagician"><div><sub>@iamcodemagician</sub></div></a><a href="../usecases/875.md">Details</a>
+
+</td></tr>
 </table>
 
 [← 🧪 Creative experiments](gallery-experiment-en.md) · [Back to gallery](../README.md#menu) · [🛍️ Product showcases →](gallery-product-en.md)

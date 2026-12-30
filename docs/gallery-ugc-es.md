@@ -4,7 +4,7 @@
 
 [en](gallery-ugc-en.md) · **es** · [pt](gallery-ugc-pt.md) · [ja](gallery-ugc-ja.md) · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · [fr](gallery-ugc-fr.md) · [tr](gallery-ugc-tr.md) · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (32)](browse-es.md#comparisons) · [Instrucciones de generación completas (48)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (32)](browse-es.md#comparisons) · [Instrucciones de generación completas (49)](browse-es.md#prompts)
 
 <a id="category-ugc"></a>
 
@@ -558,7 +558,17 @@
 
 </div><a href="https://x.com/OriSilver"><div><sub>@OriSilver</sub></div></a><a href="../usecases/es/862.md">Detalles</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-875"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.gif" alt="№ 875" width="100%">][mv-preview]
+
+<div>
+
+[<b>Una zapat&#8203;illa que cuenta las repet&#8203;icion&#8203;es</b>][mv-title]
+
+</div><a href="https://x.com/iamcodemagician"><div><sub>@iamcodemagician</sub></div></a><a href="../usecases/es/875.md">Detalles</a>
+
+</td></tr>
 </table>
 
 [← 🧪 Experimentos creativos](gallery-experiment-es.md) · [Volver a la galería](../README_es.md#menu) · [🛍️ Presentación de productos →](gallery-product-es.md)

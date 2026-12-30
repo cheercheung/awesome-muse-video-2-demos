@@ -4,7 +4,7 @@
 
 [en](gallery-ugc-en.md) · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · [ja](gallery-ugc-ja.md) · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · **fr** · [tr](gallery-ugc-tr.md) · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (48)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (49)](browse-fr.md#prompts)
 
 <a id="category-ugc"></a>
 
@@ -558,7 +558,17 @@
 
 </div><a href="https://x.com/OriSilver"><div><sub>@OriSilver</sub></div></a><a href="../usecases/fr/862.md">Détails</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-875"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.gif" alt="№ 875" width="100%">][mv-preview]
+
+<div>
+
+[<b>Des baske&#8203;ts qui compt&#8203;ent les répét&#8203;ition&#8203;s</b>][mv-title]
+
+</div><a href="https://x.com/iamcodemagician"><div><sub>@iamcodemagician</sub></div></a><a href="../usecases/fr/875.md">Détails</a>
+
+</td></tr>
 </table>
 
 [← 🧪 Expérimentations créatives](gallery-experiment-fr.md) · [Retour à la galerie](../README_fr.md#menu) · [🛍️ Présentation de produits →](gallery-product-fr.md)

@@ -5,7 +5,7 @@
 Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que indicam as técnicas usadas. Clique no título para ver os detalhes.
 
 - [Avatares falando para a câmera](#tag-talking-avatar) (55)
-- [Interpretação de personagens](#tag-acting) (123)
+- [Interpretação de personagens](#tag-acting) (124)
 - [Diálogos em grupo](#tag-dialogue) (68)
 - [Continuidade narrativa](#tag-serial) (154)
 - [Cenas de ação](#tag-action) (129)
@@ -15,7 +15,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [Transformação de vídeos](#tag-remix) (15)
 - [Edição no ritmo da música](#tag-beat-sync) (10)
 - [Comparações entre modelos](#comparisons) (32)
-- [Instruções de geração completas](#prompts) (48)
+- [Instruções de geração completas](#prompts) (49)
 - [Sem etiquetas](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="tag-acting"></a>
 
-## Interpretação de personagens (123)
+## Interpretação de personagens (124)
 
 - [12 · Um roteiro de selfie, duas interpretações](../usecases/pt/012.md)
 - [13 · Uma conversa no sofá](../usecases/pt/013.md)
@@ -207,6 +207,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [867 · Um bom dia com Jolly](../usecases/pt/867.md)
 - [870 · O táxi errado numa noite de chuva](../usecases/pt/870.md)
 - [872 · A noite no clipe de I Ain’t Down](../usecases/pt/872.md)
+- [875 · Um tênis que conta as repetições](../usecases/pt/875.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
@@ -776,7 +777,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="prompts"></a>
 
-## Instruções de geração completas (48)
+## Instruções de geração completas (49)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [37 · Seis referências de moda diante da Torre Eiffel](../usecases/pt/037.md)
@@ -826,6 +827,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [857 · Despedida ao pôr do sol em plano único](../usecases/pt/857.md)
 - [858 · Seis ciclos a partir de um desenho](../usecases/pt/858.md)
 - [859 · Retrato com o celular parado](../usecases/pt/859.md)
+- [875 · Um tênis que conta as repetições](../usecases/pt/875.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 

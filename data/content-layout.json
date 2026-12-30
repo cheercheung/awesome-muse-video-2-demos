@@ -1057,6 +1057,25 @@
       "prompt_sha256": null
     },
     {
+      "number": 875,
+      "category": "category-ugc",
+      "slug": "875",
+      "source": "https://x.com/iamcodemagician/status/2138066503752683675",
+      "author": "https://x.com/iamcodemagician",
+      "handle": "iamcodemagician",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-30",
+      "prompt_sha256": "4e3b7b760b02cd7baf1b7f308046102c7df5274c05027a6e4cd22a5960b145ba"
+    },
+    {
       "number": 90,
       "category": "category-product",
       "slug": "090",

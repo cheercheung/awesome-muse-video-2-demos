@@ -5,7 +5,7 @@
 每個案例都歸入一個應用情境，並可標註多種創作手法。點選標題即可查看詳情。
 
 - [虛擬人對鏡口播](#tag-talking-avatar) (55)
-- [角色表演](#tag-acting) (123)
+- [角色表演](#tag-acting) (124)
 - [多人對話](#tag-dialogue) (68)
 - [連續劇情](#tag-serial) (154)
 - [動作演繹](#tag-action) (129)
@@ -15,7 +15,7 @@
 - [影片改造](#tag-remix) (15)
 - [音樂對拍](#tag-beat-sync) (10)
 - [模型比較](#comparisons) (32)
-- [完整提示詞](#prompts) (48)
+- [完整提示詞](#prompts) (49)
 - [未標註](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@
 
 <a id="tag-acting"></a>
 
-## 角色表演 (123)
+## 角色表演 (124)
 
 - [12 · 同一份自拍講稿的兩種演法](../usecases/zh-TW/012.md)
 - [13 · 沙發上的對話](../usecases/zh-TW/013.md)
@@ -207,6 +207,7 @@
 - [867 · 和 Jolly 一起揮手說早安](../usecases/zh-TW/867.md)
 - [870 · 雨夜搶錯了計程車](../usecases/zh-TW/870.md)
 - [872 · 《I Ain’t Down》敘事音樂短片](../usecases/zh-TW/872.md)
+- [875 · 一雙會幫忙計次的運動鞋](../usecases/zh-TW/875.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
@@ -776,7 +777,7 @@
 
 <a id="prompts"></a>
 
-## 完整提示詞 (48)
+## 完整提示詞 (49)
 
 - [1 · 跳繩、絆腳與喝水](../usecases/zh-TW/001.md)
 - [37 · 艾菲爾鐵塔前的六份時尚參考素材](../usecases/zh-TW/037.md)
@@ -826,6 +827,7 @@
 - [857 · 日落前的三十秒告別](../usecases/zh-TW/857.md)
 - [858 · 一張角色圖做出六種迴圈動作](../usecases/zh-TW/858.md)
 - [859 · 固定手機機位下的人像短片](../usecases/zh-TW/859.md)
+- [875 · 一雙會幫忙計次的運動鞋](../usecases/zh-TW/875.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 

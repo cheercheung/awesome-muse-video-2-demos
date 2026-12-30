@@ -153,6 +153,47 @@ PERFORMANCE & PHYSICS: Fluid, natural human micro-movements, realistic hair iner
 
 Audio: subtle room tone,atmospheric reverb and light clothing movement",b91693a6a27ee0fff507cde9a4714f909784dfe998096e0b858642cb1f499adb,"[""acting""]"
 862,x-2134499235877793929,category-ugc,A skincare routine at arm’s length,OriSilver,https://x.com/OriSilver/status/2134499235877793929,2026-12-20,Demo,False,Watch the eyes when the cotton pad covers half the face.,The camera stays close enough to follow the hands through each step of the skincare routine.,usecases/862.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb955fd1ffab8c.mp4""}]",[],"[""https://x.com/OriSilver/status/2134499235877793929""]",,,,"[""talking-avatar""]"
+875,x-2138066503752683675,category-ugc,A squeaky sneaker counts the reps,iamcodemagician,https://x.com/iamcodemagician/status/2138066503752683675,2026-12-30,Demo,False,The joke lands when a sneaker squeaks in reply.,"A gym routine turns into a conversation. The athlete pauses after a noisy landing, looks down and asks her shoes to count the reps. The creator used a single character reference and published the shot timings and sound cues below.",usecases/875.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600b73ba1cd150.mp4""}]",[],"[""https://x.com/iamcodemagician/status/2138066503752683675""]",post,"FORMAT
+
+Generate a new standalone 15-second 16:9 Muse Video 2 video with native sound. Use the attached photo only for adult Romy's identity, hair and red outfit.
+
+Original candid comedy: her squeaky sneakers become her accidental workout partner.
+
+CAMERA & LOOK
+
+Bright gym studio, pale wooden floor, white trainers. A friend films from standing chest height on a slightly soft handheld DV camcorder. Two imperfect reframes, mild highlight bloom. Stay upright throughout. No selfies, mat or floor exercises.
+
+AUDIO
+
+One natural American female voice. Romy visibly speaks each line once, lip synced. Rubber shoe squeaks match foot contact, room echo, real breathing. No voiceover or music.
+
+STORYBOARD
+
+0–3s — Wide shot
+
+Romy does two jumping jacks. One surprisingly loud sneaker squeak on landing makes her freeze and look down.
+
+3–6s — Camera reaction
+
+Pan up as she glances at her friend, mock serious:
+
+ROMY: “That was the shoe.”
+
+6–10s — Wide shot
+
+She does two lateral skater steps, each landing squeaks at a different pitch. She starts to grin.
+
+10–13s — Direct interaction
+
+Facing the lens she asks her sneakers:
+
+ROMY: “You wanna count the reps?”
+
+13–15s — Comedic payoff
+
+She taps one toe. A tiny answering squeak. She breaks into laughter and walks out of frame.
+
+Cut mid-laugh. No text, captions, logos or outro.",4e3b7b760b02cd7baf1b7f308046102c7df5274c05027a6e4cd22a5960b145ba,"[""acting""]"
 90,x-2133627788649234902,category-product,Replacing a fashion presenter while keeping the soundtrack,SophieNavarrett,https://x.com/SophieNavarrett/status/2133627788649234902,2026-12-17,Demo,False,Compare the outfit change against the original movement cues.,"The creator supplied a GPT Image 2.5 character and a reference video, requesting that the audio stay intact.",usecases/090.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/61001337c46ea0.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/61001337c46ea0.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/61001337c46ea0.mp4""}]",[],"[""https://x.com/SophieNavarrett/status/2133627788649234902""]",post,"""Create a hyper-realistic 9:16 iPhone fashion video that recreates {video1} as closely as possible, replacing the original person with the woman from {image1}.
 
 Use {image1} only for identity: keep her exact face, freckles, long wavy chestnut hair, skin tone, body and proportions. Do not inherit the original subject's identity, makeup or facial features.

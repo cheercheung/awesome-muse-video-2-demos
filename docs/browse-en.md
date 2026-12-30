@@ -5,7 +5,7 @@
 Each example has one primary use and can have several technique tags. Select a title to open its case page.
 
 - [Talking avatars](#tag-talking-avatar) (55)
-- [Character acting](#tag-acting) (123)
+- [Character acting](#tag-acting) (124)
 - [Group dialogue](#tag-dialogue) (68)
 - [Continuous storytelling](#tag-serial) (154)
 - [Action choreography](#tag-action) (129)
@@ -15,7 +15,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [Video remixing](#tag-remix) (15)
 - [Editing to the beat](#tag-beat-sync) (10)
 - [Model comparisons](#comparisons) (32)
-- [Full prompts](#prompts) (48)
+- [Full prompts](#prompts) (49)
 - [No technique tag](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="tag-acting"></a>
 
-## Character acting (123)
+## Character acting (124)
 
 - [12 · One selfie script, two deliveries](../usecases/012.md)
 - [13 · A conversation on the sofa](../usecases/013.md)
@@ -207,6 +207,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [867 · A morning wave with Jolly](../usecases/867.md)
 - [870 · The wrong taxi on a rainy night](../usecases/870.md)
 - [872 · I Ain’t Down, a cinematic music video](../usecases/872.md)
+- [875 · A squeaky sneaker counts the reps](../usecases/875.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -776,7 +777,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="prompts"></a>
 
-## Full prompts (48)
+## Full prompts (49)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [37 · Six fashion references in front of the Eiffel Tower](../usecases/037.md)
@@ -826,6 +827,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [857 · A sunset farewell in a single take](../usecases/857.md)
 - [858 · Six loops from one character drawing](../usecases/858.md)
 - [859 · A portrait clip in a fixed phone frame](../usecases/859.md)
+- [875 · A squeaky sneaker counts the reps](../usecases/875.md)
 
 [↑ Back to gallery](../README.md#menu)
 

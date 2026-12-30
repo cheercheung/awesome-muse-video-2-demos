@@ -2,7 +2,7 @@
 
 [Video gallery](../README.md) · [CSV](use-cases.csv) · [JSON](use-cases.json)
 
-874 cases from 900 public posts. Select a title to see the example, or a post number to open its source.
+875 cases from 901 public posts. Select a title to see the example, or a post number to open its source.
 
 ## 🤳 UGC content
 
@@ -61,6 +61,7 @@
 | 857 | [A sunset farewell in a single take](../usecases/857.md) | [@msjiaozhu](https://x.com/msjiaozhu) | 2026-12-20 | [1](https://x.com/msjiaozhu/status/2134502568089018453) · [2](https://x.com/msjiaozhu/status/2134502570999865361) |
 | 859 | [A portrait clip in a fixed phone frame](../usecases/859.md) | [@akxstcyy](https://x.com/akxstcyy) | 2026-12-19 | [1](https://x.com/akxstcyy/status/2134214504166924667) |
 | 862 | [A skincare routine at arm’s length](../usecases/862.md) | [@OriSilver](https://x.com/OriSilver) | 2026-12-20 | [1](https://x.com/OriSilver/status/2134499235877793929) |
+| 875 | [A squeaky sneaker counts the reps](../usecases/875.md) | [@iamcodemagician](https://x.com/iamcodemagician) | 2026-12-30 | [1](https://x.com/iamcodemagician/status/2138066503752683675) |
 
 ## 🛍️ Product showcases
 
