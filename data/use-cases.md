@@ -2,7 +2,7 @@
 
 [Video gallery](../README.md) · [CSV](use-cases.csv) · [JSON](use-cases.json)
 
-875 cases from 901 public posts. Select a title to see the example, or a post number to open its source.
+879 cases from 906 public posts. Select a title to see the example, or a post number to open its source.
 
 ## 🤳 UGC content
 
@@ -647,6 +647,9 @@
 | 871 | [Outtakes from a tiny adventurer’s film](../usecases/871.md) | [@miho_07](https://x.com/miho_07) | 2026-12-21 | [1](https://x.com/miho_07/status/2135122752843772154) · [2](https://x.com/miho_07/status/2135367958000246955) |
 | 873 | [Jolly and an onion at the kitchen table](../usecases/873.md) | [@ikiware13](https://x.com/ikiware13) | 2026-12-21 | [1](https://x.com/ikiware13/status/2135103021529088376) |
 | 874 | [Russian dialogue on the tennis court](../usecases/874.md) | [@Scarab2000](https://x.com/Scarab2000) | 2026-12-21 | [1](https://x.com/Scarab2000/status/2135100712799604822) |
+| 876 | [A rope swing above the clockwork city](../usecases/876.md) | [@allforbigfire](https://x.com/allforbigfire) | 2026-12-27 | [1](https://x.com/allforbigfire/status/2137021897690992736) |
+| 877 | [A carp climbs a waterfall and becomes a dragon](../usecases/877.md) | [@allforbigfire](https://x.com/allforbigfire) | 2026-12-27 | [1](https://x.com/allforbigfire/status/2137022265493778460) |
+| 878 | [A New Year fan dance in pale ink](../usecases/878.md) | [@allforbigfire](https://x.com/allforbigfire) | 2026-12-27 | [1](https://x.com/allforbigfire/status/2137022906416935095) |
 
 ## 🎮 Game production
 
@@ -770,6 +773,7 @@
 | 465 | [A supporter on the stadium camera](../usecases/465.md) | [@swiat_ai](https://x.com/swiat_ai) | 2026-12-17 | [1](https://x.com/swiat_ai/status/2133633820075372658) |
 | 481 | [A spectator’s view of Wembley in 1985](../usecases/481.md) | [@marcvidal](https://x.com/marcvidal) | 2026-12-17 | [1](https://x.com/marcvidal/status/2133474975357001755) |
 | 492 | [An orchestra from the conductor’s position](../usecases/492.md) | [@nereasolenne](https://x.com/nereasolenne) | 2026-12-17 | [1](https://x.com/nereasolenne/status/2133363216608645213) |
+| 879 | [A last-minute free kick on a fictional broadcast](../usecases/879.md) | [@khangnguyen_ai](https://x.com/khangnguyen_ai) | 2026-12-27 | [1](https://x.com/khangnguyen_ai/status/2137022904131108946) · [2](https://x.com/khangnguyen_ai/status/2137118914857345152) |
 
 ## 🧪 Creative experiments
 

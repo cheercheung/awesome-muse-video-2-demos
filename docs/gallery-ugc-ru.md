@@ -4,7 +4,7 @@
 
 [en](gallery-ugc-en.md) · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · [ja](gallery-ugc-ja.md) · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · [fr](gallery-ugc-fr.md) · [tr](gallery-ugc-tr.md) · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (49)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (50)](browse-ru.md#prompts)
 
 <a id="category-ugc"></a>
 

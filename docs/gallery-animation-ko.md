@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · **ko** · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (49)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (50)](browse-ko.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2272,6 +2272,37 @@
 [<b>테니스 코트의 러시아어 대화</b>][mv-title]
 
 </div><a href="https://x.com/Scarab2000"><div><sub>@Scarab2000</sub></div></a><a href="../usecases/ko/874.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-876"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/db624e33cf3d51.gif" alt="№ 876" width="100%">][mv-preview]
+
+<div>
+
+[<b>톱니바퀴 도시의 지붕을 넘는 밧줄 곡예</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ko/876.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-877"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/663010afc41ab2.gif" alt="№ 877" width="100%">][mv-preview]
+
+<div>
+
+[<b>폭포를 넘어 용이 되는 잉어</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ko/877.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-878"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9d4cd34cfeda.gif" alt="№ 878" width="100%">][mv-preview]
+
+<div>
+
+[<b>졸리의 새해 부채춤</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ko/878.md">상세 보기</a>
 
 </td></tr>
 </table>

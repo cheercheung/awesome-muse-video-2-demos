@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · **tr** · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (49)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (50)](browse-tr.md#prompts)
 
 <a id="category-drama"></a>
 

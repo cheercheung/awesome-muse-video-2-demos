@@ -4,7 +4,7 @@
 
 [en](gallery-brand-en.md) · [es](gallery-brand-es.md) · [pt](gallery-brand-pt.md) · [ja](gallery-brand-ja.md) · **ko** · [de](gallery-brand-de.md) · [fr](gallery-brand-fr.md) · [tr](gallery-brand-tr.md) · [zh-TW](gallery-brand-zh-TW.md) · [zh-CN](gallery-brand-zh-CN.md) · [ru](gallery-brand-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (49)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (50)](browse-ko.md#prompts)
 
 <a id="category-brand"></a>
 

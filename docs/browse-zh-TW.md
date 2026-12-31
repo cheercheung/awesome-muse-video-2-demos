@@ -5,17 +5,17 @@
 每個案例都歸入一個應用情境，並可標註多種創作手法。點選標題即可查看詳情。
 
 - [虛擬人對鏡口播](#tag-talking-avatar) (55)
-- [角色表演](#tag-acting) (124)
+- [角色表演](#tag-acting) (125)
 - [多人對話](#tag-dialogue) (68)
 - [連續劇情](#tag-serial) (154)
-- [動作演繹](#tag-action) (129)
+- [動作演繹](#tag-action) (132)
 - [萬物擬人化](#tag-personification) (68)
 - [讓漫畫動起來](#tag-comics) (15)
 - [影片重現](#tag-recreation) (10)
 - [影片改造](#tag-remix) (15)
 - [音樂對拍](#tag-beat-sync) (10)
 - [模型比較](#comparisons) (32)
-- [完整提示詞](#prompts) (49)
+- [完整提示詞](#prompts) (50)
 - [未標註](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@
 
 <a id="tag-acting"></a>
 
-## 角色表演 (124)
+## 角色表演 (125)
 
 - [12 · 同一份自拍講稿的兩種演法](../usecases/zh-TW/012.md)
 - [13 · 沙發上的對話](../usecases/zh-TW/013.md)
@@ -208,6 +208,7 @@
 - [870 · 雨夜搶錯了計程車](../usecases/zh-TW/870.md)
 - [872 · 《I Ain’t Down》敘事音樂短片](../usecases/zh-TW/872.md)
 - [875 · 一雙會幫忙計次的運動鞋](../usecases/zh-TW/875.md)
+- [878 · 喬利的新春扇舞](../usecases/zh-TW/878.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
@@ -449,7 +450,7 @@
 
 <a id="tag-action"></a>
 
-## 動作演繹 (129)
+## 動作演繹 (132)
 
 - [1 · 跳繩、絆腳與喝水](../usecases/zh-TW/001.md)
 - [2 · 六種模型下的鍋火與劍招](../usecases/zh-TW/002.md)
@@ -580,6 +581,9 @@
 - [863 · 同一段夜跑的雙模型對照](../usecases/zh-TW/863.md)
 - [864 · 四款模型的打鬥戲與電梯戲](../usecases/zh-TW/864.md)
 - [868 · 包子鋪對白、後空翻和換裝](../usecases/zh-TW/868.md)
+- [876 · 飛索穿越齒輪城](../usecases/zh-TW/876.md)
+- [877 · 水墨鯉魚躍瀑化龍](../usecases/zh-TW/877.md)
+- [879 · 虛構賽事轉播中的致勝自由球](../usecases/zh-TW/879.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
@@ -777,7 +781,7 @@
 
 <a id="prompts"></a>
 
-## 完整提示詞 (49)
+## 完整提示詞 (50)
 
 - [1 · 跳繩、絆腳與喝水](../usecases/zh-TW/001.md)
 - [37 · 艾菲爾鐵塔前的六份時尚參考素材](../usecases/zh-TW/037.md)
@@ -828,6 +832,7 @@
 - [858 · 一張角色圖做出六種迴圈動作](../usecases/zh-TW/858.md)
 - [859 · 固定手機機位下的人像短片](../usecases/zh-TW/859.md)
 - [875 · 一雙會幫忙計次的運動鞋](../usecases/zh-TW/875.md)
+- [879 · 虛構賽事轉播中的致勝自由球](../usecases/zh-TW/879.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 

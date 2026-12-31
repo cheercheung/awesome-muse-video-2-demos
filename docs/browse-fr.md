@@ -5,17 +5,17 @@
 Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes décrivant les techniques employées. Cliquez sur le titre pour voir les détails.
 
 - [Avatars qui parlent face caméra](#tag-talking-avatar) (55)
-- [Jeu d’acteur](#tag-acting) (124)
+- [Jeu d’acteur](#tag-acting) (125)
 - [Conversations à plusieurs](#tag-dialogue) (68)
 - [Continuité narrative](#tag-serial) (154)
-- [Scènes d’action](#tag-action) (129)
+- [Scènes d’action](#tag-action) (132)
 - [Personnification](#tag-personification) (68)
 - [BD animées](#tag-comics) (15)
 - [Recréation de vidéos](#tag-recreation) (10)
 - [Transformation de vidéos](#tag-remix) (15)
 - [Montage au rythme de la musique](#tag-beat-sync) (10)
 - [Comparatifs de modèles](#comparisons) (32)
-- [Consignes de génération complètes](#prompts) (49)
+- [Consignes de génération complètes](#prompts) (50)
 - [Sans étiquette](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="tag-acting"></a>
 
-## Jeu d’acteur (124)
+## Jeu d’acteur (125)
 
 - [12 · Un texte de selfie, deux interprétations](../usecases/fr/012.md)
 - [13 · Une conversation sur le canapé](../usecases/fr/013.md)
@@ -208,6 +208,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [870 · Le mauvais taxi sous la pluie](../usecases/fr/870.md)
 - [872 · Le voyage nocturne du clip I Ain’t Down](../usecases/fr/872.md)
 - [875 · Des baskets qui comptent les répétitions](../usecases/fr/875.md)
+- [878 · La danse du Nouvel An de Jolly à l’éventail](../usecases/fr/878.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -449,7 +450,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="tag-action"></a>
 
-## Scènes d’action (129)
+## Scènes d’action (132)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [2 · Flammes au wok et escrime avec six modèles](../usecases/fr/002.md)
@@ -580,6 +581,9 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [863 · Deux modèles filment la même course du soir](../usecases/fr/863.md)
 - [864 · Quatre modèles entre combat et ascenseur](../usecases/fr/864.md)
 - [868 · Dialogue, salto arrière et changement de tenue](../usecases/fr/868.md)
+- [876 · À la corde au-dessus de la cité des engrenages](../usecases/fr/876.md)
+- [877 · La carpe qui remonte la cascade et devient dragon](../usecases/fr/877.md)
+- [879 · Un coup franc décisif dans une retransmission fictive](../usecases/fr/879.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -777,7 +781,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="prompts"></a>
 
-## Consignes de génération complètes (49)
+## Consignes de génération complètes (50)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [37 · Six références de mode devant la tour Eiffel](../usecases/fr/037.md)
@@ -828,6 +832,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [858 · Six boucles à partir d’un dessin](../usecases/fr/858.md)
 - [859 · Portrait au téléphone sur support fixe](../usecases/fr/859.md)
 - [875 · Des baskets qui comptent les répétitions](../usecases/fr/875.md)
+- [879 · Un coup franc décisif dans une retransmission fictive](../usecases/fr/879.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 

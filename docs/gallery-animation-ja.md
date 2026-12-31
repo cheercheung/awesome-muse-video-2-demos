@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · **ja** · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (49)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (50)](browse-ja.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2272,6 +2272,37 @@
 [<b>テニスコー&#8203;トでロシア&#8203;語の会話</b>][mv-title]
 
 </div><a href="https://x.com/Scarab2000"><div><sub>@Scarab2000</sub></div></a><a href="../usecases/ja/874.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-876"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/db624e33cf3d51.gif" alt="№ 876" width="100%">][mv-preview]
+
+<div>
+
+[<b>歯車の街で&#8203;屋根から屋&#8203;根へ</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ja/876.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-877"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/663010afc41ab2.gif" alt="№ 877" width="100%">][mv-preview]
+
+<div>
+
+[<b>滝を登り、龍に変わる鯉</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ja/877.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-878"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9d4cd34cfeda.gif" alt="№ 878" width="100%">][mv-preview]
+
+<div>
+
+[<b>ジョリーの&#8203;新春扇の舞</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ja/878.md">詳細</a>
 
 </td></tr>
 </table>

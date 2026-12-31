@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · **fr** · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (49)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (50)](browse-fr.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -279,7 +279,17 @@
 
 </div><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="../usecases/fr/492.md">Détails</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-879"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04a2ce6a9446d.gif" alt="№ 879" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un coup franc décis&#8203;if dans une retra&#8203;nsmis&#8203;sion ficti&#8203;ve</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/fr/879.md">Détails</a>
+
+</td></tr>
 </table>
 
 [← 📚 Tutoriels et vulgarisation](gallery-tutorial-fr.md) · [Retour à la galerie](../README_fr.md#menu) · [🧪 Expérimentations créatives →](gallery-experiment-fr.md)

@@ -5,17 +5,17 @@
 Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que indican las técnicas utilizadas. Haz clic en el título para ver los detalles.
 
 - [Avatares que hablan a cámara](#tag-talking-avatar) (55)
-- [Interpretación de personajes](#tag-acting) (124)
+- [Interpretación de personajes](#tag-acting) (125)
 - [Diálogos en grupo](#tag-dialogue) (68)
 - [Continuidad narrativa](#tag-serial) (154)
-- [Escenas de acción](#tag-action) (129)
+- [Escenas de acción](#tag-action) (132)
 - [Personificación](#tag-personification) (68)
 - [Cómics animados](#tag-comics) (15)
 - [Recreación de vídeos](#tag-recreation) (10)
 - [Transformación de vídeos](#tag-remix) (15)
 - [Montaje al ritmo de la música](#tag-beat-sync) (10)
 - [Comparativas de modelos](#comparisons) (32)
-- [Instrucciones de generación completas](#prompts) (49)
+- [Instrucciones de generación completas](#prompts) (50)
 - [Sin etiquetas](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="tag-acting"></a>
 
-## Interpretación de personajes (124)
+## Interpretación de personajes (125)
 
 - [12 · Un guion para selfi, dos interpretaciones](../usecases/es/012.md)
 - [13 · Una conversación en el sofá](../usecases/es/013.md)
@@ -208,6 +208,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [870 · El taxi equivocado en una noche de lluvia](../usecases/es/870.md)
 - [872 · El viaje nocturno de I Ain’t Down](../usecases/es/872.md)
 - [875 · Una zapatilla que cuenta las repeticiones](../usecases/es/875.md)
+- [878 · El baile de Año Nuevo de Jolly con abanico](../usecases/es/878.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
@@ -449,7 +450,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="tag-action"></a>
 
-## Escenas de acción (129)
+## Escenas de acción (132)
 
 - [1 · Saltos de cuerda, un tropiezo y un trago](../usecases/es/001.md)
 - [2 · Llamas en el wok y esgrima con seis modelos](../usecases/es/002.md)
@@ -580,6 +581,9 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [863 · Dos modelos recrean la misma carrera nocturna](../usecases/es/863.md)
 - [864 · Cuatro modelos entre una pelea y un ascensor](../usecases/es/864.md)
 - [868 · Diálogo, salto mortal y cambio de ropa](../usecases/es/868.md)
+- [876 · Un salto con cuerda sobre la ciudad de engranajes](../usecases/es/876.md)
+- [877 · La carpa que remonta la cascada y se vuelve dragón](../usecases/es/877.md)
+- [879 · Un tiro libre decisivo en una retransmisión ficticia](../usecases/es/879.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
@@ -777,7 +781,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="prompts"></a>
 
-## Instrucciones de generación completas (49)
+## Instrucciones de generación completas (50)
 
 - [1 · Saltos de cuerda, un tropiezo y un trago](../usecases/es/001.md)
 - [37 · Seis referencias de moda ante la Torre Eiffel](../usecases/es/037.md)
@@ -828,6 +832,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [858 · Seis bucles a partir de un dibujo](../usecases/es/858.md)
 - [859 · Retrato con el teléfono fijo](../usecases/es/859.md)
 - [875 · Una zapatilla que cuenta las repeticiones](../usecases/es/875.md)
+- [879 · Un tiro libre decisivo en una retransmisión ficticia](../usecases/es/879.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 

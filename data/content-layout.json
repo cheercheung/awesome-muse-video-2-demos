@@ -11834,6 +11834,63 @@
       "prompt_sha256": null
     },
     {
+      "number": 876,
+      "category": "category-animation",
+      "slug": "876",
+      "source": "https://x.com/allforbigfire/status/2137021897690992736",
+      "author": "https://x.com/allforbigfire",
+      "handle": "allforbigfire",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/db624e33cf3d51.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/db624e33cf3d51.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/db624e33cf3d51.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-27",
+      "prompt_sha256": null
+    },
+    {
+      "number": 877,
+      "category": "category-animation",
+      "slug": "877",
+      "source": "https://x.com/allforbigfire/status/2137022265493778460",
+      "author": "https://x.com/allforbigfire",
+      "handle": "allforbigfire",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/663010afc41ab2.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/663010afc41ab2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/663010afc41ab2.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-27",
+      "prompt_sha256": null
+    },
+    {
+      "number": 878,
+      "category": "category-animation",
+      "slug": "878",
+      "source": "https://x.com/allforbigfire/status/2137022906416935095",
+      "author": "https://x.com/allforbigfire",
+      "handle": "allforbigfire",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9d4cd34cfeda.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9d4cd34cfeda.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9d4cd34cfeda.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-27",
+      "prompt_sha256": null
+    },
+    {
       "number": 44,
       "category": "category-game",
       "slug": "044",
@@ -13719,6 +13776,25 @@
       "type": "Demo",
       "date": "2026-12-17",
       "prompt_sha256": null
+    },
+    {
+      "number": 879,
+      "category": "category-documentary",
+      "slug": "879",
+      "source": "https://x.com/khangnguyen_ai/status/2137022904131108946",
+      "author": "https://x.com/khangnguyen_ai",
+      "handle": "khangnguyen_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04a2ce6a9446d.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04a2ce6a9446d.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04a2ce6a9446d.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-27",
+      "prompt_sha256": "4db07231b525f254dc60cbe8d554c0bfdc813b8c6c80763e3328285b4a9c2a98"
     },
     {
       "number": 1,

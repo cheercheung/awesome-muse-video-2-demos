@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · **fr** · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (49)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (50)](browse-fr.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2272,6 +2272,37 @@
 [<b>Dialo&#8203;gue en russe sur un court de tennis</b>][mv-title]
 
 </div><a href="https://x.com/Scarab2000"><div><sub>@Scarab2000</sub></div></a><a href="../usecases/fr/874.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-876"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/db624e33cf3d51.gif" alt="№ 876" width="100%">][mv-preview]
+
+<div>
+
+[<b>À la corde au-dessus de la cité des engre&#8203;nages</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/fr/876.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-877"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/663010afc41ab2.gif" alt="№ 877" width="100%">][mv-preview]
+
+<div>
+
+[<b>La carpe qui remon&#8203;te la casca&#8203;de et devie&#8203;nt dragon</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/fr/877.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-878"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9d4cd34cfeda.gif" alt="№ 878" width="100%">][mv-preview]
+
+<div>
+
+[<b>La danse du Nouvel An de Jolly à l’évent&#8203;ail</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/fr/878.md">Détails</a>
 
 </td></tr>
 </table>

@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · **es** · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (32)](browse-es.md#comparisons) · [Instrucciones de generación completas (49)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (32)](browse-es.md#comparisons) · [Instrucciones de generación completas (50)](browse-es.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -279,7 +279,17 @@
 
 </div><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="../usecases/es/492.md">Detalles</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-879"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04a2ce6a9446d.gif" alt="№ 879" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un tiro libre decis&#8203;ivo en una retra&#8203;nsmis&#8203;ión ficti&#8203;cia</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/es/879.md">Detalles</a>
+
+</td></tr>
 </table>
 
 [← 📚 Tutoriales y divulgación](gallery-tutorial-es.md) · [Volver a la galería](../README_es.md#menu) · [🧪 Experimentos creativos →](gallery-experiment-es.md)

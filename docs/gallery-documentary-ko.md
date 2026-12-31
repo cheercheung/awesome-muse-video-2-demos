@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · **ko** · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (49)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (50)](browse-ko.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -279,7 +279,17 @@
 
 </div><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="../usecases/ko/492.md">상세 보기</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-879"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04a2ce6a9446d.gif" alt="№ 879" width="100%">][mv-preview]
+
+<div>
+
+[<b>가상의 축구 중계에 담긴 막판 결승 프리킥</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/ko/879.md">상세 보기</a>
+
+</td></tr>
 </table>
 
 [← 📚 튜토리얼과 지식 해설](gallery-tutorial-ko.md) · [갤러리로 돌아가기](../README_ko.md#menu) · [🧪 창작 실험 →](gallery-experiment-ko.md)

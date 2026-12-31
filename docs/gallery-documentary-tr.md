@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · **tr** · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (49)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (50)](browse-tr.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -279,7 +279,17 @@
 
 </div><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="../usecases/tr/492.md">Detay</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-879"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04a2ce6a9446d.gif" alt="№ 879" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kurgu&#8203;sal maç yayın&#8203;ında son dakika serbe&#8203;st vuruşu</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/tr/879.md">Detay</a>
+
+</td></tr>
 </table>
 
 [← 📚 Eğitim ve bilim videoları](gallery-tutorial-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🧪 Yaratıcı denemeler →](gallery-experiment-tr.md)

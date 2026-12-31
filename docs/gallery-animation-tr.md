@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · **tr** · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (49)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (50)](browse-tr.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2272,6 +2272,37 @@
 [<b>Tenis kortu&#8203;nda Rusça diyal&#8203;og</b>][mv-title]
 
 </div><a href="https://x.com/Scarab2000"><div><sub>@Scarab2000</sub></div></a><a href="../usecases/tr/874.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-876"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/db624e33cf3d51.gif" alt="№ 876" width="100%">][mv-preview]
+
+<div>
+
+[<b>Dişli çarkl&#8203;ar kenti&#8203;nde iple çatıd&#8203;an çatıya</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/tr/876.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-877"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/663010afc41ab2.gif" alt="№ 877" width="100%">][mv-preview]
+
+<div>
+
+[<b>Şelal&#8203;eyi aşıp ejder&#8203;haya dönüş&#8203;en sazan</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/tr/877.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-878"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9d4cd34cfeda.gif" alt="№ 878" width="100%">][mv-preview]
+
+<div>
+
+[<b>Jolly’nin yeni yıl yelpa&#8203;ze dansı</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/tr/878.md">Detay</a>
 
 </td></tr>
 </table>

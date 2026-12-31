@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · **ja** · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (49)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (50)](browse-ja.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -279,7 +279,17 @@
 
 </div><a href="https://x.com/nereasolenne"><div><sub>@nereasolenne</sub></div></a><a href="../usecases/ja/492.md">詳細</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-879"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04a2ce6a9446d.gif" alt="№ 879" width="100%">][mv-preview]
+
+<div>
+
+[<b>架空のサッ&#8203;カー中継で&#8203;決まる土壇&#8203;場のフリー&#8203;キック</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/ja/879.md">詳細</a>
+
+</td></tr>
 </table>
 
 [← 📚 チュートリアル・解説](gallery-tutorial-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [🧪 映像表現の実験 →](gallery-experiment-ja.md)

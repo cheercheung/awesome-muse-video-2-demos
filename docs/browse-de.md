@@ -5,17 +5,17 @@
 Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die verwendeten Techniken haben. Klicke auf den Titel, um die Details zu sehen.
 
 - [Sprechende Avatare vor der Kamera](#tag-talking-avatar) (55)
-- [Rollendarstellung](#tag-acting) (124)
+- [Rollendarstellung](#tag-acting) (125)
 - [Gespräche mit mehreren Personen](#tag-dialogue) (68)
 - [Fortlaufende Handlung](#tag-serial) (154)
-- [Actionszenen](#tag-action) (129)
+- [Actionszenen](#tag-action) (132)
 - [Personifizierung](#tag-personification) (68)
 - [Animierte Comics](#tag-comics) (15)
 - [Videos nachstellen](#tag-recreation) (10)
 - [Videos umgestalten](#tag-remix) (15)
 - [Schnitt im Takt der Musik](#tag-beat-sync) (10)
 - [Modellvergleiche](#comparisons) (32)
-- [Vollständige Prompts](#prompts) (49)
+- [Vollständige Prompts](#prompts) (50)
 - [Ohne Tags](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="tag-acting"></a>
 
-## Rollendarstellung (124)
+## Rollendarstellung (125)
 
 - [12 · Ein Selfie-Text, zwei Vortragsweisen](../usecases/de/012.md)
 - [13 · Ein Gespräch auf dem Sofa](../usecases/de/013.md)
@@ -208,6 +208,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [870 · Das falsche Taxi im Regen](../usecases/de/870.md)
 - [872 · Nachtbilder im Musikvideo I Ain’t Down](../usecases/de/872.md)
 - [875 · Ein Turnschuh zählt die Wiederholungen](../usecases/de/875.md)
+- [878 · Jollys Fächertanz zum neuen Jahr](../usecases/de/878.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -449,7 +450,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="tag-action"></a>
 
-## Actionszenen (129)
+## Actionszenen (132)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [2 · Sechs Modelle für Wokfeuer und Schwertkampf](../usecases/de/002.md)
@@ -580,6 +581,9 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [863 · Zwei Modelle zeigen denselben Abendlauf](../usecases/de/863.md)
 - [864 · Vier Modelle im Kampf und im Aufzug](../usecases/de/864.md)
 - [868 · Dialog, Rückwärtssalto und Kostümwechsel](../usecases/de/868.md)
+- [876 · Am Seil über die Stadt der Zahnräder](../usecases/de/876.md)
+- [877 · Vom Karpfen zum Drachen am Wasserfall](../usecases/de/877.md)
+- [879 · Ein Freistoß in letzter Minute in einer fiktiven Übertragung](../usecases/de/879.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -777,7 +781,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="prompts"></a>
 
-## Vollständige Prompts (49)
+## Vollständige Prompts (50)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [37 · Sechs Modevorlagen vor dem Eiffelturm](../usecases/de/037.md)
@@ -828,6 +832,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [858 · Sechs Schleifen aus einer Zeichnung](../usecases/de/858.md)
 - [859 · Porträt mit feststehendem Handy](../usecases/de/859.md)
 - [875 · Ein Turnschuh zählt die Wiederholungen](../usecases/de/875.md)
+- [879 · Ein Freistoß in letzter Minute in einer fiktiven Übertragung](../usecases/de/879.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 

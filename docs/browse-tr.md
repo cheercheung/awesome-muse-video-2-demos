@@ -5,17 +5,17 @@
 Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taşıyabilir. Ayrıntıları görmek için başlığa tıklayın.
 
 - [Kameraya konuşan dijital karakterler](#tag-talking-avatar) (55)
-- [Karakter oyunculuğu](#tag-acting) (124)
+- [Karakter oyunculuğu](#tag-acting) (125)
 - [Çok kişili diyaloglar](#tag-dialogue) (68)
 - [Birbirini izleyen sahneler](#tag-serial) (154)
-- [Aksiyon sahneleri](#tag-action) (129)
+- [Aksiyon sahneleri](#tag-action) (132)
 - [Kişileştirme](#tag-personification) (68)
 - [Çizgi romanları canlandırma](#tag-comics) (15)
 - [Videoyu yeniden çekme](#tag-recreation) (10)
 - [Videoyu dönüştürme](#tag-remix) (15)
 - [Müziğin ritmine göre kurgu](#tag-beat-sync) (10)
 - [Model karşılaştırmaları](#comparisons) (32)
-- [Tam istemler](#prompts) (49)
+- [Tam istemler](#prompts) (50)
 - [Etiketsiz](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="tag-acting"></a>
 
-## Karakter oyunculuğu (124)
+## Karakter oyunculuğu (125)
 
 - [12 · Tek özçekim metni, iki anlatım](../usecases/tr/012.md)
 - [13 · Kanepede sohbet](../usecases/tr/013.md)
@@ -208,6 +208,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [870 · Yağmurlu gecede yanlış taksi](../usecases/tr/870.md)
 - [872 · I Ain’t Down klibinde gece yolculuğu](../usecases/tr/872.md)
 - [875 · Tekrarları sayan spor ayakkabısı](../usecases/tr/875.md)
+- [878 · Jolly’nin yeni yıl yelpaze dansı](../usecases/tr/878.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -449,7 +450,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="tag-action"></a>
 
-## Aksiyon sahneleri (129)
+## Aksiyon sahneleri (132)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [2 · Altı modelde wok alevleri ve kılıç dövüşü](../usecases/tr/002.md)
@@ -580,6 +581,9 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [863 · İki modelle aynı akşam koşusu](../usecases/tr/863.md)
 - [864 · Dört modelle dövüş ve asansör sahneleri](../usecases/tr/864.md)
 - [868 · Diyalog, ters takla ve kıyafet değişimi](../usecases/tr/868.md)
+- [876 · Dişli çarklar kentinde iple çatıdan çatıya](../usecases/tr/876.md)
+- [877 · Şelaleyi aşıp ejderhaya dönüşen sazan](../usecases/tr/877.md)
+- [879 · Kurgusal maç yayınında son dakika serbest vuruşu](../usecases/tr/879.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -777,7 +781,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="prompts"></a>
 
-## Tam istemler (49)
+## Tam istemler (50)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [37 · Eyfel Kulesi önünde altı moda referansı](../usecases/tr/037.md)
@@ -828,6 +832,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [858 · Tek çizimden altı hareket döngüsü](../usecases/tr/858.md)
 - [859 · Sabit telefonla portre çekimi](../usecases/tr/859.md)
 - [875 · Tekrarları sayan spor ayakkabısı](../usecases/tr/875.md)
+- [879 · Kurgusal maç yayınında son dakika serbest vuruşu](../usecases/tr/879.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 

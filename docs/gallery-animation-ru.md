@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (49)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (50)](browse-ru.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2272,6 +2272,37 @@
 [<b>Диалог на русск&#8203;ом на тенни&#8203;сном корте</b>][mv-title]
 
 </div><a href="https://x.com/Scarab2000"><div><sub>@Scarab2000</sub></div></a><a href="../usecases/ru/874.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-876"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/db624e33cf3d51.gif" alt="№ 876" width="100%">][mv-preview]
+
+<div>
+
+[<b>На канате над город&#8203;ом шесте&#8203;рёнок</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ru/876.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-877"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/663010afc41ab2.gif" alt="№ 877" width="100%">][mv-preview]
+
+<div>
+
+[<b>Как карп преод&#8203;олел водоп&#8203;ад и стал драко&#8203;ном</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ru/877.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-878"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fc9d4cd34cfeda.gif" alt="№ 878" width="100%">][mv-preview]
+
+<div>
+
+[<b>Новог&#8203;одний танец Джолли с веером</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ru/878.md">Детали</a>
 
 </td></tr>
 </table>

@@ -5,17 +5,17 @@
 Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que indicam as técnicas usadas. Clique no título para ver os detalhes.
 
 - [Avatares falando para a câmera](#tag-talking-avatar) (55)
-- [Interpretação de personagens](#tag-acting) (124)
+- [Interpretação de personagens](#tag-acting) (125)
 - [Diálogos em grupo](#tag-dialogue) (68)
 - [Continuidade narrativa](#tag-serial) (154)
-- [Cenas de ação](#tag-action) (129)
+- [Cenas de ação](#tag-action) (132)
 - [Personificação](#tag-personification) (68)
 - [Quadrinhos animados](#tag-comics) (15)
 - [Recriação de vídeos](#tag-recreation) (10)
 - [Transformação de vídeos](#tag-remix) (15)
 - [Edição no ritmo da música](#tag-beat-sync) (10)
 - [Comparações entre modelos](#comparisons) (32)
-- [Instruções de geração completas](#prompts) (49)
+- [Instruções de geração completas](#prompts) (50)
 - [Sem etiquetas](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="tag-acting"></a>
 
-## Interpretação de personagens (124)
+## Interpretação de personagens (125)
 
 - [12 · Um roteiro de selfie, duas interpretações](../usecases/pt/012.md)
 - [13 · Uma conversa no sofá](../usecases/pt/013.md)
@@ -208,6 +208,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [870 · O táxi errado numa noite de chuva](../usecases/pt/870.md)
 - [872 · A noite no clipe de I Ain’t Down](../usecases/pt/872.md)
 - [875 · Um tênis que conta as repetições](../usecases/pt/875.md)
+- [878 · A dança de Ano Novo de Jolly com leque](../usecases/pt/878.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
@@ -449,7 +450,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="tag-action"></a>
 
-## Cenas de ação (129)
+## Cenas de ação (132)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [2 · Fogo na wok e esgrima em seis modelos](../usecases/pt/002.md)
@@ -580,6 +581,9 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [863 · Dois modelos recriam a mesma corrida noturna](../usecases/pt/863.md)
 - [864 · Quatro modelos na luta e no elevador](../usecases/pt/864.md)
 - [868 · Diálogo, salto mortal e troca de roupa](../usecases/pt/868.md)
+- [876 · Um salto de corda sobre a cidade das engrenagens](../usecases/pt/876.md)
+- [877 · A carpa que vence a cachoeira e vira dragão](../usecases/pt/877.md)
+- [879 · A cobrança de falta decisiva numa transmissão fictícia](../usecases/pt/879.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
@@ -777,7 +781,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="prompts"></a>
 
-## Instruções de geração completas (49)
+## Instruções de geração completas (50)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [37 · Seis referências de moda diante da Torre Eiffel](../usecases/pt/037.md)
@@ -828,6 +832,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [858 · Seis ciclos a partir de um desenho](../usecases/pt/858.md)
 - [859 · Retrato com o celular parado](../usecases/pt/859.md)
 - [875 · Um tênis que conta as repetições](../usecases/pt/875.md)
+- [879 · A cobrança de falta decisiva numa transmissão fictícia](../usecases/pt/879.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 

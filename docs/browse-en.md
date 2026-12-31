@@ -5,17 +5,17 @@
 Each example has one primary use and can have several technique tags. Select a title to open its case page.
 
 - [Talking avatars](#tag-talking-avatar) (55)
-- [Character acting](#tag-acting) (124)
+- [Character acting](#tag-acting) (125)
 - [Group dialogue](#tag-dialogue) (68)
 - [Continuous storytelling](#tag-serial) (154)
-- [Action choreography](#tag-action) (129)
+- [Action choreography](#tag-action) (132)
 - [Personification](#tag-personification) (68)
 - [Animated comics](#tag-comics) (15)
 - [Video recreation](#tag-recreation) (10)
 - [Video remixing](#tag-remix) (15)
 - [Editing to the beat](#tag-beat-sync) (10)
 - [Model comparisons](#comparisons) (32)
-- [Full prompts](#prompts) (49)
+- [Full prompts](#prompts) (50)
 - [No technique tag](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="tag-acting"></a>
 
-## Character acting (124)
+## Character acting (125)
 
 - [12 · One selfie script, two deliveries](../usecases/012.md)
 - [13 · A conversation on the sofa](../usecases/013.md)
@@ -208,6 +208,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [870 · The wrong taxi on a rainy night](../usecases/870.md)
 - [872 · I Ain’t Down, a cinematic music video](../usecases/872.md)
 - [875 · A squeaky sneaker counts the reps](../usecases/875.md)
+- [878 · A New Year fan dance in pale ink](../usecases/878.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -449,7 +450,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="tag-action"></a>
 
-## Action choreography (129)
+## Action choreography (132)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [2 · Wok fire and swordplay across six models](../usecases/002.md)
@@ -580,6 +581,9 @@ Each example has one primary use and can have several technique tags. Select a t
 - [863 · Two models follow the same evening run](../usecases/863.md)
 - [864 · Four models take the fight and elevator tests](../usecases/864.md)
 - [868 · Dialogue, a backflip and a wardrobe change](../usecases/868.md)
+- [876 · A rope swing above the clockwork city](../usecases/876.md)
+- [877 · A carp climbs a waterfall and becomes a dragon](../usecases/877.md)
+- [879 · A last-minute free kick on a fictional broadcast](../usecases/879.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -777,7 +781,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="prompts"></a>
 
-## Full prompts (49)
+## Full prompts (50)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [37 · Six fashion references in front of the Eiffel Tower](../usecases/037.md)
@@ -828,6 +832,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [858 · Six loops from one character drawing](../usecases/858.md)
 - [859 · A portrait clip in a fixed phone frame](../usecases/859.md)
 - [875 · A squeaky sneaker counts the reps](../usecases/875.md)
+- [879 · A last-minute free kick on a fictional broadcast](../usecases/879.md)
 
 [↑ Back to gallery](../README.md#menu)
 

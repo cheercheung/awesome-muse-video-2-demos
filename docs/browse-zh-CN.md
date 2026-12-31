@@ -5,17 +5,17 @@
 每个案例归入一个应用场景，可以有多个玩法标签。点击标题查看详情。
 
 - [数字人口播](#tag-talking-avatar) (55)
-- [角色表演](#tag-acting) (124)
+- [角色表演](#tag-acting) (125)
 - [多人对话](#tag-dialogue) (68)
 - [连续剧情](#tag-serial) (154)
-- [动作演绎](#tag-action) (129)
+- [动作演绎](#tag-action) (132)
 - [万物拟人](#tag-personification) (68)
 - [漫画动起来](#tag-comics) (15)
 - [视频复刻](#tag-recreation) (10)
 - [视频改造](#tag-remix) (15)
 - [音乐卡点](#tag-beat-sync) (10)
 - [模型对比](#comparisons) (32)
-- [完整提示词](#prompts) (49)
+- [完整提示词](#prompts) (50)
 - [未标注玩法](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@
 
 <a id="tag-acting"></a>
 
-## 角色表演 (124)
+## 角色表演 (125)
 
 - [12 · 同一段自拍台词的两种说法](../usecases/zh-CN/012.md)
 - [13 · 沙发上的双人对话](../usecases/zh-CN/013.md)
@@ -208,6 +208,7 @@
 - [870 · 雨夜抢错了出租车](../usecases/zh-CN/870.md)
 - [872 · 《I Ain’t Down》叙事音乐短片](../usecases/zh-CN/872.md)
 - [875 · 一双会帮忙计数的运动鞋](../usecases/zh-CN/875.md)
+- [878 · 乔利的新春扇舞](../usecases/zh-CN/878.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
@@ -449,7 +450,7 @@
 
 <a id="tag-action"></a>
 
-## 动作演绎 (129)
+## 动作演绎 (132)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [2 · 六款模型演绎锅火与剑招](../usecases/zh-CN/002.md)
@@ -580,6 +581,9 @@
 - [863 · 同一段夜跑的双模型对照](../usecases/zh-CN/863.md)
 - [864 · 四款模型的打斗戏与电梯戏](../usecases/zh-CN/864.md)
 - [868 · 包子铺对白、后空翻和换装](../usecases/zh-CN/868.md)
+- [876 · 飞索穿过齿轮城](../usecases/zh-CN/876.md)
+- [877 · 水墨鲤鱼跃瀑化龙](../usecases/zh-CN/877.md)
+- [879 · 虚构球赛转播里的绝杀任意球](../usecases/zh-CN/879.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
@@ -777,7 +781,7 @@
 
 <a id="prompts"></a>
 
-## 完整提示词 (49)
+## 完整提示词 (50)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [37 · 埃菲尔铁塔前的六组时装参考](../usecases/zh-CN/037.md)
@@ -828,6 +832,7 @@
 - [858 · 一张角色图做出六种循环动作](../usecases/zh-CN/858.md)
 - [859 · 固定手机机位下的人像短片](../usecases/zh-CN/859.md)
 - [875 · 一双会帮忙计数的运动鞋](../usecases/zh-CN/875.md)
+- [879 · 虚构球赛转播里的绝杀任意球](../usecases/zh-CN/879.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
