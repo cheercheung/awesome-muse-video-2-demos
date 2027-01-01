@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · **ko** · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (50)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (33)](browse-ko.md#comparisons) · [프롬프트 전문 (53)](browse-ko.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2303,6 +2303,68 @@
 [<b>졸리의 새해 부채춤</b>][mv-title]
 
 </div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ko/878.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-880"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ba3b75b69f143b.gif" alt="№ 880" width="100%">][mv-preview]
+
+<div>
+
+[<b>적은 용돈으로 즐긴 쇼핑</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/ko/880.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-885"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cddfbfef2d9875.gif" alt="№ 885" width="100%">][mv-preview]
+
+<div>
+
+[<b>트리 옆에서 즐기는 코코아와 기타 연주</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/ko/885.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-888"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b205c4e57b3228.gif" alt="№ 888" width="100%">][mv-preview]
+
+<div>
+
+[<b>설산을 지나는 기차와 포장한 선물</b>][mv-title]
+
+</div><a href="https://x.com/nama_6800"><div><sub>@nama_6800</sub></div></a><a href="../usecases/ko/888.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-889"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1bdb65f2d564dd.gif" alt="№ 889" width="100%">][mv-preview]
+
+<div>
+
+[<b>실크해트를 쓴 곰이 지붕 위로 날아간 밤</b>][mv-title]
+
+</div><a href="https://x.com/amurobaka"><div><sub>@amurobaka</sub></div></a><a href="../usecases/ko/889.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-891"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/691845ee3dc9a8.gif" alt="№ 891" width="100%">][mv-preview]
+
+<div>
+
+[<b>마지막 보스에게 배달 온 산타</b>][mv-title]
+
+</div><a href="https://x.com/yume_suisho"><div><sub>@yume_suisho</sub></div></a><a href="../usecases/ko/891.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-895"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/797e2d3ac055eb.gif" alt="№ 895" width="100%">][mv-preview]
+
+<div>
+
+[<b>기차 창밖의 고래</b>][mv-title]
+
+</div><a href="https://x.com/hapinyanlab"><div><sub>@hapinyanlab</sub></div></a><a href="../usecases/ko/895.md">상세 보기</a>
 
 </td></tr>
 </table>

@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · **tr** · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (50)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (33)](browse-tr.md#comparisons) · [Tam istemler (53)](browse-tr.md#prompts)
 
 <a id="category-game"></a>
 
@@ -93,7 +93,17 @@
 
 </div><a href="https://x.com/drops609"><div><sub>@drops609</sub></div></a><a href="../usecases/tr/571.md">Detay</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-881"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c848632191246.gif" alt="№ 881" width="100%">][mv-preview]
+
+<div>
+
+[<b>Koşun&#8203;un sonun&#8203;da çıkan nadir karak&#8203;ter kartı</b>][mv-title]
+
+</div><a href="https://x.com/Ukiyo_il"><div><sub>@Ukiyo_il</sub></div></a><a href="../usecases/tr/881.md">Detay</a>
+
+</td></tr>
 </table>
 
 [← 🎨 Animasyon ve anime yapımı](gallery-animation-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🎵 Müzik klipleri →](gallery-music-tr.md)

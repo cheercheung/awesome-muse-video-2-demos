@@ -5,17 +5,17 @@
 Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes décrivant les techniques employées. Cliquez sur le titre pour voir les détails.
 
 - [Avatars qui parlent face caméra](#tag-talking-avatar) (55)
-- [Jeu d’acteur](#tag-acting) (125)
-- [Conversations à plusieurs](#tag-dialogue) (68)
-- [Continuité narrative](#tag-serial) (154)
-- [Scènes d’action](#tag-action) (132)
-- [Personnification](#tag-personification) (68)
+- [Jeu d’acteur](#tag-acting) (136)
+- [Conversations à plusieurs](#tag-dialogue) (71)
+- [Continuité narrative](#tag-serial) (156)
+- [Scènes d’action](#tag-action) (136)
+- [Personnification](#tag-personification) (71)
 - [BD animées](#tag-comics) (15)
-- [Recréation de vidéos](#tag-recreation) (10)
+- [Recréation de vidéos](#tag-recreation) (11)
 - [Transformation de vidéos](#tag-remix) (15)
 - [Montage au rythme de la musique](#tag-beat-sync) (10)
-- [Comparatifs de modèles](#comparisons) (32)
-- [Consignes de génération complètes](#prompts) (50)
+- [Comparatifs de modèles](#comparisons) (33)
+- [Consignes de génération complètes](#prompts) (53)
 - [Sans étiquette](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="tag-acting"></a>
 
-## Jeu d’acteur (125)
+## Jeu d’acteur (136)
 
 - [12 · Un texte de selfie, deux interprétations](../usecases/fr/012.md)
 - [13 · Une conversation sur le canapé](../usecases/fr/013.md)
@@ -209,12 +209,23 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [872 · Le voyage nocturne du clip I Ain’t Down](../usecases/fr/872.md)
 - [875 · Des baskets qui comptent les répétitions](../usecases/fr/875.md)
 - [878 · La danse du Nouvel An de Jolly à l’éventail](../usecases/fr/878.md)
+- [880 · Des emplettes à petit prix](../usecases/fr/880.md)
+- [882 · Un chant de Noël à deux clochettes](../usecases/fr/882.md)
+- [884 · Un baiser sous une casquette blanche](../usecases/fr/884.md)
+- [885 · Chocolat chaud et guitare près du sapin](../usecases/fr/885.md)
+- [886 · Un rire en avance au café](../usecases/fr/886.md)
+- [887 · Du bain au lit en somnolant](../usecases/fr/887.md)
+- [890 · Deux pressions sur le presse-ail](../usecases/fr/890.md)
+- [891 · Un colis pour le boss final](../usecases/fr/891.md)
+- [893 · Un croissant et deux vidéos au café](../usecases/fr/893.md)
+- [895 · Une baleine à la fenêtre du train](../usecases/fr/895.md)
+- [896 · La tournée de nuit du père Noël](../usecases/fr/896.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Conversations à plusieurs (68)
+## Conversations à plusieurs (71)
 
 - [13 · Une conversation sur le canapé](../usecases/fr/013.md)
 - [50 · Deux chefs se disputent à propos des oignons](../usecases/fr/050.md)
@@ -284,12 +295,15 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [866 · Un appel multilingue dans le désert](../usecases/fr/866.md)
 - [868 · Dialogue, salto arrière et changement de tenue](../usecases/fr/868.md)
 - [874 · Dialogue en russe sur un court de tennis](../usecases/fr/874.md)
+- [886 · Un rire en avance au café](../usecases/fr/886.md)
+- [891 · Un colis pour le boss final](../usecases/fr/891.md)
+- [894 · Un chat organise le dîner de Noël](../usecases/fr/894.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-serial"></a>
 
-## Continuité narrative (154)
+## Continuité narrative (156)
 
 - [31 · Un conte de Noël tiré d’une fiche de personnage](../usecases/fr/031.md)
 - [32 · Huit cases pour préparer un bonhomme de neige](../usecases/fr/032.md)
@@ -445,12 +459,14 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [846 · Un pancake rencontre un ventilateur de plafond](../usecases/fr/846.md)
 - [847 · Débuts dans la livraison à soixante-douze ans](../usecases/fr/847.md)
 - [849 · Un chat s’invite à la déclaration d’impôts](../usecases/fr/849.md)
+- [880 · Des emplettes à petit prix](../usecases/fr/880.md)
+- [888 · Un train dans la neige et un cadeau emballé](../usecases/fr/888.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-action"></a>
 
-## Scènes d’action (132)
+## Scènes d’action (136)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [2 · Flammes au wok et escrime avec six modèles](../usecases/fr/002.md)
@@ -584,12 +600,16 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [876 · À la corde au-dessus de la cité des engrenages](../usecases/fr/876.md)
 - [877 · La carpe qui remonte la cascade et devient dragon](../usecases/fr/877.md)
 - [879 · Un coup franc décisif dans une retransmission fictive](../usecases/fr/879.md)
+- [881 · Une carte rare au bout du sprint](../usecases/fr/881.md)
+- [883 · De la plongée sous glace à la foule des pistes](../usecases/fr/883.md)
+- [889 · Un haut-de-forme et un vol de nuit](../usecases/fr/889.md)
+- [892 · Un selfie pour marquer un but à la télévision](../usecases/fr/892.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personnification (68)
+## Personnification (71)
 
 - [105 · Une mascotte quitte la conversation en glissant](../usecases/fr/105.md)
 - [127 · Une peluche ronde face au micro dans la rue](../usecases/fr/127.md)
@@ -659,6 +679,9 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [867 · Un bonjour avec Jolly](../usecases/fr/867.md)
 - [871 · Les coulisses du petit aventurier](../usecases/fr/871.md)
 - [873 · Jolly et l’oignon à table](../usecases/fr/873.md)
+- [882 · Un chant de Noël à deux clochettes](../usecases/fr/882.md)
+- [887 · Du bain au lit en somnolant](../usecases/fr/887.md)
+- [894 · Un chat organise le dîner de Noël](../usecases/fr/894.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -686,7 +709,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="tag-recreation"></a>
 
-## Recréation de vidéos (10)
+## Recréation de vidéos (11)
 
 - [46 · Changer la distribution d’une vidéo plan par plan](../usecases/fr/046.md)
 - [48 · Un drame de cinq minutes inspiré d’une publicité](../usecases/fr/048.md)
@@ -698,6 +721,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [106 · Emprunter le rythme d’une vidéo de référence](../usecases/fr/106.md)
 - [227 · Un argumentaire familier pour un nouveau produit](../usecases/fr/227.md)
 - [464 · Un générique de comédie pour une autre famille](../usecases/fr/464.md)
+- [892 · Un selfie pour marquer un but à la télévision](../usecases/fr/892.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -742,7 +766,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="comparisons"></a>
 
-## Comparatifs de modèles (32)
+## Comparatifs de modèles (33)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [2 · Flammes au wok et escrime avec six modèles](../usecases/fr/002.md)
@@ -776,12 +800,13 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [30 · Deux promenades avec une boisson glacée](../usecases/fr/030.md)
 - [863 · Deux modèles filment la même course du soir](../usecases/fr/863.md)
 - [864 · Quatre modèles entre combat et ascenseur](../usecases/fr/864.md)
+- [893 · Un croissant et deux vidéos au café](../usecases/fr/893.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="prompts"></a>
 
-## Consignes de génération complètes (50)
+## Consignes de génération complètes (53)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [37 · Six références de mode devant la tour Eiffel](../usecases/fr/037.md)
@@ -833,6 +858,9 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [859 · Portrait au téléphone sur support fixe](../usecases/fr/859.md)
 - [875 · Des baskets qui comptent les répétitions](../usecases/fr/875.md)
 - [879 · Un coup franc décisif dans une retransmission fictive](../usecases/fr/879.md)
+- [881 · Une carte rare au bout du sprint](../usecases/fr/881.md)
+- [886 · Un rire en avance au café](../usecases/fr/886.md)
+- [892 · Un selfie pour marquer un but à la télévision](../usecases/fr/892.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 

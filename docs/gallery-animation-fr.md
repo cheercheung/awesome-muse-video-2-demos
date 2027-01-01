@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · **fr** · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (50)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (33)](browse-fr.md#comparisons) · [Consignes de génération complètes (53)](browse-fr.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2303,6 +2303,68 @@
 [<b>La danse du Nouvel An de Jolly à l’évent&#8203;ail</b>][mv-title]
 
 </div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/fr/878.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-880"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ba3b75b69f143b.gif" alt="№ 880" width="100%">][mv-preview]
+
+<div>
+
+[<b>Des emple&#8203;ttes à petit prix</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/fr/880.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-885"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cddfbfef2d9875.gif" alt="№ 885" width="100%">][mv-preview]
+
+<div>
+
+[<b>Choco&#8203;lat chaud et guita&#8203;re près du sapin</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/fr/885.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-888"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b205c4e57b3228.gif" alt="№ 888" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un train dans la neige et un cadeau embal&#8203;lé</b>][mv-title]
+
+</div><a href="https://x.com/nama_6800"><div><sub>@nama_6800</sub></div></a><a href="../usecases/fr/888.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-889"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1bdb65f2d564dd.gif" alt="№ 889" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un haut-de-forme et un vol de nuit</b>][mv-title]
+
+</div><a href="https://x.com/amurobaka"><div><sub>@amurobaka</sub></div></a><a href="../usecases/fr/889.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-891"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/691845ee3dc9a8.gif" alt="№ 891" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un colis pour le boss final</b>][mv-title]
+
+</div><a href="https://x.com/yume_suisho"><div><sub>@yume_suisho</sub></div></a><a href="../usecases/fr/891.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-895"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/797e2d3ac055eb.gif" alt="№ 895" width="100%">][mv-preview]
+
+<div>
+
+[<b>Une balei&#8203;ne à la fenêt&#8203;re du train</b>][mv-title]
+
+</div><a href="https://x.com/hapinyanlab"><div><sub>@hapinyanlab</sub></div></a><a href="../usecases/fr/895.md">Détails</a>
 
 </td></tr>
 </table>

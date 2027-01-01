@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · [es](gallery-experiment-es.md) · **pt** · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (32)](browse-pt.md#comparisons) · [Instruções de geração completas (50)](browse-pt.md#prompts)
+[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (33)](browse-pt.md#comparisons) · [Instruções de geração completas (53)](browse-pt.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1695,7 +1695,27 @@
 
 </div><a href="https://x.com/JSFILMZ0412"><div><sub>@JSFILMZ0412</sub></div></a><a href="../usecases/pt/864.md">Detalhes</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-892"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cfe1b1e5c6fbc2.gif" alt="№ 892" width="100%">][mv-preview]
+
+<div>
+
+[<b>Uma selfie vira gol na telev&#8203;isão</b>][mv-title]
+
+</div><a href="https://x.com/techhalla"><div><sub>@techhalla</sub></div></a><a href="../usecases/pt/892.md">Detalhes</a>
+
+</td><td width="33%" valign="top"><a id="case-893"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6bfbe51fb3c3cd.gif" alt="№ 893" width="100%">][mv-preview]
+
+<div>
+
+[<b>Um crois&#8203;sant e dois vídeos na cafet&#8203;eria</b>][mv-title]
+
+</div><a href="https://x.com/NovaC2001"><div><sub>@NovaC2001</sub></div></a><a href="../usecases/pt/893.md">Detalhes</a>
+
+</td></tr>
 </table>
 
 [← 🏛️ Documentários e reconstituições históricas](gallery-documentary-pt.md) · [Voltar à galeria](../README_pt.md#menu) · [🤳 Vídeos no estilo UGC →](gallery-ugc-pt.md)

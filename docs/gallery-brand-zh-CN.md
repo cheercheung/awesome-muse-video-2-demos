@@ -4,7 +4,7 @@
 
 [en](gallery-brand-en.md) · [es](gallery-brand-es.md) · [pt](gallery-brand-pt.md) · [ja](gallery-brand-ja.md) · [ko](gallery-brand-ko.md) · [de](gallery-brand-de.md) · [fr](gallery-brand-fr.md) · [tr](gallery-brand-tr.md) · [zh-TW](gallery-brand-zh-TW.md) · **zh-CN** · [ru](gallery-brand-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (50)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (33)](browse-zh-CN.md#comparisons) · [完整提示词 (53)](browse-zh-CN.md#prompts)
 
 <a id="category-brand"></a>
 
@@ -176,7 +176,17 @@
 
 </div><a href="https://x.com/JooVoice"><div><sub>@JooVoice</sub></div></a><a href="../usecases/zh-CN/866.md">详情</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-883"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b4e052f533c0a5.gif" alt="№ 883" width="100%">][mv-preview]
+
+<div>
+
+[<b>冰潜和滑雪&#8203;场的人潮</b>][mv-title]
+
+</div><a href="https://x.com/Picsart"><div><sub>@Picsart</sub></div></a><a href="../usecases/zh-CN/883.md">详情</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🛍️ 商品展示](gallery-product-zh-CN.md) · [返回案例集](../README_zh-CN.md#menu) · [📱 社媒短视频 →](gallery-social-zh-CN.md)

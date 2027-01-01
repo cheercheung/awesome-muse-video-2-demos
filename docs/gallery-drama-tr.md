@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · **tr** · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (50)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (33)](browse-tr.md#comparisons) · [Tam istemler (53)](browse-tr.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1788,7 +1788,27 @@
 
 </div><a href="https://x.com/Distribea"><div><sub>@Distribea</sub></div></a><a href="../usecases/tr/870.md">Detay</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-886"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe96dacce9a45.gif" alt="№ 886" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kafede erken gelen kahka&#8203;ha</b>][mv-title]
+
+</div><a href="https://x.com/rutinelabo"><div><sub>@rutinelabo</sub></div></a><a href="../usecases/tr/886.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-894"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a80a824e6b3598.gif" alt="№ 894" width="100%">][mv-preview]
+
+<div>
+
+[<b>Noel yemeğ&#8203;ini üstle&#8203;nen kedi</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/tr/894.md">Detay</a>
+
+</td></tr>
 </table>
 
 [← 📱 Sosyal medya için kısa videolar](gallery-social-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🎨 Animasyon ve anime yapımı →](gallery-animation-tr.md)

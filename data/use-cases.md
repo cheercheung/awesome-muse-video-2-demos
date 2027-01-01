@@ -2,7 +2,7 @@
 
 [Video gallery](../README.md) · [CSV](use-cases.csv) · [JSON](use-cases.json)
 
-879 cases from 906 public posts. Select a title to see the example, or a post number to open its source.
+896 cases from 926 public posts. Select a title to see the example, or a post number to open its source.
 
 ## 🤳 UGC content
 
@@ -78,6 +78,7 @@
 | 293 | [A runway camera that keeps dipping](../usecases/293.md) | [@CHAO2U_AI](https://x.com/CHAO2U_AI) | 2026-12-18 | [1](https://x.com/CHAO2U_AI/status/2133871602316251433) |
 | 295 | [Changing angles on a red runway](../usecases/295.md) | [@CHAO2U_AI](https://x.com/CHAO2U_AI) | 2026-12-18 | [1](https://x.com/CHAO2U_AI/status/2133839078449905896) |
 | 302 | [Two text-only runway tests](../usecases/302.md) | [@Salmaaboukarr](https://x.com/Salmaaboukarr) | 2026-12-17 | [1](https://x.com/Salmaaboukarr/status/2133661659725959263) |
+| 890 | [Two squeezes of a garlic press](../usecases/890.md) | [@ElaraVisionAI](https://x.com/ElaraVisionAI) | 2026-12-25 | [1](https://x.com/ElaraVisionAI/status/2136401454734905657) |
 
 ## 📣 Brand campaigns
 
@@ -99,6 +100,7 @@
 | 555 | [A bucket mascot makes a friend](../usecases/555.md) | [@FuzzbucketAI](https://x.com/FuzzbucketAI) | 2026-12-17 | [1](https://x.com/FuzzbucketAI/status/2133628978074169682) |
 | 855 | [A mascot walks into a title card](../usecases/855.md) | [@erena0220](https://x.com/erena0220) | 2026-12-21 | [1](https://x.com/erena0220/status/2134868578281357492) |
 | 866 | [A phone call across a desert language barrier](../usecases/866.md) | [@JooVoice](https://x.com/JooVoice) | 2026-12-20 | [1](https://x.com/JooVoice/status/2134687928576270430) · [2](https://x.com/thebowlboy/status/2134688691117539465) |
+| 883 | [An ice dive and a crowded ski station](../usecases/883.md) | [@Picsart](https://x.com/Picsart) | 2026-12-25 | [1](https://x.com/Picsart/status/2136404095757959620) |
 
 ## 📱 Social shorts
 
@@ -246,6 +248,8 @@
 | 860 | [A plush challenger steps into the ring](../usecases/860.md) | [@Manto_ai](https://x.com/Manto_ai) | 2026-12-19 | [1](https://x.com/Manto_ai/status/2134276278115262501) |
 | 861 | [A plush guest at a speed dating show](../usecases/861.md) | [@Manto_ai](https://x.com/Manto_ai) | 2026-12-19 | [1](https://x.com/Manto_ai/status/2134275755572084770) |
 | 867 | [A morning wave with Jolly](../usecases/867.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-21 | [1](https://x.com/wagachanmini/status/2135159405109027046) |
+| 887 | [A sleepy walk from the bath to bed](../usecases/887.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-25 | [1](https://x.com/wagachanmini/status/2136409857737769299) |
+| 896 | [Santa on the night shift](../usecases/896.md) | [@petrroyce](https://x.com/petrroyce) | 2026-12-25 | [1](https://x.com/petrroyce/status/2136411213538181535) |
 
 ## 🎬 Film and short drama
 
@@ -423,6 +427,8 @@
 | 847 | [A delivery rider starts at seventy-two](../usecases/847.md) | [@charlenehtz](https://x.com/charlenehtz) | 2026-12-16 | [1](https://x.com/charlenehtz/status/2133338076399243602) |
 | 865 | [A phone call from the driver’s seat](../usecases/865.md) | [@aziz4ai](https://x.com/aziz4ai) | 2026-12-20 | [1](https://x.com/aziz4ai/status/2134638981296111741) · [2](https://x.com/Saud_uq/status/2134727718679830804) |
 | 870 | [The wrong taxi on a rainy night](../usecases/870.md) | [@Distribea](https://x.com/Distribea) | 2026-12-21 | [1](https://x.com/Distribea/status/2135141397603000467) |
+| 886 | [A café joke lands a beat early](../usecases/886.md) | [@rutinelabo](https://x.com/rutinelabo) | 2026-12-25 | [1](https://x.com/rutinelabo/status/2136407877866913867) · [2](https://x.com/rutinelabo/status/2136407889732575467) |
+| 894 | [A cat takes charge of Christmas dinner](../usecases/894.md) | [@marco_a_b_c](https://x.com/marco_a_b_c) | 2026-12-25 | [1](https://x.com/marco_a_b_c/status/2136406617935769627) |
 
 ## 🎨 Animation and anime
 
@@ -650,6 +656,12 @@
 | 876 | [A rope swing above the clockwork city](../usecases/876.md) | [@allforbigfire](https://x.com/allforbigfire) | 2026-12-27 | [1](https://x.com/allforbigfire/status/2137021897690992736) |
 | 877 | [A carp climbs a waterfall and becomes a dragon](../usecases/877.md) | [@allforbigfire](https://x.com/allforbigfire) | 2026-12-27 | [1](https://x.com/allforbigfire/status/2137022265493778460) |
 | 878 | [A New Year fan dance in pale ink](../usecases/878.md) | [@allforbigfire](https://x.com/allforbigfire) | 2026-12-27 | [1](https://x.com/allforbigfire/status/2137022906416935095) |
+| 880 | [A shopping trip on a small budget](../usecases/880.md) | [@n_gti](https://x.com/n_gti) | 2026-12-25 | [1](https://x.com/n_gti/status/2136400393764761792) |
+| 885 | [Cocoa and a guitar by the Christmas tree](../usecases/885.md) | [@n_gti](https://x.com/n_gti) | 2026-12-25 | [1](https://x.com/n_gti/status/2136404876850811311) |
+| 888 | [A train through snow and a wrapped present](../usecases/888.md) | [@nama_6800](https://x.com/nama_6800) | 2026-12-25 | [1](https://x.com/nama_6800/status/2136411081773883864) |
+| 889 | [A top hat, a rooftop and a night flight](../usecases/889.md) | [@amurobaka](https://x.com/amurobaka) | 2026-12-25 | [1](https://x.com/amurobaka/status/2136414825240822009) |
+| 891 | [Santa delivers to the final boss](../usecases/891.md) | [@yume_suisho](https://x.com/yume_suisho) | 2026-12-25 | [1](https://x.com/yume_suisho/status/2136401568853528716) |
+| 895 | [A whale at the train window](../usecases/895.md) | [@hapinyanlab](https://x.com/hapinyanlab) | 2026-12-25 | [1](https://x.com/hapinyanlab/status/2136409117220810860) |
 
 ## 🎮 Game production
 
@@ -663,6 +675,7 @@
 | 505 | [Two robots in a pixel arcade](../usecases/505.md) | [@Ror_Fly](https://x.com/Ror_Fly) | 2026-12-18 | [1](https://x.com/Ror_Fly/status/2133925841377669214) |
 | 552 | [An isometric battle with a slime](../usecases/552.md) | [@gamemangaanime](https://x.com/gamemangaanime) | 2026-12-17 | [1](https://x.com/gamemangaanime/status/2133648877907759185) |
 | 571 | [Four game characters enter a forest](../usecases/571.md) | [@drops609](https://x.com/drops609) | 2026-12-17 | [1](https://x.com/drops609/status/2133545475437420914) |
+| 881 | [A sprint ends in a rare character card](../usecases/881.md) | [@Ukiyo_il](https://x.com/Ukiyo_il) | 2026-12-25 | [1](https://x.com/Ukiyo_il/status/2136401008393883970) · [2](https://x.com/Ukiyo_il/status/2136401011032113360) |
 
 ## 🎵 Music videos
 
@@ -699,6 +712,8 @@
 | 596 | [A fantasy duel at sunset](../usecases/596.md) | [@suji_pop](https://x.com/suji_pop) | 2026-12-17 | [1](https://x.com/suji_pop/status/2133482292286775577) |
 | 851 | [A kitchen song with a cup of tea](../usecases/851.md) | [@Jimmy_kkj](https://x.com/Jimmy_kkj) | 2026-12-21 | [1](https://x.com/Jimmy_kkj/status/2134897477522522499) |
 | 872 | [I Ain’t Down, a cinematic music video](../usecases/872.md) | [@ogzkblyhn](https://x.com/ogzkblyhn) | 2026-12-21 | [1](https://x.com/ogzkblyhn/status/2135113502771777741) |
+| 882 | [A tiny carol singer with two handbells](../usecases/882.md) | [@muse_to_nichijo](https://x.com/muse_to_nichijo) | 2026-12-25 | [1](https://x.com/muse_to_nichijo/status/2136401223729492410) |
+| 884 | [A kiss under a white baseball cap](../usecases/884.md) | [@wataamekokoko](https://x.com/wataamekokoko) | 2026-12-25 | [1](https://x.com/wataamekokoko/status/2136404768105078963) |
 
 ## 🎙️ Interviews and news
 
@@ -942,3 +957,5 @@
 | 853 | [A building sign spells out Muse](../usecases/853.md) | [@WonderCreators](https://x.com/WonderCreators) | 2026-12-21 | [1](https://x.com/WonderCreators/status/2134881636701581699) |
 | 863 | [Two models follow the same evening run](../usecases/863.md) | [@gianlucasrgnt](https://x.com/gianlucasrgnt) | 2026-12-19 | [1](https://x.com/gianlucasrgnt/status/2134334868129517668) |
 | 864 | [Four models take the fight and elevator tests](../usecases/864.md) | [@JSFILMZ0412](https://x.com/JSFILMZ0412) | 2026-12-19 | [1](https://x.com/JSFILMZ0412/status/2134429593792627180) |
+| 892 | [A selfie becomes a televised goal](../usecases/892.md) | [@techhalla](https://x.com/techhalla) | 2026-12-25 | [1](https://x.com/techhalla/status/2136401740815585589) · [2](https://x.com/techhalla/status/2136446468831531232) |
+| 893 | [One croissant, two café videos](../usecases/893.md) | [@NovaC2001](https://x.com/NovaC2001) | 2026-12-25 | [1](https://x.com/NovaC2001/status/2136404587783623066) |

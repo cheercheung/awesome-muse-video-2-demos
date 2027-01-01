@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (50)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (33)](browse-ru.md#comparisons) · [Полные промпты (53)](browse-ru.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1788,7 +1788,27 @@
 
 </div><a href="https://x.com/Distribea"><div><sub>@Distribea</sub></div></a><a href="../usecases/ru/870.md">Детали</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-886"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe96dacce9a45.gif" alt="№ 886" width="100%">][mv-preview]
+
+<div>
+
+[<b>В кафе засме&#8203;ялись раньше време&#8203;ни</b>][mv-title]
+
+</div><a href="https://x.com/rutinelabo"><div><sub>@rutinelabo</sub></div></a><a href="../usecases/ru/886.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-894"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a80a824e6b3598.gif" alt="№ 894" width="100%">][mv-preview]
+
+<div>
+
+[<b>Кот берёт на себя рожде&#8203;ствен&#8203;ский ужин</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/ru/894.md">Детали</a>
+
+</td></tr>
 </table>
 
 [← 📱 Короткие видео для соцсетей](gallery-social-ru.md) · [К галерее](../README_ru.md#menu) · [🎨 Анимация и аниме →](gallery-animation-ru.md)

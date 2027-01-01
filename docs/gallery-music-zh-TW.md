@@ -4,7 +4,7 @@
 
 [en](gallery-music-en.md) · [es](gallery-music-es.md) · [pt](gallery-music-pt.md) · [ja](gallery-music-ja.md) · [ko](gallery-music-ko.md) · [de](gallery-music-de.md) · [fr](gallery-music-fr.md) · [tr](gallery-music-tr.md) · **zh-TW** · [zh-CN](gallery-music-zh-CN.md) · [ru](gallery-music-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (32)](browse-zh-TW.md#comparisons) · [完整提示詞 (50)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (33)](browse-zh-TW.md#comparisons) · [完整提示詞 (53)](browse-zh-TW.md#prompts)
 
 <a id="category-music"></a>
 
@@ -331,7 +331,27 @@
 
 </div><a href="https://x.com/ogzkblyhn"><div><sub>@ogzkblyhn</sub></div></a><a href="../usecases/zh-TW/872.md">詳情</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-882"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3272d208905e62.gif" alt="№ 882" width="100%">][mv-preview]
+
+<div>
+
+[<b>搖著兩只手&#8203;鈴唱聖誕頌&#8203;歌</b>][mv-title]
+
+</div><a href="https://x.com/muse_to_nichijo"><div><sub>@muse_to_nichijo</sub></div></a><a href="../usecases/zh-TW/882.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-884"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97584ab7180b1e.gif" alt="№ 884" width="100%">][mv-preview]
+
+<div>
+
+[<b>白色棒球帽&#8203;下的一吻</b>][mv-title]
+
+</div><a href="https://x.com/wataamekokoko"><div><sub>@wataamekokoko</sub></div></a><a href="../usecases/zh-TW/884.md">詳情</a>
+
+</td></tr>
 </table>
 
 [← 🎮 遊戲製作](gallery-game-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [🎙️ 訪談與播報 →](gallery-interview-zh-TW.md)

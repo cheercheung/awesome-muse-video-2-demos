@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · [ru](gallery-social-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (50)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (33)](browse-en.md#comparisons) · [Full prompts (53)](browse-en.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1478,7 +1478,27 @@
 
 </div><a href="https://x.com/wagachanmini"><div><sub>@wagachanmini</sub></div></a><a href="../usecases/867.md">Details</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-887"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f3829b318fdec6.gif" alt="№ 887" width="100%">][mv-preview]
+
+<div>
+
+[<b>A sleepy walk from the bath to bed</b>][mv-title]
+
+</div><a href="https://x.com/wagachanmini"><div><sub>@wagachanmini</sub></div></a><a href="../usecases/887.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-896"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0a6efda68fbaf.gif" alt="№ 896" width="100%">][mv-preview]
+
+<div>
+
+[<b>Santa on the night shift</b>][mv-title]
+
+</div><a href="https://x.com/petrroyce"><div><sub>@petrroyce</sub></div></a><a href="../usecases/896.md">Details</a>
+
+</td></tr>
 </table>
 
 [← 📣 Brand campaigns](gallery-brand-en.md) · [Back to gallery](../README.md#menu) · [🎬 Film and short drama →](gallery-drama-en.md)

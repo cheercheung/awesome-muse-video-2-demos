@@ -4,7 +4,7 @@
 
 [en](gallery-music-en.md) · [es](gallery-music-es.md) · [pt](gallery-music-pt.md) · [ja](gallery-music-ja.md) · [ko](gallery-music-ko.md) · [de](gallery-music-de.md) · **fr** · [tr](gallery-music-tr.md) · [zh-TW](gallery-music-zh-TW.md) · [zh-CN](gallery-music-zh-CN.md) · [ru](gallery-music-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (50)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (33)](browse-fr.md#comparisons) · [Consignes de génération complètes (53)](browse-fr.md#prompts)
 
 <a id="category-music"></a>
 
@@ -331,7 +331,27 @@
 
 </div><a href="https://x.com/ogzkblyhn"><div><sub>@ogzkblyhn</sub></div></a><a href="../usecases/fr/872.md">Détails</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-882"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3272d208905e62.gif" alt="№ 882" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un chant de Noël à deux cloch&#8203;ettes</b>][mv-title]
+
+</div><a href="https://x.com/muse_to_nichijo"><div><sub>@muse_to_nichijo</sub></div></a><a href="../usecases/fr/882.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-884"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97584ab7180b1e.gif" alt="№ 884" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un baiser sous une casqu&#8203;ette blanc&#8203;he</b>][mv-title]
+
+</div><a href="https://x.com/wataamekokoko"><div><sub>@wataamekokoko</sub></div></a><a href="../usecases/fr/884.md">Détails</a>
+
+</td></tr>
 </table>
 
 [← 🎮 Création de jeux vidéo](gallery-game-fr.md) · [Retour à la galerie](../README_fr.md#menu) · [🎙️ Interviews et journaux télévisés →](gallery-interview-fr.md)

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "model": "Muse Video 2",
-  "updated_at": "2026-12-31",
-  "expected_public_visual_count": 954,
+  "updated_at": "2027-01-01",
+  "expected_public_visual_count": 972,
   "items": [
     {
       "id": "x-2133602561181856024",
@@ -2131,6 +2131,38 @@
       "tags": []
     },
     {
+      "id": "x-2136401454734905657",
+      "title": "Two squeezes of a garlic press",
+      "takeaway": "Watch how the hands change position as the handles close.",
+      "body_notes": "In this eight-second ad, the presenter loads the press, squeezes and looks up at the camera. The creator says a single prompt covered the kitchen, garlic and voice.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/ElaraVisionAI/status/2136401454734905657",
+      "source_urls": [
+        "https://x.com/ElaraVisionAI/status/2136401454734905657"
+      ],
+      "dedup_key": "https://x.com/ElaraVisionAI/status/2136401454734905657",
+      "category": "category-product",
+      "content_file": "usecases/890.md",
+      "public_number": 890,
+      "type": "Demo",
+      "author_handle": "ElaraVisionAI",
+      "author_url": "https://x.com/ElaraVisionAI",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/14511b2c89c099.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/14511b2c89c099.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/14511b2c89c099.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ]
+    },
+    {
       "id": "x-2133736507596763413",
       "title": "A five-minute drama from a reference ad",
       "takeaway": "Track the lead through the changes of location.",
@@ -2632,6 +2664,38 @@
       "comparison": false,
       "tags": [
         "dialogue"
+      ]
+    },
+    {
+      "id": "x-2136404095757959620",
+      "title": "An ice dive and a crowded ski station",
+      "takeaway": "Follow one skier as other people pass in front on the escalator.",
+      "body_notes": "In this Picsart montage a diver slips through a hole in the ice. At the ski station, the same frame has to hold a whole crowd.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/Picsart/status/2136404095757959620",
+      "source_urls": [
+        "https://x.com/Picsart/status/2136404095757959620"
+      ],
+      "dedup_key": "https://x.com/Picsart/status/2136404095757959620",
+      "category": "category-brand",
+      "content_file": "usecases/883.md",
+      "public_number": 883,
+      "type": "Demo",
+      "author_handle": "Picsart",
+      "author_url": "https://x.com/Picsart",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b4e052f533c0a5.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b4e052f533c0a5.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b4e052f533c0a5.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "action"
       ]
     },
     {
@@ -7138,6 +7202,71 @@
       "tags": [
         "acting",
         "personification"
+      ]
+    },
+    {
+      "id": "x-2136409857737769299",
+      "title": "A sleepy walk from the bath to bed",
+      "takeaway": "Follow the little figure as it sets down a red scoop and heads for bed.",
+      "body_notes": "From this low angle the mattress looks almost out of reach. The little bather clambers up and snuggles under the duvet.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/wagachanmini/status/2136409857737769299",
+      "source_urls": [
+        "https://x.com/wagachanmini/status/2136409857737769299"
+      ],
+      "dedup_key": "https://x.com/wagachanmini/status/2136409857737769299",
+      "category": "category-social",
+      "content_file": "usecases/887.md",
+      "public_number": 887,
+      "type": "Demo",
+      "author_handle": "wagachanmini",
+      "author_url": "https://x.com/wagachanmini",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f3829b318fdec6.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f3829b318fdec6.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f3829b318fdec6.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "personification"
+      ]
+    },
+    {
+      "id": "x-2136411213538181535",
+      "title": "Santa on the night shift",
+      "takeaway": "Watch the small green parcel slide under the door.",
+      "body_notes": "Santa takes a drink and gets back to his rounds. The creator lists Astra 6.3 and Muse Video 2 together without assigning individual shots to either tool.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/petrroyce/status/2136411213538181535",
+      "source_urls": [
+        "https://x.com/petrroyce/status/2136411213538181535"
+      ],
+      "dedup_key": "https://x.com/petrroyce/status/2136411213538181535",
+      "category": "category-social",
+      "content_file": "usecases/896.md",
+      "public_number": 896,
+      "type": "Demo",
+      "author_handle": "petrroyce",
+      "author_url": "https://x.com/petrroyce",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0a6efda68fbaf.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0a6efda68fbaf.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0a6efda68fbaf.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
       ]
     },
     {
@@ -12666,6 +12795,76 @@
       "comparison": false,
       "tags": [
         "acting"
+      ]
+    },
+    {
+      "id": "x-2136407877866913867",
+      "title": "A café joke lands a beat early",
+      "takeaway": "Watch the woman’s face just before the punchline about typos.",
+      "body_notes": "Two people discuss a proposal. The creator points out that the laugh starts early and links in a reply to the blog with the full Japanese prompt.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/rutinelabo/status/2136407877866913867",
+      "source_urls": [
+        "https://x.com/rutinelabo/status/2136407877866913867",
+        "https://x.com/rutinelabo/status/2136407889732575467"
+      ],
+      "dedup_key": "https://x.com/rutinelabo/status/2136407877866913867",
+      "category": "category-drama",
+      "content_file": "usecases/886.md",
+      "public_number": 886,
+      "type": "Demo",
+      "author_handle": "rutinelabo",
+      "author_url": "https://x.com/rutinelabo",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe96dacce9a45.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe96dacce9a45.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe96dacce9a45.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "dialogue"
+      ],
+      "prompt": "夕方の小さな喫茶店。窓ぎわの席に、30代の女性（黒いショートヘア、白いシャツ）と、20代の男性（眼鏡、紺のパーカー）が向かい合って座っている。テーブルにはコーヒーカップが2つ。\nカメラ：最初は2人を横から映すミディアムショット。男性が話すときは女性の肩越しに男性を、女性が話すときは男性の肩越しに女性を映す。\nセリフ（日本語・自然な会話のテンポで）：\n女性「ねえ、昨日送った企画書、読んでくれた？」\n男性「読んだよ。正直、3ページ目で泣きそうになった」\n女性「え、そんなに感動した？」\n男性「いや、誤字が多すぎて」\n女性（吹き出して笑う）「最悪！」\n音：店内の小さなジャズ、カップを置く音、最後に2人の笑い声。\n実写の映画のような質感。字幕・テロップ・ロゴは入れない。",
+      "prompt_sha256": "1d6b3314690ab2689b56c72394a000d13ac57a1e299f621e7d3be58376185f8d",
+      "prompt_source": "post"
+    },
+    {
+      "id": "x-2136406617935769627",
+      "title": "A cat takes charge of Christmas dinner",
+      "takeaway": "Watch what arrives after the cat is asked about bringing the food.",
+      "body_notes": "A cat in a bow tie has plans for the whole kitchen. The creator used Muse Video 2 in PixVerse and credits Suno for the music.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/marco_a_b_c/status/2136406617935769627",
+      "source_urls": [
+        "https://x.com/marco_a_b_c/status/2136406617935769627"
+      ],
+      "dedup_key": "https://x.com/marco_a_b_c/status/2136406617935769627",
+      "category": "category-drama",
+      "content_file": "usecases/894.md",
+      "public_number": 894,
+      "type": "Demo",
+      "author_handle": "marco_a_b_c",
+      "author_url": "https://x.com/marco_a_b_c",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a80a824e6b3598.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a80a824e6b3598.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a80a824e6b3598.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "dialogue",
+        "personification"
       ]
     },
     {
@@ -19764,6 +19963,200 @@
       ]
     },
     {
+      "id": "x-2136400393764761792",
+      "title": "A shopping trip on a small budget",
+      "takeaway": "Follow the blue-haired shopper from the stationery shelf to the flower shop.",
+      "body_notes": "She buys a notebook, a fish-shaped cake and a potted plant. The last purchase is a mug for someone else.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/n_gti/status/2136400393764761792",
+      "source_urls": [
+        "https://x.com/n_gti/status/2136400393764761792"
+      ],
+      "dedup_key": "https://x.com/n_gti/status/2136400393764761792",
+      "category": "category-animation",
+      "content_file": "usecases/880.md",
+      "public_number": 880,
+      "type": "Demo",
+      "author_handle": "n_gti",
+      "author_url": "https://x.com/n_gti",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ba3b75b69f143b.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ba3b75b69f143b.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ba3b75b69f143b.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "serial"
+      ]
+    },
+    {
+      "id": "x-2136404876850811311",
+      "title": "Cocoa and a guitar by the Christmas tree",
+      "takeaway": "Follow the change in scale as the tiny guest takes the guitar.",
+      "body_notes": "A man pours cocoa for a blue-haired visitor. They share cake, play music and raise their mugs while snow falls outside.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/n_gti/status/2136404876850811311",
+      "source_urls": [
+        "https://x.com/n_gti/status/2136404876850811311"
+      ],
+      "dedup_key": "https://x.com/n_gti/status/2136404876850811311",
+      "category": "category-animation",
+      "content_file": "usecases/885.md",
+      "public_number": 885,
+      "type": "Demo",
+      "author_handle": "n_gti",
+      "author_url": "https://x.com/n_gti",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cddfbfef2d9875.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cddfbfef2d9875.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cddfbfef2d9875.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ]
+    },
+    {
+      "id": "x-2136411081773883864",
+      "title": "A train through snow and a wrapped present",
+      "takeaway": "Follow the red scarf from the platform to the shop.",
+      "body_notes": "Snowy mountains slide past the blue train. The white-haired traveler finds roast chicken and a cake in the shop window before a wrapped present changes hands.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/nama_6800/status/2136411081773883864",
+      "source_urls": [
+        "https://x.com/nama_6800/status/2136411081773883864"
+      ],
+      "dedup_key": "https://x.com/nama_6800/status/2136411081773883864",
+      "category": "category-animation",
+      "content_file": "usecases/888.md",
+      "public_number": 888,
+      "type": "Demo",
+      "author_handle": "nama_6800",
+      "author_url": "https://x.com/nama_6800",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b205c4e57b3228.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b205c4e57b3228.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b205c4e57b3228.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "serial"
+      ]
+    },
+    {
+      "id": "x-2136414825240822009",
+      "title": "A top hat, a rooftop and a night flight",
+      "takeaway": "Watch for the white bear as the stage gives way to a night sky.",
+      "body_notes": "The plush performer wears a top hat. The montage cuts to a flight over rooftops, turning gears and a dash through a blue-lit street.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/amurobaka/status/2136414825240822009",
+      "source_urls": [
+        "https://x.com/amurobaka/status/2136414825240822009"
+      ],
+      "dedup_key": "https://x.com/amurobaka/status/2136414825240822009",
+      "category": "category-animation",
+      "content_file": "usecases/889.md",
+      "public_number": 889,
+      "type": "Demo",
+      "author_handle": "amurobaka",
+      "author_url": "https://x.com/amurobaka",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1bdb65f2d564dd.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1bdb65f2d564dd.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1bdb65f2d564dd.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "id": "x-2136401568853528716",
+      "title": "Santa delivers to the final boss",
+      "takeaway": "Watch the warrior’s expression when Santa offers the box.",
+      "body_notes": "The horned boss greets a brave challenger and gets a delivery instead. The creator made this short with Muse Video 2 in Pollo AI using sponsored credits.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/yume_suisho/status/2136401568853528716",
+      "source_urls": [
+        "https://x.com/yume_suisho/status/2136401568853528716"
+      ],
+      "dedup_key": "https://x.com/yume_suisho/status/2136401568853528716",
+      "category": "category-animation",
+      "content_file": "usecases/891.md",
+      "public_number": 891,
+      "type": "Demo",
+      "author_handle": "yume_suisho",
+      "author_url": "https://x.com/yume_suisho",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/691845ee3dc9a8.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/691845ee3dc9a8.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/691845ee3dc9a8.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "x-2136409117220810860",
+      "title": "A whale at the train window",
+      "takeaway": "Compare the whale’s eye with the face of the girl behind the glass.",
+      "body_notes": "The train runs above the clouds. The creator shares an excerpt asking for an eye as large as the girl’s face, then pulls back to show the whale alongside the train.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/hapinyanlab/status/2136409117220810860",
+      "source_urls": [
+        "https://x.com/hapinyanlab/status/2136409117220810860"
+      ],
+      "dedup_key": "https://x.com/hapinyanlab/status/2136409117220810860",
+      "category": "category-animation",
+      "content_file": "usecases/895.md",
+      "public_number": 895,
+      "type": "Demo",
+      "author_handle": "hapinyanlab",
+      "author_url": "https://x.com/hapinyanlab",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/797e2d3ac055eb.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/797e2d3ac055eb.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/797e2d3ac055eb.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ]
+    },
+    {
       "id": "x-2133850212523479528",
       "title": "From horror footage to a playable corridor",
       "takeaway": "Compare the screen movement with the controller input.",
@@ -20009,6 +20402,44 @@
       "expected_public_visual_count": 1,
       "comparison": false,
       "tags": []
+    },
+    {
+      "id": "x-2136401008393883970",
+      "title": "A sprint ends in a rare character card",
+      "takeaway": "Watch the camera drop to the runner’s feet before the card reveal.",
+      "body_notes": "The creator supplied three views of the outfit. In the prompt below, the brackets mark where to insert a name and a line of dialogue.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/Ukiyo_il/status/2136401008393883970",
+      "source_urls": [
+        "https://x.com/Ukiyo_il/status/2136401008393883970",
+        "https://x.com/Ukiyo_il/status/2136401011032113360"
+      ],
+      "dedup_key": "https://x.com/Ukiyo_il/status/2136401008393883970",
+      "category": "category-game",
+      "content_file": "usecases/881.md",
+      "public_number": 881,
+      "type": "Demo",
+      "author_handle": "Ukiyo_il",
+      "author_url": "https://x.com/Ukiyo_il",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c848632191246.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c848632191246.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c848632191246.mp4"
+        }
+      ],
+      "image_urls": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/61ed6982b6a611.jpg"
+      ],
+      "expected_public_visual_count": 2,
+      "comparison": false,
+      "tags": [
+        "action"
+      ],
+      "prompt": "【】の中のウマ娘の名前と口上を変えて下さい。添付画像1枚\n\n【起点】\n片尾角色名为“【ウマ娘の名前】”。\n第六镜中她本人边跑边说的唯一一句日语是「【口上】」。\n15秒，竖屏9:16，日式手绘运动番的原创SSR抽卡登场。@Image1 只作一名主角的造型参考，多视图也是同一人。开场她已经在冲刺。脚步、摆臂、变线和抢过镜头是主戏。从第一格一路跑进最后的招牌动作，台词也在奔跑中完成。4秒才露完整正脸，7.25秒才露全身，13秒亮出名字。她先转弯，刚才的跑姿还在沿直线向前冲！\n\n【造型】\n守住她的发型、瞳色、马耳与耳饰左右、胜负服轮廓、鞋和尾色。一对马耳，腰后一条尾巴。取衣装上一个最独特的形状作为中奖图案。从名字的意象和口吻找一个动词，把它编进步幅、摆臂、过弯、回头和最后的小表情。每次发明只属于她的变线方式、夸张动作、残影曲线、舞台异变和招牌姿势，笑点也从性格里来。\n\n【形变】\n主角本人逐格换姿势。着地压、蹬地伸、腾空换腿、反侧落地。左膝前送时右臂前摆，换步时左右互换，肩胯反拧。快到极点，支点钉死，近侧轮廓压成三分之一，一格扯出三倍长的弧，下一张关键画骨点归位。发梢再甩过头，衣摆晚到，尾尖最后反向抽回。让每个动作都有后半截。\n每次爆发都能看到刚才的姿势。用三层错开的残像依次重画约2格、5格、9格前的局部轮廓。最近一层还能认出弯膝、肘角、发束的形，第二层只剩衣装主色的断面，最远一层拖出两三个身长的干笔细线。每层沿原路径晚几拍走完相同动作，旧姿势追着新姿势跑，转向时尤其明显。只有本体有完整脸和身体。把拖影钉在跑道的空间里，镜头可以从中穿过。留三道最亮的笔尾一直追到结尾。\n\n【分镜】\n镜01｜0–0.5秒｜PROBE 贴芝横飞，第一帧只有疾掠的鞋边和一根草。后脚还没离画，前脚已经落地弹开。草尖拼起她的专属图形，只差最后一笔。最后一下声响悬着。\n镜02｜0.5–2.25秒｜PARALLEL CLIMB 追着她连续奔跑的步子，沿身体外侧贴身爬升。鞋尖甩到膝侧，翻起的衣摆扫镜，后摆的手指带镜头绕过腰部图案，沿背线蹿过肩峰、发梢，冲到耳尖。每一段跟着一个真实动作换速，始终平视经过的细节。\n镜03｜2.25–2.75秒｜WHIP PAN 她还在跑，听到身后动静，耳先扭、头猛回、肩还在往前。顺着发梢甩到单眼。她不经意地露出一个符合台词的小习惯。眼神突然钉向前方。\n镜04｜2.75–3.25秒｜FISHEYE 接她压肩俯冲，切到轴脚外侧。八毫米鱼眼里鞋纹占七成。脚尖钉地，鞋跟掀起，白栏弯到快折断。蹬开的那格只留一道白裂缝。鞋已经飞走，芝皮才卷成后浪。\n镜05｜3.25–4秒｜LOCKED-ON 咬住眼角。肘先提，手腕后甩，近拳猛地比远处的脸大三倍。前臂在一格里劈成长弧，手已挥过，脸颊才软软弹回。惯性把发梢甩过镜头，上一拍的弧形轮廓还在向前摆。\n镜06｜4–7.25秒｜SPEED-MATCHED ARC 从发丝后追出侧脸，与她同速并跑，一镜绕到正前方倒退，第一次看清整张脸。她大步飞跑着把指定日语台词原样说一次。开口时目光转向观众，重音上压肩换步，尾音上俏皮地抢近半步。随步伐从胸上拉到腰上再贴近，前后交替的手肘、起伏的肩线与飞退的栏柱连续可见。嘴眼清楚，口型逐音对准，手从脸外掠过。短句剩下的时间继续冲刺。\n镜07｜7.25–8.25秒｜SNAP PULLBACK 说完就蹬出一大步。镜头斜退到正侧，第一次耳尖到鞋底全入画。跟足一整个奔跑周期，清楚读到抬膝、前脚扒地、后腿折叠、腾空交替和另一脚接地。衣摆和尾巴在身后抽出两条不同的波。\n镜08｜8.25–9.25秒｜OVERHEAD DIVE 从外肩越到正俯视。她先向外虚晃半步，外脚抓地，肩腰压向弯心，内脚接住，连两步切进内线。残像却沿旧直线冲出两身位，才从同一个脚印一层层折回。镜头从两条轨迹间俯冲，追上她出弯的肩。\n镜09｜9.25–10秒｜SPEED RAMP 把口吻化成她独有的一次换挡，先用两下极短的碎步骗过镜头，再猛然放开大步幅。白栏从慢到快逐根劈过前景，她甩开第一层残像。\n镜10｜10–10.5秒｜LOSE & REACQUIRE 她贴镜掠出画框，相机被骗，跟着上一拍的彩色侧影多走了一小截，随即猛甩，发现本人已抢到前面。她的步子一刻未停。\n镜11｜10.5–11.25秒｜PASS THROUGH 相机沿上一次摆臂的弧线钻过残像，从她身后切到外侧。她压低肩线，收肘，紧接着一次爆发式后蹬。她从最亮的抽卡光旁超出一个身位。衣装上的图形从脚印中拔起，弧线一口气甩到天顶。\n镜12｜11.25–12秒｜WHIP ROLL 入弯时冲出外线的那笔残影从侧面折回，横扫脚前。她脚掌斜蹬，大跨步飞越光痕。腾空时迅速收膝换腿，肩和胯反向拧紧，尾巴绕出巨大的钩。镜头在腰高位置随钩斜翻，落脚前弹回水平。\n镜13｜12–12.5秒｜TRACK BACK 前脚落地，膝弯吸力，后脚划过半圆点地，反弹转肩面向镜头。她刹住前冲，腰还在转，摄影机却后滑半步。草屑、头发、衣角依次冲过她的肩线。\n镜14｜12.5–13秒｜PARALLAX 她借反力打开身体。两道粗影上下合拢，最细一道冲过头。她耳尖一拨，细线弹回，正好补齐开头的缺口。弯道上每一道迟到的轮廓沿原轨迹连续弹开，整座赛场翻出第二层巨型彩绘。爆发只在她身后，脸和手势留白。\n镜15｜13–14.5秒｜ARC GLIDE 她把刚才的小习惯放大成招牌姿势，先给一个帅气的反向假动作，再用手腕一翻把目光带回自己的笑脸。镜头从斜侧滑向正面，耳尖和鞋底留在画内。她的动作收住，尾尖还扫过一条大弧，迟到的手势轮廓贴回指尖。画面下方从13秒到15秒固定显示两行字，上行“SSR”，下行逐字照写开头指定的名字。镜头动，字不动。\n镜16｜14.5–15秒｜EASE OUT 她努力绷住刚才的表情，耳朵和嘴角却抢先暴露真心。最后一丝残像慢半拍才模仿这个小动作，缩成一粒亮点。眼睛最亮时硬切，字留到最后。\n\n【摄影】\n右前方起跑，正面和俯视交代换轴。先让人改变速度，摄影机再追。近处栏柱甩过数根，远处看台只滑一小段。每次擦镜都从上一个动作的出口接回同一动作，奔跑中不重置站姿。\n\n【作画】\n按24格手绘节奏。爆发一拍一，平跑一拍二，变向前压住两三格，立刻抽掉中间画。近大远小，弧形拖画，飞白断线，硬切的彩色赛璐璐阴影，冲击格线色错位，下一格扣回原位。疾驰中偶尔一滴汗擦镜，说话和结尾时眼睛晶亮，脸颊微红。只在末尾显示指定两行字。\n\n【声音】\n左右脚交替敲地，换步加密，掠过镜头后风声才到，残像再带一声细啸。她说话时压低风声，保留奔跑的落脚节奏。冲线前抽空半拍。耳尖拨回最后一笔时，开头欠的一响落下，全场欢呼炸开。最后听见一声轻轻的衣响。只有指定的一句人声。",
+      "prompt_sha256": "22c618f305836300a51a1d43fe909757d7d62b693d037c2baba0d021e5bf6b30",
+      "prompt_source": "post"
     },
     {
       "id": "x-2133534787214188585",
@@ -20994,6 +21425,71 @@
         {
           "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.jpg",
           "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b6dd3f5a77e046.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ]
+    },
+    {
+      "id": "x-2136401223729492410",
+      "title": "A tiny carol singer with two handbells",
+      "takeaway": "Watch the bells rise to different heights as the singer closes its eyes.",
+      "body_notes": "A woolly little singer performs Silent Night in Japanese. The steady framing makes each small gesture easy to follow.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/muse_to_nichijo/status/2136401223729492410",
+      "source_urls": [
+        "https://x.com/muse_to_nichijo/status/2136401223729492410"
+      ],
+      "dedup_key": "https://x.com/muse_to_nichijo/status/2136401223729492410",
+      "category": "category-music",
+      "content_file": "usecases/882.md",
+      "public_number": 882,
+      "type": "Demo",
+      "author_handle": "muse_to_nichijo",
+      "author_url": "https://x.com/muse_to_nichijo",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3272d208905e62.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3272d208905e62.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3272d208905e62.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "personification"
+      ]
+    },
+    {
+      "id": "x-2136404768105078963",
+      "title": "A kiss under a white baseball cap",
+      "takeaway": "Watch the dark-haired woman lift the brim to kiss her companion on the cheek.",
+      "body_notes": "Split screens show the two women against pastel colors. The creator credits Muse Video 2 for the footage, Astra for editing and SUNO for music.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/wataamekokoko/status/2136404768105078963",
+      "source_urls": [
+        "https://x.com/wataamekokoko/status/2136404768105078963"
+      ],
+      "dedup_key": "https://x.com/wataamekokoko/status/2136404768105078963",
+      "category": "category-music",
+      "content_file": "usecases/884.md",
+      "public_number": 884,
+      "type": "Demo",
+      "author_handle": "wataamekokoko",
+      "author_url": "https://x.com/wataamekokoko",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97584ab7180b1e.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97584ab7180b1e.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97584ab7180b1e.mp4"
         }
       ],
       "image_urls": [],
@@ -27950,6 +28446,75 @@
       "tags": [
         "acting",
         "action"
+      ]
+    },
+    {
+      "id": "x-2136401740815585589",
+      "title": "A selfie becomes a televised goal",
+      "takeaway": "Follow the player from midfield to the close-up after the goal.",
+      "body_notes": "The video shows a source portrait and a scrolling prompt. The full text below comes from the creator’s reply and includes four numbered actions.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/techhalla/status/2136401740815585589",
+      "source_urls": [
+        "https://x.com/techhalla/status/2136401740815585589",
+        "https://x.com/techhalla/status/2136446468831531232"
+      ],
+      "dedup_key": "https://x.com/techhalla/status/2136401740815585589",
+      "category": "category-experiment",
+      "content_file": "usecases/892.md",
+      "public_number": 892,
+      "type": "Demo",
+      "author_handle": "techhalla",
+      "author_url": "https://x.com/techhalla",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cfe1b1e5c6fbc2.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cfe1b1e5c6fbc2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cfe1b1e5c6fbc2.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "action",
+        "recreation"
+      ],
+      "prompt": "FORMAT: Genuine live TV football broadcast from the main camera gantry, high on the near side of the stadium, long lens. Clean present-day HD, plain natural or stadium light, neutral TV color, everything in focus, the picture fills the whole frame. One single continuous shot, no cuts. The operator pans to follow the action and at the end zooms in steadily until HALLA's face fills a good part of the picture and is clearly recognizable.\nLOCATION: A huge professional football stadium, night, floodlights.\nWHERE EVERYTHING IS, LOCKED, as seen in the picture from the first frame to the last: The camera looks across the pitch from the near side. LEFT: the halfway line. RIGHT: the only goal in the picture, with its goalkeeper. BOTTOM: the near touchline. BACKGROUND: the far stand, full. HALLA's team always attacks from left to right, toward the goal on the right.\nSUBJECTS, LOCKED: HALLA is the man from @Image1: keep exactly his face, shaved bald head, thick dark full beard, eyebrows and skin. He is very tall, 2 meters, 100 kg, broad shoulders. He wears the all-white Real Madrid home kit, exactly like the real one, with the real club crest and sponsor on the chest; the name TECHHALLA and the number 39 are only on the back, and football boots. Take only the identity from the photo; ignore its car, seat belt, hoodie, light and framing. HALLA appears only once and nobody else is bald or looks like him. His ten teammates wear the same kit with other numbers. The rival team wears plain dark blue shirts. One referee. All of them are invented players.\nACTION, in order. The very first frame is already in the middle of the action, understandable without sound:\n1. HALLA already has the ball at the halfway line and shoves it past the first defender.\n2. He keeps running, big heavy strides, and goes past two more defenders who bounce off his shoulder.\n3. He sells the goalkeeper a fake, goes around him on the right and rolls the ball into the empty net.\n4. He keeps running to the near touchline, arms spread like wings, and stops with his face to the camera, out of breath and laughing.\nSFX AND VOICES: the ball being hit, the crowd rising and exploding at the goal, two excited British football commentators.\nCONSTRAINTS: Something new happens every few seconds, no dead time, and the video ends right on the last beat. The layout never changes: left stays left, right stays right, nobody appears from nowhere. Real weight, real physics, correct hands and legs, stable faces, HALLA's face stays the same from beginning to end. Looks exactly like real footage, not cinematic: no film look, no shallow depth of field, no dramatic lighting. Everybody takes it seriously. Normal speed from beginning to end, no slow motion, no replays, natural motion blur. Invented ordinary people, no famous faces. Nobody is hurt, no blood. The only readable text is the name and number on the shirts. No on-screen graphics, no scoreboard, no captions, no date stamp, no added noise or scratches, no fade to black, no black bars, no subtitles, no music.",
+      "prompt_sha256": "63066ad210c3e78ac2f0c094d148c3e802266d844ee5e6bf8bc2509980c582de",
+      "prompt_source": "post"
+    },
+    {
+      "id": "x-2136404587783623066",
+      "title": "One croissant, two café videos",
+      "takeaway": "Compare the moment the café door opens in the two halves.",
+      "body_notes": "Muse Video 2 plays above Seedance 2.5. The creator used the same photo and prompt for both first attempts. Notice the differences in exposure and motion blur.",
+      "date": "2026-12-25",
+      "source_url": "https://x.com/NovaC2001/status/2136404587783623066",
+      "source_urls": [
+        "https://x.com/NovaC2001/status/2136404587783623066"
+      ],
+      "dedup_key": "https://x.com/NovaC2001/status/2136404587783623066",
+      "category": "category-experiment",
+      "content_file": "usecases/893.md",
+      "public_number": 893,
+      "type": "Evaluation",
+      "author_handle": "NovaC2001",
+      "author_url": "https://x.com/NovaC2001",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6bfbe51fb3c3cd.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6bfbe51fb3c3cd.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6bfbe51fb3c3cd.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": true,
+      "tags": [
+        "acting"
       ]
     }
   ]

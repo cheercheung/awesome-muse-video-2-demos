@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · **zh-TW** · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (32)](browse-zh-TW.md#comparisons) · [完整提示詞 (50)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (33)](browse-zh-TW.md#comparisons) · [完整提示詞 (53)](browse-zh-TW.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2303,6 +2303,68 @@
 [<b>喬利的新春&#8203;扇舞</b>][mv-title]
 
 </div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/zh-TW/878.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-880"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ba3b75b69f143b.gif" alt="№ 880" width="100%">][mv-preview]
+
+<div>
+
+[<b>用一點零用&#8203;錢逛街</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/zh-TW/880.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-885"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cddfbfef2d9875.gif" alt="№ 885" width="100%">][mv-preview]
+
+<div>
+
+[<b>聖誕樹旁的&#8203;熱可可與吉&#8203;他</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/zh-TW/885.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-888"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b205c4e57b3228.gif" alt="№ 888" width="100%">][mv-preview]
+
+<div>
+
+[<b>穿過雪山的&#8203;列車與一份&#8203;禮物</b>][mv-title]
+
+</div><a href="https://x.com/nama_6800"><div><sub>@nama_6800</sub></div></a><a href="../usecases/zh-TW/888.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-889"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1bdb65f2d564dd.gif" alt="№ 889" width="100%">][mv-preview]
+
+<div>
+
+[<b>戴高帽的小&#8203;熊飛過屋頂</b>][mv-title]
+
+</div><a href="https://x.com/amurobaka"><div><sub>@amurobaka</sub></div></a><a href="../usecases/zh-TW/889.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-891"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/691845ee3dc9a8.gif" alt="№ 891" width="100%">][mv-preview]
+
+<div>
+
+[<b>聖誕禮物送&#8203;到最後一關</b>][mv-title]
+
+</div><a href="https://x.com/yume_suisho"><div><sub>@yume_suisho</sub></div></a><a href="../usecases/zh-TW/891.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-895"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/797e2d3ac055eb.gif" alt="№ 895" width="100%">][mv-preview]
+
+<div>
+
+[<b>列車窗外的&#8203;鯨魚</b>][mv-title]
+
+</div><a href="https://x.com/hapinyanlab"><div><sub>@hapinyanlab</sub></div></a><a href="../usecases/zh-TW/895.md">詳情</a>
 
 </td></tr>
 </table>

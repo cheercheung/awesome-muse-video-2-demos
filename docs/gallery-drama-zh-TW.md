@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · **zh-TW** · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (32)](browse-zh-TW.md#comparisons) · [完整提示詞 (50)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (33)](browse-zh-TW.md#comparisons) · [完整提示詞 (53)](browse-zh-TW.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1788,7 +1788,27 @@
 
 </div><a href="https://x.com/Distribea"><div><sub>@Distribea</sub></div></a><a href="../usecases/zh-TW/870.md">詳情</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-886"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe96dacce9a45.gif" alt="№ 886" width="100%">][mv-preview]
+
+<div>
+
+[<b>咖啡館裡早&#8203;了一拍的笑&#8203;聲</b>][mv-title]
+
+</div><a href="https://x.com/rutinelabo"><div><sub>@rutinelabo</sub></div></a><a href="../usecases/zh-TW/886.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-894"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a80a824e6b3598.gif" alt="№ 894" width="100%">][mv-preview]
+
+<div>
+
+[<b>貓咪接手聖&#8203;誕晚餐</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/zh-TW/894.md">詳情</a>
+
+</td></tr>
 </table>
 
 [← 📱 社群短影音](gallery-social-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [🎨 動漫製作 →](gallery-animation-zh-TW.md)

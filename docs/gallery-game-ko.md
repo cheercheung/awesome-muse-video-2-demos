@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · **ko** · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (32)](browse-ko.md#comparisons) · [프롬프트 전문 (50)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (33)](browse-ko.md#comparisons) · [프롬프트 전문 (53)](browse-ko.md#prompts)
 
 <a id="category-game"></a>
 
@@ -93,7 +93,17 @@
 
 </div><a href="https://x.com/drops609"><div><sub>@drops609</sub></div></a><a href="../usecases/ko/571.md">상세 보기</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-881"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c848632191246.gif" alt="№ 881" width="100%">][mv-preview]
+
+<div>
+
+[<b>전력 질주 끝에 등장한 희귀 캐릭터 카드</b>][mv-title]
+
+</div><a href="https://x.com/Ukiyo_il"><div><sub>@Ukiyo_il</sub></div></a><a href="../usecases/ko/881.md">상세 보기</a>
+
+</td></tr>
 </table>
 
 [← 🎨 애니메이션 제작](gallery-animation-ko.md) · [갤러리로 돌아가기](../README_ko.md#menu) · [🎵 뮤직비디오 →](gallery-music-ko.md)

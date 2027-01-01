@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · **ja** · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (50)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (33)](browse-ja.md#comparisons) · [プロンプト全文 (53)](browse-ja.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1788,7 +1788,27 @@
 
 </div><a href="https://x.com/Distribea"><div><sub>@Distribea</sub></div></a><a href="../usecases/ja/870.md">詳細</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-886"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe96dacce9a45.gif" alt="№ 886" width="100%">][mv-preview]
+
+<div>
+
+[<b>カフェでひ&#8203;と足早くこ&#8203;ぼれた笑い</b>][mv-title]
+
+</div><a href="https://x.com/rutinelabo"><div><sub>@rutinelabo</sub></div></a><a href="../usecases/ja/886.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-894"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a80a824e6b3598.gif" alt="№ 894" width="100%">][mv-preview]
+
+<div>
+
+[<b>クリスマス&#8203;ディナーを&#8203;仕切る猫</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/ja/894.md">詳細</a>
+
+</td></tr>
 </table>
 
 [← 📱 SNS向けショート動画](gallery-social-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [🎨 アニメ制作 →](gallery-animation-ja.md)

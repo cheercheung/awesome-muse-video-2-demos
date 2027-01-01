@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · **tr** · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (50)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (33)](browse-tr.md#comparisons) · [Tam istemler (53)](browse-tr.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2303,6 +2303,68 @@
 [<b>Jolly’nin yeni yıl yelpa&#8203;ze dansı</b>][mv-title]
 
 </div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/tr/878.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-880"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ba3b75b69f143b.gif" alt="№ 880" width="100%">][mv-preview]
+
+<div>
+
+[<b>Küçük bir bütçe&#8203;yle alışv&#8203;eriş</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/tr/880.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-885"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cddfbfef2d9875.gif" alt="№ 885" width="100%">][mv-preview]
+
+<div>
+
+[<b>Noel ağacı&#8203;nın yanın&#8203;da kakao ve gitar</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/tr/885.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-888"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b205c4e57b3228.gif" alt="№ 888" width="100%">][mv-preview]
+
+<div>
+
+[<b>Karlı dağla&#8203;rda bir tren ve bir hediye paketi</b>][mv-title]
+
+</div><a href="https://x.com/nama_6800"><div><sub>@nama_6800</sub></div></a><a href="../usecases/tr/888.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-889"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1bdb65f2d564dd.gif" alt="№ 889" width="100%">][mv-preview]
+
+<div>
+
+[<b>Silin&#8203;dir şapka&#8203;yla çatıl&#8203;ar üzeri&#8203;nde gece uçuşu</b>][mv-title]
+
+</div><a href="https://x.com/amurobaka"><div><sub>@amurobaka</sub></div></a><a href="../usecases/tr/889.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-891"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/691845ee3dc9a8.gif" alt="№ 891" width="100%">][mv-preview]
+
+<div>
+
+[<b>Son bölüm&#8203;ün canav&#8203;arına tesli&#8203;mat</b>][mv-title]
+
+</div><a href="https://x.com/yume_suisho"><div><sub>@yume_suisho</sub></div></a><a href="../usecases/tr/891.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-895"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/797e2d3ac055eb.gif" alt="№ 895" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tren pence&#8203;resin&#8203;de bir balina</b>][mv-title]
+
+</div><a href="https://x.com/hapinyanlab"><div><sub>@hapinyanlab</sub></div></a><a href="../usecases/tr/895.md">Detay</a>
 
 </td></tr>
 </table>

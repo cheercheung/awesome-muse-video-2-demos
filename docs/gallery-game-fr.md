@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · **fr** · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (32)](browse-fr.md#comparisons) · [Consignes de génération complètes (50)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (33)](browse-fr.md#comparisons) · [Consignes de génération complètes (53)](browse-fr.md#prompts)
 
 <a id="category-game"></a>
 
@@ -93,7 +93,17 @@
 
 </div><a href="https://x.com/drops609"><div><sub>@drops609</sub></div></a><a href="../usecases/fr/571.md">Détails</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-881"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c848632191246.gif" alt="№ 881" width="100%">][mv-preview]
+
+<div>
+
+[<b>Une carte rare au bout du sprint</b>][mv-title]
+
+</div><a href="https://x.com/Ukiyo_il"><div><sub>@Ukiyo_il</sub></div></a><a href="../usecases/fr/881.md">Détails</a>
+
+</td></tr>
 </table>
 
 [← 🎨 Animation et anime](gallery-animation-fr.md) · [Retour à la galerie](../README_fr.md#menu) · [🎵 Clips musicaux →](gallery-music-fr.md)

@@ -5,17 +5,17 @@
 Each example has one primary use and can have several technique tags. Select a title to open its case page.
 
 - [Talking avatars](#tag-talking-avatar) (55)
-- [Character acting](#tag-acting) (125)
-- [Group dialogue](#tag-dialogue) (68)
-- [Continuous storytelling](#tag-serial) (154)
-- [Action choreography](#tag-action) (132)
-- [Personification](#tag-personification) (68)
+- [Character acting](#tag-acting) (136)
+- [Group dialogue](#tag-dialogue) (71)
+- [Continuous storytelling](#tag-serial) (156)
+- [Action choreography](#tag-action) (136)
+- [Personification](#tag-personification) (71)
 - [Animated comics](#tag-comics) (15)
-- [Video recreation](#tag-recreation) (10)
+- [Video recreation](#tag-recreation) (11)
 - [Video remixing](#tag-remix) (15)
 - [Editing to the beat](#tag-beat-sync) (10)
-- [Model comparisons](#comparisons) (32)
-- [Full prompts](#prompts) (50)
+- [Model comparisons](#comparisons) (33)
+- [Full prompts](#prompts) (53)
 - [No technique tag](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="tag-acting"></a>
 
-## Character acting (125)
+## Character acting (136)
 
 - [12 · One selfie script, two deliveries](../usecases/012.md)
 - [13 · A conversation on the sofa](../usecases/013.md)
@@ -209,12 +209,23 @@ Each example has one primary use and can have several technique tags. Select a t
 - [872 · I Ain’t Down, a cinematic music video](../usecases/872.md)
 - [875 · A squeaky sneaker counts the reps](../usecases/875.md)
 - [878 · A New Year fan dance in pale ink](../usecases/878.md)
+- [880 · A shopping trip on a small budget](../usecases/880.md)
+- [882 · A tiny carol singer with two handbells](../usecases/882.md)
+- [884 · A kiss under a white baseball cap](../usecases/884.md)
+- [885 · Cocoa and a guitar by the Christmas tree](../usecases/885.md)
+- [886 · A café joke lands a beat early](../usecases/886.md)
+- [887 · A sleepy walk from the bath to bed](../usecases/887.md)
+- [890 · Two squeezes of a garlic press](../usecases/890.md)
+- [891 · Santa delivers to the final boss](../usecases/891.md)
+- [893 · One croissant, two café videos](../usecases/893.md)
+- [895 · A whale at the train window](../usecases/895.md)
+- [896 · Santa on the night shift](../usecases/896.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Group dialogue (68)
+## Group dialogue (71)
 
 - [13 · A conversation on the sofa](../usecases/013.md)
 - [50 · Two chefs argue about onions](../usecases/050.md)
@@ -284,12 +295,15 @@ Each example has one primary use and can have several technique tags. Select a t
 - [866 · A phone call across a desert language barrier](../usecases/866.md)
 - [868 · Dialogue, a backflip and a wardrobe change](../usecases/868.md)
 - [874 · Russian dialogue on the tennis court](../usecases/874.md)
+- [886 · A café joke lands a beat early](../usecases/886.md)
+- [891 · Santa delivers to the final boss](../usecases/891.md)
+- [894 · A cat takes charge of Christmas dinner](../usecases/894.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-serial"></a>
 
-## Continuous storytelling (154)
+## Continuous storytelling (156)
 
 - [31 · A Christmas story from a character sheet](../usecases/031.md)
 - [32 · An eight-panel plan for building a snowman](../usecases/032.md)
@@ -445,12 +459,14 @@ Each example has one primary use and can have several technique tags. Select a t
 - [846 · A pancake meets a ceiling fan](../usecases/846.md)
 - [847 · A delivery rider starts at seventy-two](../usecases/847.md)
 - [849 · A cat joins tax night](../usecases/849.md)
+- [880 · A shopping trip on a small budget](../usecases/880.md)
+- [888 · A train through snow and a wrapped present](../usecases/888.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-action"></a>
 
-## Action choreography (132)
+## Action choreography (136)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [2 · Wok fire and swordplay across six models](../usecases/002.md)
@@ -584,12 +600,16 @@ Each example has one primary use and can have several technique tags. Select a t
 - [876 · A rope swing above the clockwork city](../usecases/876.md)
 - [877 · A carp climbs a waterfall and becomes a dragon](../usecases/877.md)
 - [879 · A last-minute free kick on a fictional broadcast](../usecases/879.md)
+- [881 · A sprint ends in a rare character card](../usecases/881.md)
+- [883 · An ice dive and a crowded ski station](../usecases/883.md)
+- [889 · A top hat, a rooftop and a night flight](../usecases/889.md)
+- [892 · A selfie becomes a televised goal](../usecases/892.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personification (68)
+## Personification (71)
 
 - [105 · A mascot glides out of the conversation](../usecases/105.md)
 - [127 · A round plush faces a street microphone](../usecases/127.md)
@@ -659,6 +679,9 @@ Each example has one primary use and can have several technique tags. Select a t
 - [867 · A morning wave with Jolly](../usecases/867.md)
 - [871 · Outtakes from a tiny adventurer’s film](../usecases/871.md)
 - [873 · Jolly and an onion at the kitchen table](../usecases/873.md)
+- [882 · A tiny carol singer with two handbells](../usecases/882.md)
+- [887 · A sleepy walk from the bath to bed](../usecases/887.md)
+- [894 · A cat takes charge of Christmas dinner](../usecases/894.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -686,7 +709,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="tag-recreation"></a>
 
-## Video recreation (10)
+## Video recreation (11)
 
 - [46 · Recasting a video one shot at a time](../usecases/046.md)
 - [48 · A five-minute drama from a reference ad](../usecases/048.md)
@@ -698,6 +721,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [106 · Borrowing the rhythm of a reference clip](../usecases/106.md)
 - [227 · A familiar pitch for a new product](../usecases/227.md)
 - [464 · A sitcom opening for a different family](../usecases/464.md)
+- [892 · A selfie becomes a televised goal](../usecases/892.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -742,7 +766,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="comparisons"></a>
 
-## Model comparisons (32)
+## Model comparisons (33)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [2 · Wok fire and swordplay across six models](../usecases/002.md)
@@ -776,12 +800,13 @@ Each example has one primary use and can have several technique tags. Select a t
 - [30 · Two walks with an iced drink](../usecases/030.md)
 - [863 · Two models follow the same evening run](../usecases/863.md)
 - [864 · Four models take the fight and elevator tests](../usecases/864.md)
+- [893 · One croissant, two café videos](../usecases/893.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="prompts"></a>
 
-## Full prompts (50)
+## Full prompts (53)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [37 · Six fashion references in front of the Eiffel Tower](../usecases/037.md)
@@ -833,6 +858,9 @@ Each example has one primary use and can have several technique tags. Select a t
 - [859 · A portrait clip in a fixed phone frame](../usecases/859.md)
 - [875 · A squeaky sneaker counts the reps](../usecases/875.md)
 - [879 · A last-minute free kick on a fictional broadcast](../usecases/879.md)
+- [881 · A sprint ends in a rare character card](../usecases/881.md)
+- [886 · A café joke lands a beat early](../usecases/886.md)
+- [892 · A selfie becomes a televised goal](../usecases/892.md)
 
 [↑ Back to gallery](../README.md#menu)
 

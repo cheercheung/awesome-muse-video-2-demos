@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · [es](gallery-animation-es.md) · [pt](gallery-animation-pt.md) · **ja** · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (50)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (33)](browse-ja.md#comparisons) · [プロンプト全文 (53)](browse-ja.md#prompts)
 
 <a id="category-animation"></a>
 
@@ -2303,6 +2303,68 @@
 [<b>ジョリーの&#8203;新春扇の舞</b>][mv-title]
 
 </div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/ja/878.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-880"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ba3b75b69f143b.gif" alt="№ 880" width="100%">][mv-preview]
+
+<div>
+
+[<b>お小遣いで&#8203;お買い物</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/ja/880.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-885"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cddfbfef2d9875.gif" alt="№ 885" width="100%">][mv-preview]
+
+<div>
+
+[<b>クリスマス&#8203;ツリーのそ&#8203;ばでココア&#8203;とギター</b>][mv-title]
+
+</div><a href="https://x.com/n_gti"><div><sub>@n_gti</sub></div></a><a href="../usecases/ja/885.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-888"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b205c4e57b3228.gif" alt="№ 888" width="100%">][mv-preview]
+
+<div>
+
+[<b>雪山を走る&#8203;列車と包み&#8203;紙の贈り物</b>][mv-title]
+
+</div><a href="https://x.com/nama_6800"><div><sub>@nama_6800</sub></div></a><a href="../usecases/ja/888.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-889"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1bdb65f2d564dd.gif" alt="№ 889" width="100%">][mv-preview]
+
+<div>
+
+[<b>シルクハッ&#8203;トの白いク&#8203;マが夜空へ</b>][mv-title]
+
+</div><a href="https://x.com/amurobaka"><div><sub>@amurobaka</sub></div></a><a href="../usecases/ja/889.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-891"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/691845ee3dc9a8.gif" alt="№ 891" width="100%">][mv-preview]
+
+<div>
+
+[<b>サンタさん&#8203;の配達先は&#8203;ラスボス</b>][mv-title]
+
+</div><a href="https://x.com/yume_suisho"><div><sub>@yume_suisho</sub></div></a><a href="../usecases/ja/891.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-895"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/797e2d3ac055eb.gif" alt="№ 895" width="100%">][mv-preview]
+
+<div>
+
+[<b>列車の窓に&#8203;クジラの目</b>][mv-title]
+
+</div><a href="https://x.com/hapinyanlab"><div><sub>@hapinyanlab</sub></div></a><a href="../usecases/ja/895.md">詳細</a>
 
 </td></tr>
 </table>

@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · [es](gallery-experiment-es.md) · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · **de** · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (32)](browse-de.md#comparisons) · [Vollständige Prompts (50)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (33)](browse-de.md#comparisons) · [Vollständige Prompts (53)](browse-de.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1695,7 +1695,27 @@
 
 </div><a href="https://x.com/JSFILMZ0412"><div><sub>@JSFILMZ0412</sub></div></a><a href="../usecases/de/864.md">Details</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-892"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cfe1b1e5c6fbc2.gif" alt="№ 892" width="100%">][mv-preview]
+
+<div>
+
+[<b>Vom Selfie zum Tor im Ferns&#8203;ehen</b>][mv-title]
+
+</div><a href="https://x.com/techhalla"><div><sub>@techhalla</sub></div></a><a href="../usecases/de/892.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-893"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6bfbe51fb3c3cd.gif" alt="№ 893" width="100%">][mv-preview]
+
+<div>
+
+[<b>Ein Crois&#8203;sant und zwei Caféb&#8203;esuch&#8203;e</b>][mv-title]
+
+</div><a href="https://x.com/NovaC2001"><div><sub>@NovaC2001</sub></div></a><a href="../usecases/de/893.md">Details</a>
+
+</td></tr>
 </table>
 
 [← 🏛️ Dokumentationen und historische Nachstellungen](gallery-documentary-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [🤳 Videos im UGC-Stil →](gallery-ugc-de.md)

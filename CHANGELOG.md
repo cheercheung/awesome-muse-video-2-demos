@@ -1,5 +1,9 @@
 # Change log
 
+## 2027-01-01
+
+Added 17 videos, including a [character card reveal](usecases/881.md) with the original reference sheet and a [café conversation](usecases/886.md) with a joke about typos. Both entries include the full prompt. A [football broadcast](usecases/892.md) includes the prompt from the creator’s reply. See [two versions of a café visit](usecases/893.md) stacked vertically in a single clip. The [animation gallery](docs/gallery-animation-en.md) also has two stories about a blue-haired shopper and her Christmas visit.
+
 ## 2026-12-31
 
 Added three ink animations by [@allforbigfire](https://x.com/allforbigfire). Follow a [rooftop swing](usecases/876.md), a [carp turning into a dragon](usecases/877.md) and a [New Year fan dance](usecases/878.md). Each page links to the ten-second clip and its original post. A fourth entry shows a [fictional cup match](usecases/879.md) with the complete broadcast prompt from the creator’s reply.

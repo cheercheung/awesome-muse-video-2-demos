@@ -4,7 +4,7 @@
 
 [en](gallery-music-en.md) · [es](gallery-music-es.md) · [pt](gallery-music-pt.md) · [ja](gallery-music-ja.md) · [ko](gallery-music-ko.md) · [de](gallery-music-de.md) · [fr](gallery-music-fr.md) · [tr](gallery-music-tr.md) · [zh-TW](gallery-music-zh-TW.md) · [zh-CN](gallery-music-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (50)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (33)](browse-ru.md#comparisons) · [Полные промпты (53)](browse-ru.md#prompts)
 
 <a id="category-music"></a>
 
@@ -331,7 +331,27 @@
 
 </div><a href="https://x.com/ogzkblyhn"><div><sub>@ogzkblyhn</sub></div></a><a href="../usecases/ru/872.md">Детали</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-882"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3272d208905e62.gif" alt="№ 882" width="100%">][mv-preview]
+
+<div>
+
+[<b>Рожде&#8203;ствен&#8203;ская песня с двумя колок&#8203;ольчи&#8203;ками</b>][mv-title]
+
+</div><a href="https://x.com/muse_to_nichijo"><div><sub>@muse_to_nichijo</sub></div></a><a href="../usecases/ru/882.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-884"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97584ab7180b1e.gif" alt="№ 884" width="100%">][mv-preview]
+
+<div>
+
+[<b>Поцел&#8203;уй под козыр&#8203;ьком белой бейсб&#8203;олки</b>][mv-title]
+
+</div><a href="https://x.com/wataamekokoko"><div><sub>@wataamekokoko</sub></div></a><a href="../usecases/ru/884.md">Детали</a>
+
+</td></tr>
 </table>
 
 [← 🎮 Создание игр](gallery-game-ru.md) · [К галерее](../README_ru.md#menu) · [🎙️ Интервью и новости →](gallery-interview-ru.md)

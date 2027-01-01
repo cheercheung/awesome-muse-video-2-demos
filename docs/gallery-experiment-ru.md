@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · [es](gallery-experiment-es.md) · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (50)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (33)](browse-ru.md#comparisons) · [Полные промпты (53)](browse-ru.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1695,7 +1695,27 @@
 
 </div><a href="https://x.com/JSFILMZ0412"><div><sub>@JSFILMZ0412</sub></div></a><a href="../usecases/ru/864.md">Детали</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-892"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cfe1b1e5c6fbc2.gif" alt="№ 892" width="100%">][mv-preview]
+
+<div>
+
+[<b>От селфи до гола в телет&#8203;рансл&#8203;яции</b>][mv-title]
+
+</div><a href="https://x.com/techhalla"><div><sub>@techhalla</sub></div></a><a href="../usecases/ru/892.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-893"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6bfbe51fb3c3cd.gif" alt="№ 893" width="100%">][mv-preview]
+
+<div>
+
+[<b>Один круас&#8203;сан и два видео из кафе</b>][mv-title]
+
+</div><a href="https://x.com/NovaC2001"><div><sub>@NovaC2001</sub></div></a><a href="../usecases/ru/893.md">Детали</a>
+
+</td></tr>
 </table>
 
 [← 🏛️ Документалистика и исторические реконструкции](gallery-documentary-ru.md) · [К галерее](../README_ru.md#menu) · [🤳 Видео в стиле UGC →](gallery-ugc-ru.md)

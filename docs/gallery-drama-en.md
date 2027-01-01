@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (50)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (33)](browse-en.md#comparisons) · [Full prompts (53)](browse-en.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1788,7 +1788,27 @@
 
 </div><a href="https://x.com/Distribea"><div><sub>@Distribea</sub></div></a><a href="../usecases/870.md">Details</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-886"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/efe96dacce9a45.gif" alt="№ 886" width="100%">][mv-preview]
+
+<div>
+
+[<b>A café joke lands a beat early</b>][mv-title]
+
+</div><a href="https://x.com/rutinelabo"><div><sub>@rutinelabo</sub></div></a><a href="../usecases/886.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-894"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a80a824e6b3598.gif" alt="№ 894" width="100%">][mv-preview]
+
+<div>
+
+[<b>A cat takes charge of Chris&#8203;tmas dinner</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/894.md">Details</a>
+
+</td></tr>
 </table>
 
 [← 📱 Social shorts](gallery-social-en.md) · [Back to gallery](../README.md#menu) · [🎨 Animation and anime →](gallery-animation-en.md)

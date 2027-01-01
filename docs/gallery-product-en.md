@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (32)](browse-en.md#comparisons) · [Full prompts (50)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (33)](browse-en.md#comparisons) · [Full prompts (53)](browse-en.md#prompts)
 
 <a id="category-product"></a>
 
@@ -124,7 +124,17 @@
 
 </div><a href="https://x.com/Salmaaboukarr"><div><sub>@Salmaaboukarr</sub></div></a><a href="../usecases/302.md">Details</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-890"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/14511b2c89c099.gif" alt="№ 890" width="100%">][mv-preview]
+
+<div>
+
+[<b>Two squee&#8203;zes of a garlic press</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/890.md">Details</a>
+
+</td></tr>
 </table>
 
 [← 🤳 UGC content](gallery-ugc-en.md) · [Back to gallery](../README.md#menu) · [📣 Brand campaigns →](gallery-brand-en.md)

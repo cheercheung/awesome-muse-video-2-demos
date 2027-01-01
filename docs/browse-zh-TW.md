@@ -5,17 +5,17 @@
 每個案例都歸入一個應用情境，並可標註多種創作手法。點選標題即可查看詳情。
 
 - [虛擬人對鏡口播](#tag-talking-avatar) (55)
-- [角色表演](#tag-acting) (125)
-- [多人對話](#tag-dialogue) (68)
-- [連續劇情](#tag-serial) (154)
-- [動作演繹](#tag-action) (132)
-- [萬物擬人化](#tag-personification) (68)
+- [角色表演](#tag-acting) (136)
+- [多人對話](#tag-dialogue) (71)
+- [連續劇情](#tag-serial) (156)
+- [動作演繹](#tag-action) (136)
+- [萬物擬人化](#tag-personification) (71)
 - [讓漫畫動起來](#tag-comics) (15)
-- [影片重現](#tag-recreation) (10)
+- [影片重現](#tag-recreation) (11)
 - [影片改造](#tag-remix) (15)
 - [音樂對拍](#tag-beat-sync) (10)
-- [模型比較](#comparisons) (32)
-- [完整提示詞](#prompts) (50)
+- [模型比較](#comparisons) (33)
+- [完整提示詞](#prompts) (53)
 - [未標註](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@
 
 <a id="tag-acting"></a>
 
-## 角色表演 (125)
+## 角色表演 (136)
 
 - [12 · 同一份自拍講稿的兩種演法](../usecases/zh-TW/012.md)
 - [13 · 沙發上的對話](../usecases/zh-TW/013.md)
@@ -209,12 +209,23 @@
 - [872 · 《I Ain’t Down》敘事音樂短片](../usecases/zh-TW/872.md)
 - [875 · 一雙會幫忙計次的運動鞋](../usecases/zh-TW/875.md)
 - [878 · 喬利的新春扇舞](../usecases/zh-TW/878.md)
+- [880 · 用一點零用錢逛街](../usecases/zh-TW/880.md)
+- [882 · 搖著兩只手鈴唱聖誕頌歌](../usecases/zh-TW/882.md)
+- [884 · 白色棒球帽下的一吻](../usecases/zh-TW/884.md)
+- [885 · 聖誕樹旁的熱可可與吉他](../usecases/zh-TW/885.md)
+- [886 · 咖啡館裡早了一拍的笑聲](../usecases/zh-TW/886.md)
+- [887 · 洗完澡，睏得只想上床](../usecases/zh-TW/887.md)
+- [890 · 壓蒜器的兩次擠壓](../usecases/zh-TW/890.md)
+- [891 · 聖誕禮物送到最後一關](../usecases/zh-TW/891.md)
+- [893 · 一個可頌，兩段咖啡館影片](../usecases/zh-TW/893.md)
+- [895 · 列車窗外的鯨魚](../usecases/zh-TW/895.md)
+- [896 · 聖誕老人的夜班](../usecases/zh-TW/896.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## 多人對話 (68)
+## 多人對話 (71)
 
 - [13 · 沙發上的對話](../usecases/zh-TW/013.md)
 - [50 · 兩位廚師為洋蔥爭執](../usecases/zh-TW/050.md)
@@ -284,12 +295,15 @@
 - [866 · 沙漠裡的跨語言電話](../usecases/zh-TW/866.md)
 - [868 · 包子鋪對白、後空翻和換裝](../usecases/zh-TW/868.md)
 - [874 · 網球場上的俄語對白](../usecases/zh-TW/874.md)
+- [886 · 咖啡館裡早了一拍的笑聲](../usecases/zh-TW/886.md)
+- [891 · 聖誕禮物送到最後一關](../usecases/zh-TW/891.md)
+- [894 · 貓咪接手聖誕晚餐](../usecases/zh-TW/894.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
 <a id="tag-serial"></a>
 
-## 連續劇情 (154)
+## 連續劇情 (156)
 
 - [31 · 從角色設定圖走進耶誕故事](../usecases/zh-TW/031.md)
 - [32 · 用八格分鏡規劃堆雪人](../usecases/zh-TW/032.md)
@@ -445,12 +459,14 @@
 - [846 · 鬆餅撞上吊扇](../usecases/zh-TW/846.md)
 - [847 · 七十二歲開始送貨](../usecases/zh-TW/847.md)
 - [849 · 報稅夜來湊熱鬧的貓](../usecases/zh-TW/849.md)
+- [880 · 用一點零用錢逛街](../usecases/zh-TW/880.md)
+- [888 · 穿過雪山的列車與一份禮物](../usecases/zh-TW/888.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
 <a id="tag-action"></a>
 
-## 動作演繹 (132)
+## 動作演繹 (136)
 
 - [1 · 跳繩、絆腳與喝水](../usecases/zh-TW/001.md)
 - [2 · 六種模型下的鍋火與劍招](../usecases/zh-TW/002.md)
@@ -584,12 +600,16 @@
 - [876 · 飛索穿越齒輪城](../usecases/zh-TW/876.md)
 - [877 · 水墨鯉魚躍瀑化龍](../usecases/zh-TW/877.md)
 - [879 · 虛構賽事轉播中的致勝自由球](../usecases/zh-TW/879.md)
+- [881 · 衝刺後揭曉稀有角色卡](../usecases/zh-TW/881.md)
+- [883 · 冰潛與滑雪場的人潮](../usecases/zh-TW/883.md)
+- [889 · 戴高帽的小熊飛過屋頂](../usecases/zh-TW/889.md)
+- [892 · 自拍照變成足球賽轉播](../usecases/zh-TW/892.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
 <a id="tag-personification"></a>
 
-## 萬物擬人化 (68)
+## 萬物擬人化 (71)
 
 - [105 · 吉祥物從對話中滑走](../usecases/zh-TW/105.md)
 - [127 · 圓滾滾的絨毛玩偶上街受訪](../usecases/zh-TW/127.md)
@@ -659,6 +679,9 @@
 - [867 · 和 Jolly 一起揮手說早安](../usecases/zh-TW/867.md)
 - [871 · 小冒險家的拍攝花絮](../usecases/zh-TW/871.md)
 - [873 · Jolly 和餐桌上的洋蔥](../usecases/zh-TW/873.md)
+- [882 · 搖著兩只手鈴唱聖誕頌歌](../usecases/zh-TW/882.md)
+- [887 · 洗完澡，睏得只想上床](../usecases/zh-TW/887.md)
+- [894 · 貓咪接手聖誕晚餐](../usecases/zh-TW/894.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
@@ -686,7 +709,7 @@
 
 <a id="tag-recreation"></a>
 
-## 影片重現 (10)
+## 影片重現 (11)
 
 - [46 · 逐鏡頭更換演員](../usecases/zh-TW/046.md)
 - [48 · 參考廣告拍出五分鐘短劇](../usecases/zh-TW/048.md)
@@ -698,6 +721,7 @@
 - [106 · 借用參考短片的剪接節奏](../usecases/zh-TW/106.md)
 - [227 · 熟悉的手法介紹新產品](../usecases/zh-TW/227.md)
 - [464 · 換一家人演出的情境喜劇片頭](../usecases/zh-TW/464.md)
+- [892 · 自拍照變成足球賽轉播](../usecases/zh-TW/892.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
@@ -742,7 +766,7 @@
 
 <a id="comparisons"></a>
 
-## 模型比較 (32)
+## 模型比較 (33)
 
 - [1 · 跳繩、絆腳與喝水](../usecases/zh-TW/001.md)
 - [2 · 六種模型下的鍋火與劍招](../usecases/zh-TW/002.md)
@@ -776,12 +800,13 @@
 - [30 · 兩段手拿冰飲的街頭散步](../usecases/zh-TW/030.md)
 - [863 · 同一段夜跑的雙模型對照](../usecases/zh-TW/863.md)
 - [864 · 四款模型的打鬥戲與電梯戲](../usecases/zh-TW/864.md)
+- [893 · 一個可頌，兩段咖啡館影片](../usecases/zh-TW/893.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
 <a id="prompts"></a>
 
-## 完整提示詞 (50)
+## 完整提示詞 (53)
 
 - [1 · 跳繩、絆腳與喝水](../usecases/zh-TW/001.md)
 - [37 · 艾菲爾鐵塔前的六份時尚參考素材](../usecases/zh-TW/037.md)
@@ -833,6 +858,9 @@
 - [859 · 固定手機機位下的人像短片](../usecases/zh-TW/859.md)
 - [875 · 一雙會幫忙計次的運動鞋](../usecases/zh-TW/875.md)
 - [879 · 虛構賽事轉播中的致勝自由球](../usecases/zh-TW/879.md)
+- [881 · 衝刺後揭曉稀有角色卡](../usecases/zh-TW/881.md)
+- [886 · 咖啡館裡早了一拍的笑聲](../usecases/zh-TW/886.md)
+- [892 · 自拍照變成足球賽轉播](../usecases/zh-TW/892.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 

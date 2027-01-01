@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (50)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (33)](browse-ru.md#comparisons) · [Полные промпты (53)](browse-ru.md#prompts)
 
 <a id="category-product"></a>
 
@@ -124,7 +124,17 @@
 
 </div><a href="https://x.com/Salmaaboukarr"><div><sub>@Salmaaboukarr</sub></div></a><a href="../usecases/ru/302.md">Детали</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-890"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/14511b2c89c099.gif" alt="№ 890" width="100%">][mv-preview]
+
+<div>
+
+[<b>Два нажат&#8203;ия на пресс для чесно&#8203;ка</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/ru/890.md">Детали</a>
+
+</td></tr>
 </table>
 
 [← 🤳 Видео в стиле UGC](gallery-ugc-ru.md) · [К галерее](../README_ru.md#menu) · [📣 Продвижение бренда →](gallery-brand-ru.md)

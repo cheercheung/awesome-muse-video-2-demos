@@ -5,17 +5,17 @@
 Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que indican las técnicas utilizadas. Haz clic en el título para ver los detalles.
 
 - [Avatares que hablan a cámara](#tag-talking-avatar) (55)
-- [Interpretación de personajes](#tag-acting) (125)
-- [Diálogos en grupo](#tag-dialogue) (68)
-- [Continuidad narrativa](#tag-serial) (154)
-- [Escenas de acción](#tag-action) (132)
-- [Personificación](#tag-personification) (68)
+- [Interpretación de personajes](#tag-acting) (136)
+- [Diálogos en grupo](#tag-dialogue) (71)
+- [Continuidad narrativa](#tag-serial) (156)
+- [Escenas de acción](#tag-action) (136)
+- [Personificación](#tag-personification) (71)
 - [Cómics animados](#tag-comics) (15)
-- [Recreación de vídeos](#tag-recreation) (10)
+- [Recreación de vídeos](#tag-recreation) (11)
 - [Transformación de vídeos](#tag-remix) (15)
 - [Montaje al ritmo de la música](#tag-beat-sync) (10)
-- [Comparativas de modelos](#comparisons) (32)
-- [Instrucciones de generación completas](#prompts) (50)
+- [Comparativas de modelos](#comparisons) (33)
+- [Instrucciones de generación completas](#prompts) (53)
 - [Sin etiquetas](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="tag-acting"></a>
 
-## Interpretación de personajes (125)
+## Interpretación de personajes (136)
 
 - [12 · Un guion para selfi, dos interpretaciones](../usecases/es/012.md)
 - [13 · Una conversación en el sofá](../usecases/es/013.md)
@@ -209,12 +209,23 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [872 · El viaje nocturno de I Ain’t Down](../usecases/es/872.md)
 - [875 · Una zapatilla que cuenta las repeticiones](../usecases/es/875.md)
 - [878 · El baile de Año Nuevo de Jolly con abanico](../usecases/es/878.md)
+- [880 · De compras con poco dinero](../usecases/es/880.md)
+- [882 · Una pequeña cantante con dos campanillas](../usecases/es/882.md)
+- [884 · Un beso bajo una gorra blanca](../usecases/es/884.md)
+- [885 · Cacao y guitarra junto al árbol de Navidad](../usecases/es/885.md)
+- [886 · Una risa se adelanta en el café](../usecases/es/886.md)
+- [887 · Del baño a la cama con sueño](../usecases/es/887.md)
+- [890 · Dos apretones al prensar ajo](../usecases/es/890.md)
+- [891 · Un regalo para el jefe final](../usecases/es/891.md)
+- [893 · Un cruasán y dos vídeos en una cafetería](../usecases/es/893.md)
+- [895 · Una ballena junto a la ventanilla](../usecases/es/895.md)
+- [896 · Santa en el turno de noche](../usecases/es/896.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Diálogos en grupo (68)
+## Diálogos en grupo (71)
 
 - [13 · Una conversación en el sofá](../usecases/es/013.md)
 - [50 · Dos chefs discuten por las cebollas](../usecases/es/050.md)
@@ -284,12 +295,15 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [866 · Una llamada entre idiomas en el desierto](../usecases/es/866.md)
 - [868 · Diálogo, salto mortal y cambio de ropa](../usecases/es/868.md)
 - [874 · Diálogo en ruso en la pista de tenis](../usecases/es/874.md)
+- [886 · Una risa se adelanta en el café](../usecases/es/886.md)
+- [891 · Un regalo para el jefe final](../usecases/es/891.md)
+- [894 · Un gato organiza la cena navideña](../usecases/es/894.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="tag-serial"></a>
 
-## Continuidad narrativa (154)
+## Continuidad narrativa (156)
 
 - [31 · Un cuento navideño a partir de una ficha de personaje](../usecases/es/031.md)
 - [32 · Ocho viñetas para hacer un muñeco de nieve](../usecases/es/032.md)
@@ -445,12 +459,14 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [846 · Una tortita se topa con un ventilador de techo](../usecases/es/846.md)
 - [847 · Empezar a repartir a los setenta y dos años](../usecases/es/847.md)
 - [849 · Un gato se suma a la noche de impuestos](../usecases/es/849.md)
+- [880 · De compras con poco dinero](../usecases/es/880.md)
+- [888 · Un tren entre la nieve y un regalo envuelto](../usecases/es/888.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="tag-action"></a>
 
-## Escenas de acción (132)
+## Escenas de acción (136)
 
 - [1 · Saltos de cuerda, un tropiezo y un trago](../usecases/es/001.md)
 - [2 · Llamas en el wok y esgrima con seis modelos](../usecases/es/002.md)
@@ -584,12 +600,16 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [876 · Un salto con cuerda sobre la ciudad de engranajes](../usecases/es/876.md)
 - [877 · La carpa que remonta la cascada y se vuelve dragón](../usecases/es/877.md)
 - [879 · Un tiro libre decisivo en una retransmisión ficticia](../usecases/es/879.md)
+- [881 · Una carrera que revela una carta rara](../usecases/es/881.md)
+- [883 · Del hielo a una estación de esquí abarrotada](../usecases/es/883.md)
+- [889 · Un sombrero de copa y un vuelo nocturno](../usecases/es/889.md)
+- [892 · De un selfi a un gol televisado](../usecases/es/892.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personificación (68)
+## Personificación (71)
 
 - [105 · Una mascota se aleja rodando de la conversación](../usecases/es/105.md)
 - [127 · Un peluche redondo ante un micrófono en la calle](../usecases/es/127.md)
@@ -659,6 +679,9 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [867 · Un saludo matinal con Jolly](../usecases/es/867.md)
 - [871 · Tomas falsas de un pequeño aventurero](../usecases/es/871.md)
 - [873 · Jolly y la cebolla en la mesa](../usecases/es/873.md)
+- [882 · Una pequeña cantante con dos campanillas](../usecases/es/882.md)
+- [887 · Del baño a la cama con sueño](../usecases/es/887.md)
+- [894 · Un gato organiza la cena navideña](../usecases/es/894.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
@@ -686,7 +709,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="tag-recreation"></a>
 
-## Recreación de vídeos (10)
+## Recreación de vídeos (11)
 
 - [46 · Cambio de reparto plano a plano](../usecases/es/046.md)
 - [48 · Un drama de cinco minutos inspirado en un anuncio](../usecases/es/048.md)
@@ -698,6 +721,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [106 · El ritmo de un vídeo de referencia](../usecases/es/106.md)
 - [227 · Una fórmula conocida para presentar un producto nuevo](../usecases/es/227.md)
 - [464 · Una cabecera de comedia para otra familia](../usecases/es/464.md)
+- [892 · De un selfi a un gol televisado](../usecases/es/892.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
@@ -742,7 +766,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="comparisons"></a>
 
-## Comparativas de modelos (32)
+## Comparativas de modelos (33)
 
 - [1 · Saltos de cuerda, un tropiezo y un trago](../usecases/es/001.md)
 - [2 · Llamas en el wok y esgrima con seis modelos](../usecases/es/002.md)
@@ -776,12 +800,13 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [30 · Dos paseos con una bebida con hielo](../usecases/es/030.md)
 - [863 · Dos modelos recrean la misma carrera nocturna](../usecases/es/863.md)
 - [864 · Cuatro modelos entre una pelea y un ascensor](../usecases/es/864.md)
+- [893 · Un cruasán y dos vídeos en una cafetería](../usecases/es/893.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="prompts"></a>
 
-## Instrucciones de generación completas (50)
+## Instrucciones de generación completas (53)
 
 - [1 · Saltos de cuerda, un tropiezo y un trago](../usecases/es/001.md)
 - [37 · Seis referencias de moda ante la Torre Eiffel](../usecases/es/037.md)
@@ -833,6 +858,9 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [859 · Retrato con el teléfono fijo](../usecases/es/859.md)
 - [875 · Una zapatilla que cuenta las repeticiones](../usecases/es/875.md)
 - [879 · Un tiro libre decisivo en una retransmisión ficticia](../usecases/es/879.md)
+- [881 · Una carrera que revela una carta rara](../usecases/es/881.md)
+- [886 · Una risa se adelanta en el café](../usecases/es/886.md)
+- [892 · De un selfi a un gol televisado](../usecases/es/892.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 

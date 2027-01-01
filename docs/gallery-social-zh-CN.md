@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · **zh-CN** · [ru](gallery-social-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (32)](browse-zh-CN.md#comparisons) · [完整提示词 (50)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (33)](browse-zh-CN.md#comparisons) · [完整提示词 (53)](browse-zh-CN.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1478,7 +1478,27 @@
 
 </div><a href="https://x.com/wagachanmini"><div><sub>@wagachanmini</sub></div></a><a href="../usecases/zh-CN/867.md">详情</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-887"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f3829b318fdec6.gif" alt="№ 887" width="100%">][mv-preview]
+
+<div>
+
+[<b>洗完澡，困得只想爬&#8203;上床</b>][mv-title]
+
+</div><a href="https://x.com/wagachanmini"><div><sub>@wagachanmini</sub></div></a><a href="../usecases/zh-CN/887.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-896"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0a6efda68fbaf.gif" alt="№ 896" width="100%">][mv-preview]
+
+<div>
+
+[<b>圣诞老人的&#8203;夜班</b>][mv-title]
+
+</div><a href="https://x.com/petrroyce"><div><sub>@petrroyce</sub></div></a><a href="../usecases/zh-CN/896.md">详情</a>
+
+</td></tr>
 </table>
 
 [← 📣 品牌宣传](gallery-brand-zh-CN.md) · [返回案例集](../README_zh-CN.md#menu) · [🎬 影视短剧 →](gallery-drama-zh-CN.md)

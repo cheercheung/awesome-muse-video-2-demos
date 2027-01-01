@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · **ja** · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (50)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (33)](browse-ja.md#comparisons) · [プロンプト全文 (53)](browse-ja.md#prompts)
 
 <a id="category-product"></a>
 
@@ -124,7 +124,17 @@
 
 </div><a href="https://x.com/Salmaaboukarr"><div><sub>@Salmaaboukarr</sub></div></a><a href="../usecases/ja/302.md">詳細</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-890"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/14511b2c89c099.gif" alt="№ 890" width="100%">][mv-preview]
+
+<div>
+
+[<b>にんにくを&#8203;二度絞るプ&#8203;レス器</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/ja/890.md">詳細</a>
+
+</td></tr>
 </table>
 
 [← 🤳 UGC（ユーザー投稿風）](gallery-ugc-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [📣 ブランドプロモーション →](gallery-brand-ja.md)

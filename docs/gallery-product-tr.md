@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · **tr** · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (32)](browse-tr.md#comparisons) · [Tam istemler (50)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (33)](browse-tr.md#comparisons) · [Tam istemler (53)](browse-tr.md#prompts)
 
 <a id="category-product"></a>
 
@@ -124,7 +124,17 @@
 
 </div><a href="https://x.com/Salmaaboukarr"><div><sub>@Salmaaboukarr</sub></div></a><a href="../usecases/tr/302.md">Detay</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-890"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/14511b2c89c099.gif" alt="№ 890" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sarım&#8203;sak ezici&#8203;yi iki kez sıkmak</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/tr/890.md">Detay</a>
+
+</td></tr>
 </table>
 
 [← 🤳 UGC tarzı videolar](gallery-ugc-tr.md) · [Galeriye dön](../README_tr.md#menu) · [📣 Marka tanıtımı →](gallery-brand-tr.md)

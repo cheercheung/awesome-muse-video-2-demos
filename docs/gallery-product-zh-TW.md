@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · **zh-TW** · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (32)](browse-zh-TW.md#comparisons) · [完整提示詞 (50)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (33)](browse-zh-TW.md#comparisons) · [完整提示詞 (53)](browse-zh-TW.md#prompts)
 
 <a id="category-product"></a>
 
@@ -124,7 +124,17 @@
 
 </div><a href="https://x.com/Salmaaboukarr"><div><sub>@Salmaaboukarr</sub></div></a><a href="../usecases/zh-TW/302.md">詳情</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-890"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/14511b2c89c099.gif" alt="№ 890" width="100%">][mv-preview]
+
+<div>
+
+[<b>壓蒜器的兩&#8203;次擠壓</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/zh-TW/890.md">詳情</a>
+
+</td></tr>
 </table>
 
 [← 🤳 UGC 內容](gallery-ugc-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [📣 品牌宣傳 →](gallery-brand-zh-TW.md)

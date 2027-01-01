@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · **es** · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (32)](browse-es.md#comparisons) · [Instrucciones de generación completas (50)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (33)](browse-es.md#comparisons) · [Instrucciones de generación completas (53)](browse-es.md#prompts)
 
 <a id="category-game"></a>
 
@@ -93,7 +93,17 @@
 
 </div><a href="https://x.com/drops609"><div><sub>@drops609</sub></div></a><a href="../usecases/es/571.md">Detalles</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-881"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c848632191246.gif" alt="№ 881" width="100%">][mv-preview]
+
+<div>
+
+[<b>Una carre&#8203;ra que revela una carta rara</b>][mv-title]
+
+</div><a href="https://x.com/Ukiyo_il"><div><sub>@Ukiyo_il</sub></div></a><a href="../usecases/es/881.md">Detalles</a>
+
+</td></tr>
 </table>
 
 [← 🎨 Animación y anime](gallery-animation-es.md) · [Volver a la galería](../README_es.md#menu) · [🎵 Videoclips musicales →](gallery-music-es.md)

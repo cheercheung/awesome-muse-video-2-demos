@@ -4,7 +4,7 @@
 
 [en](gallery-brand-en.md) · [es](gallery-brand-es.md) · [pt](gallery-brand-pt.md) · [ja](gallery-brand-ja.md) · [ko](gallery-brand-ko.md) · **de** · [fr](gallery-brand-fr.md) · [tr](gallery-brand-tr.md) · [zh-TW](gallery-brand-zh-TW.md) · [zh-CN](gallery-brand-zh-CN.md) · [ru](gallery-brand-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (32)](browse-de.md#comparisons) · [Vollständige Prompts (50)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (33)](browse-de.md#comparisons) · [Vollständige Prompts (53)](browse-de.md#prompts)
 
 <a id="category-brand"></a>
 
@@ -176,7 +176,17 @@
 
 </div><a href="https://x.com/JooVoice"><div><sub>@JooVoice</sub></div></a><a href="../usecases/de/866.md">Details</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-883"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b4e052f533c0a5.gif" alt="№ 883" width="100%">][mv-preview]
+
+<div>
+
+[<b>Eista&#8203;uchen und Gedrä&#8203;nge an der Skist&#8203;ation</b>][mv-title]
+
+</div><a href="https://x.com/Picsart"><div><sub>@Picsart</sub></div></a><a href="../usecases/de/883.md">Details</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🛍️ Produktpräsentationen](gallery-product-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [📱 Kurzvideos für soziale Medien →](gallery-social-de.md)

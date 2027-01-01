@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · **ja** · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (32)](browse-ja.md#comparisons) · [プロンプト全文 (50)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (33)](browse-ja.md#comparisons) · [プロンプト全文 (53)](browse-ja.md#prompts)
 
 <a id="category-game"></a>
 
@@ -93,7 +93,17 @@
 
 </div><a href="https://x.com/drops609"><div><sub>@drops609</sub></div></a><a href="../usecases/ja/571.md">詳細</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-881"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1c848632191246.gif" alt="№ 881" width="100%">][mv-preview]
+
+<div>
+
+[<b>全力疾走の&#8203;先にレアカ&#8203;ード</b>][mv-title]
+
+</div><a href="https://x.com/Ukiyo_il"><div><sub>@Ukiyo_il</sub></div></a><a href="../usecases/ja/881.md">詳細</a>
+
+</td></tr>
 </table>
 
 [← 🎨 アニメ制作](gallery-animation-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [🎵 ミュージックビデオ →](gallery-music-ja.md)

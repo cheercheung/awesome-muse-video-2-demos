@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (50)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (33)](browse-ru.md#comparisons) · [Полные промпты (53)](browse-ru.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1478,7 +1478,27 @@
 
 </div><a href="https://x.com/wagachanmini"><div><sub>@wagachanmini</sub></div></a><a href="../usecases/ru/867.md">Детали</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-887"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f3829b318fdec6.gif" alt="№ 887" width="100%">][mv-preview]
+
+<div>
+
+[<b>Сонная прогу&#8203;лка из ванной в посте&#8203;ль</b>][mv-title]
+
+</div><a href="https://x.com/wagachanmini"><div><sub>@wagachanmini</sub></div></a><a href="../usecases/ru/887.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-896"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0a6efda68fbaf.gif" alt="№ 896" width="100%">][mv-preview]
+
+<div>
+
+[<b>Ночная смена Санты</b>][mv-title]
+
+</div><a href="https://x.com/petrroyce"><div><sub>@petrroyce</sub></div></a><a href="../usecases/ru/896.md">Детали</a>
+
+</td></tr>
 </table>
 
 [← 📣 Продвижение бренда](gallery-brand-ru.md) · [К галерее](../README_ru.md#menu) · [🎬 Игровое кино и мини-сериалы →](gallery-drama-ru.md)

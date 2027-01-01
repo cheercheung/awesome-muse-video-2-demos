@@ -4,7 +4,7 @@
 
 [en](gallery-brand-en.md) · [es](gallery-brand-es.md) · [pt](gallery-brand-pt.md) · [ja](gallery-brand-ja.md) · [ko](gallery-brand-ko.md) · [de](gallery-brand-de.md) · [fr](gallery-brand-fr.md) · [tr](gallery-brand-tr.md) · [zh-TW](gallery-brand-zh-TW.md) · [zh-CN](gallery-brand-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (32)](browse-ru.md#comparisons) · [Полные промпты (50)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (33)](browse-ru.md#comparisons) · [Полные промпты (53)](browse-ru.md#prompts)
 
 <a id="category-brand"></a>
 
@@ -176,7 +176,17 @@
 
 </div><a href="https://x.com/JooVoice"><div><sub>@JooVoice</sub></div></a><a href="../usecases/ru/866.md">Детали</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-883"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b4e052f533c0a5.gif" alt="№ 883" width="100%">][mv-preview]
+
+<div>
+
+[<b>Из прору&#8203;би на людную горно&#8203;лыжну&#8203;ю станц&#8203;ию</b>][mv-title]
+
+</div><a href="https://x.com/Picsart"><div><sub>@Picsart</sub></div></a><a href="../usecases/ru/883.md">Детали</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🛍️ Демонстрация товаров](gallery-product-ru.md) · [К галерее](../README_ru.md#menu) · [📱 Короткие видео для соцсетей →](gallery-social-ru.md)

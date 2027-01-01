@@ -4,7 +4,7 @@
 
 [en](gallery-music-en.md) · **es** · [pt](gallery-music-pt.md) · [ja](gallery-music-ja.md) · [ko](gallery-music-ko.md) · [de](gallery-music-de.md) · [fr](gallery-music-fr.md) · [tr](gallery-music-tr.md) · [zh-TW](gallery-music-zh-TW.md) · [zh-CN](gallery-music-zh-CN.md) · [ru](gallery-music-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (32)](browse-es.md#comparisons) · [Instrucciones de generación completas (50)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (33)](browse-es.md#comparisons) · [Instrucciones de generación completas (53)](browse-es.md#prompts)
 
 <a id="category-music"></a>
 
@@ -331,7 +331,27 @@
 
 </div><a href="https://x.com/ogzkblyhn"><div><sub>@ogzkblyhn</sub></div></a><a href="../usecases/es/872.md">Detalles</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-882"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3272d208905e62.gif" alt="№ 882" width="100%">][mv-preview]
+
+<div>
+
+[<b>Una peque&#8203;ña canta&#8203;nte con dos campa&#8203;nilla&#8203;s</b>][mv-title]
+
+</div><a href="https://x.com/muse_to_nichijo"><div><sub>@muse_to_nichijo</sub></div></a><a href="../usecases/es/882.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-884"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97584ab7180b1e.gif" alt="№ 884" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un beso bajo una gorra blanca</b>][mv-title]
+
+</div><a href="https://x.com/wataamekokoko"><div><sub>@wataamekokoko</sub></div></a><a href="../usecases/es/884.md">Detalles</a>
+
+</td></tr>
 </table>
 
 [← 🎮 Creación de videojuegos](gallery-game-es.md) · [Volver a la galería](../README_es.md#menu) · [🎙️ Entrevistas y noticias →](gallery-interview-es.md)

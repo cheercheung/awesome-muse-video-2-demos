@@ -5,17 +5,17 @@
 每个案例归入一个应用场景，可以有多个玩法标签。点击标题查看详情。
 
 - [数字人口播](#tag-talking-avatar) (55)
-- [角色表演](#tag-acting) (125)
-- [多人对话](#tag-dialogue) (68)
-- [连续剧情](#tag-serial) (154)
-- [动作演绎](#tag-action) (132)
-- [万物拟人](#tag-personification) (68)
+- [角色表演](#tag-acting) (136)
+- [多人对话](#tag-dialogue) (71)
+- [连续剧情](#tag-serial) (156)
+- [动作演绎](#tag-action) (136)
+- [万物拟人](#tag-personification) (71)
 - [漫画动起来](#tag-comics) (15)
-- [视频复刻](#tag-recreation) (10)
+- [视频复刻](#tag-recreation) (11)
 - [视频改造](#tag-remix) (15)
 - [音乐卡点](#tag-beat-sync) (10)
-- [模型对比](#comparisons) (32)
-- [完整提示词](#prompts) (50)
+- [模型对比](#comparisons) (33)
+- [完整提示词](#prompts) (53)
 - [未标注玩法](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@
 
 <a id="tag-acting"></a>
 
-## 角色表演 (125)
+## 角色表演 (136)
 
 - [12 · 同一段自拍台词的两种说法](../usecases/zh-CN/012.md)
 - [13 · 沙发上的双人对话](../usecases/zh-CN/013.md)
@@ -209,12 +209,23 @@
 - [872 · 《I Ain’t Down》叙事音乐短片](../usecases/zh-CN/872.md)
 - [875 · 一双会帮忙计数的运动鞋](../usecases/zh-CN/875.md)
 - [878 · 乔利的新春扇舞](../usecases/zh-CN/878.md)
+- [880 · 小预算逛街记](../usecases/zh-CN/880.md)
+- [882 · 摇着双铃唱圣诞颂歌](../usecases/zh-CN/882.md)
+- [884 · 白色棒球帽下的吻](../usecases/zh-CN/884.md)
+- [885 · 圣诞树旁的热可可和吉他](../usecases/zh-CN/885.md)
+- [886 · 咖啡馆里笑早了一拍](../usecases/zh-CN/886.md)
+- [887 · 洗完澡，困得只想爬上床](../usecases/zh-CN/887.md)
+- [890 · 压蒜器的两次挤压](../usecases/zh-CN/890.md)
+- [891 · 圣诞礼物送到了最终关卡](../usecases/zh-CN/891.md)
+- [893 · 一个羊角包，两段咖啡馆视频](../usecases/zh-CN/893.md)
+- [895 · 火车窗外的鲸鱼](../usecases/zh-CN/895.md)
+- [896 · 圣诞老人的夜班](../usecases/zh-CN/896.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## 多人对话 (68)
+## 多人对话 (71)
 
 - [13 · 沙发上的双人对话](../usecases/zh-CN/013.md)
 - [50 · 两名厨师为洋葱争吵](../usecases/zh-CN/050.md)
@@ -284,12 +295,15 @@
 - [866 · 沙漠里的跨语言电话](../usecases/zh-CN/866.md)
 - [868 · 包子铺对白、后空翻和换装](../usecases/zh-CN/868.md)
 - [874 · 网球场上的俄语对白](../usecases/zh-CN/874.md)
+- [886 · 咖啡馆里笑早了一拍](../usecases/zh-CN/886.md)
+- [891 · 圣诞礼物送到了最终关卡](../usecases/zh-CN/891.md)
+- [894 · 猫咪接管圣诞晚餐](../usecases/zh-CN/894.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="tag-serial"></a>
 
-## 连续剧情 (154)
+## 连续剧情 (156)
 
 - [31 · 从角色设定图到圣诞故事](../usecases/zh-CN/031.md)
 - [32 · 八格分镜里的堆雪人计划](../usecases/zh-CN/032.md)
@@ -445,12 +459,14 @@
 - [846 · 煎饼撞上吊扇](../usecases/zh-CN/846.md)
 - [847 · 七十二岁开始送快递](../usecases/zh-CN/847.md)
 - [849 · 猫咪加入深夜报税](../usecases/zh-CN/849.md)
+- [880 · 小预算逛街记](../usecases/zh-CN/880.md)
+- [888 · 穿过雪山的列车和一份礼物](../usecases/zh-CN/888.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="tag-action"></a>
 
-## 动作演绎 (132)
+## 动作演绎 (136)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [2 · 六款模型演绎锅火与剑招](../usecases/zh-CN/002.md)
@@ -584,12 +600,16 @@
 - [876 · 飞索穿过齿轮城](../usecases/zh-CN/876.md)
 - [877 · 水墨鲤鱼跃瀑化龙](../usecases/zh-CN/877.md)
 - [879 · 虚构球赛转播里的绝杀任意球](../usecases/zh-CN/879.md)
+- [881 · 冲刺后亮出稀有角色卡](../usecases/zh-CN/881.md)
+- [883 · 冰潜和滑雪场的人潮](../usecases/zh-CN/883.md)
+- [889 · 戴礼帽的小熊飞过屋顶](../usecases/zh-CN/889.md)
+- [892 · 从自拍到足球进球直播](../usecases/zh-CN/892.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="tag-personification"></a>
 
-## 万物拟人 (68)
+## 万物拟人 (71)
 
 - [105 · 吉祥物滑出谈话现场](../usecases/zh-CN/105.md)
 - [127 · 圆滚滚的毛绒玩偶接受街访](../usecases/zh-CN/127.md)
@@ -659,6 +679,9 @@
 - [867 · 和 Jolly 一起挥手说早安](../usecases/zh-CN/867.md)
 - [871 · 小冒险家的拍摄花絮](../usecases/zh-CN/871.md)
 - [873 · Jolly 和餐桌上的洋葱](../usecases/zh-CN/873.md)
+- [882 · 摇着双铃唱圣诞颂歌](../usecases/zh-CN/882.md)
+- [887 · 洗完澡，困得只想爬上床](../usecases/zh-CN/887.md)
+- [894 · 猫咪接管圣诞晚餐](../usecases/zh-CN/894.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
@@ -686,7 +709,7 @@
 
 <a id="tag-recreation"></a>
 
-## 视频复刻 (10)
+## 视频复刻 (11)
 
 - [46 · 逐镜头换人重拍](../usecases/zh-CN/046.md)
 - [48 · 以广告为参考的五分钟短剧](../usecases/zh-CN/048.md)
@@ -698,6 +721,7 @@
 - [106 · 借用参考短片的剪辑节奏](../usecases/zh-CN/106.md)
 - [227 · 用熟悉的方式推介新品](../usecases/zh-CN/227.md)
 - [464 · 给另一家人换上情景喜剧片头](../usecases/zh-CN/464.md)
+- [892 · 从自拍到足球进球直播](../usecases/zh-CN/892.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
@@ -742,7 +766,7 @@
 
 <a id="comparisons"></a>
 
-## 模型对比 (32)
+## 模型对比 (33)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [2 · 六款模型演绎锅火与剑招](../usecases/zh-CN/002.md)
@@ -776,12 +800,13 @@
 - [30 · 手拿冰饮走过街头的两段竖屏视频](../usecases/zh-CN/030.md)
 - [863 · 同一段夜跑的双模型对照](../usecases/zh-CN/863.md)
 - [864 · 四款模型的打斗戏与电梯戏](../usecases/zh-CN/864.md)
+- [893 · 一个羊角包，两段咖啡馆视频](../usecases/zh-CN/893.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="prompts"></a>
 
-## 完整提示词 (50)
+## 完整提示词 (53)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [37 · 埃菲尔铁塔前的六组时装参考](../usecases/zh-CN/037.md)
@@ -833,6 +858,9 @@
 - [859 · 固定手机机位下的人像短片](../usecases/zh-CN/859.md)
 - [875 · 一双会帮忙计数的运动鞋](../usecases/zh-CN/875.md)
 - [879 · 虚构球赛转播里的绝杀任意球](../usecases/zh-CN/879.md)
+- [881 · 冲刺后亮出稀有角色卡](../usecases/zh-CN/881.md)
+- [886 · 咖啡馆里笑早了一拍](../usecases/zh-CN/886.md)
+- [892 · 从自拍到足球进球直播](../usecases/zh-CN/892.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 

@@ -5,17 +5,17 @@
 Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taşıyabilir. Ayrıntıları görmek için başlığa tıklayın.
 
 - [Kameraya konuşan dijital karakterler](#tag-talking-avatar) (55)
-- [Karakter oyunculuğu](#tag-acting) (125)
-- [Çok kişili diyaloglar](#tag-dialogue) (68)
-- [Birbirini izleyen sahneler](#tag-serial) (154)
-- [Aksiyon sahneleri](#tag-action) (132)
-- [Kişileştirme](#tag-personification) (68)
+- [Karakter oyunculuğu](#tag-acting) (136)
+- [Çok kişili diyaloglar](#tag-dialogue) (71)
+- [Birbirini izleyen sahneler](#tag-serial) (156)
+- [Aksiyon sahneleri](#tag-action) (136)
+- [Kişileştirme](#tag-personification) (71)
 - [Çizgi romanları canlandırma](#tag-comics) (15)
-- [Videoyu yeniden çekme](#tag-recreation) (10)
+- [Videoyu yeniden çekme](#tag-recreation) (11)
 - [Videoyu dönüştürme](#tag-remix) (15)
 - [Müziğin ritmine göre kurgu](#tag-beat-sync) (10)
-- [Model karşılaştırmaları](#comparisons) (32)
-- [Tam istemler](#prompts) (50)
+- [Model karşılaştırmaları](#comparisons) (33)
+- [Tam istemler](#prompts) (53)
 - [Etiketsiz](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="tag-acting"></a>
 
-## Karakter oyunculuğu (125)
+## Karakter oyunculuğu (136)
 
 - [12 · Tek özçekim metni, iki anlatım](../usecases/tr/012.md)
 - [13 · Kanepede sohbet](../usecases/tr/013.md)
@@ -209,12 +209,23 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [872 · I Ain’t Down klibinde gece yolculuğu](../usecases/tr/872.md)
 - [875 · Tekrarları sayan spor ayakkabısı](../usecases/tr/875.md)
 - [878 · Jolly’nin yeni yıl yelpaze dansı](../usecases/tr/878.md)
+- [880 · Küçük bir bütçeyle alışveriş](../usecases/tr/880.md)
+- [882 · İki çanla söylenen Noel şarkısı](../usecases/tr/882.md)
+- [884 · Beyaz şapkanın altında bir öpücük](../usecases/tr/884.md)
+- [885 · Noel ağacının yanında kakao ve gitar](../usecases/tr/885.md)
+- [886 · Kafede erken gelen kahkaha](../usecases/tr/886.md)
+- [887 · Banyodan yatağa uykulu adımlar](../usecases/tr/887.md)
+- [890 · Sarımsak eziciyi iki kez sıkmak](../usecases/tr/890.md)
+- [891 · Son bölümün canavarına teslimat](../usecases/tr/891.md)
+- [893 · Bir kruvasan ve iki kafe videosu](../usecases/tr/893.md)
+- [895 · Tren penceresinde bir balina](../usecases/tr/895.md)
+- [896 · Noel Baba gece vardiyasında](../usecases/tr/896.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Çok kişili diyaloglar (68)
+## Çok kişili diyaloglar (71)
 
 - [13 · Kanepede sohbet](../usecases/tr/013.md)
 - [50 · Soğan tartışmasına giren iki aşçı](../usecases/tr/050.md)
@@ -284,12 +295,15 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [866 · Çölde diller arasında bir telefon görüşmesi](../usecases/tr/866.md)
 - [868 · Diyalog, ters takla ve kıyafet değişimi](../usecases/tr/868.md)
 - [874 · Tenis kortunda Rusça diyalog](../usecases/tr/874.md)
+- [886 · Kafede erken gelen kahkaha](../usecases/tr/886.md)
+- [891 · Son bölümün canavarına teslimat](../usecases/tr/891.md)
+- [894 · Noel yemeğini üstlenen kedi](../usecases/tr/894.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-serial"></a>
 
-## Birbirini izleyen sahneler (154)
+## Birbirini izleyen sahneler (156)
 
 - [31 · Karakter çizimlerinden Noel öyküsü](../usecases/tr/031.md)
 - [32 · Sekiz karede kardan adam planı](../usecases/tr/032.md)
@@ -445,12 +459,14 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [846 · Tavan vantilatörüne çarpan pankek](../usecases/tr/846.md)
 - [847 · 72 yaşında bisikletli kuryeliğe başlamak](../usecases/tr/847.md)
 - [849 · Vergi gecesine katılan kedi](../usecases/tr/849.md)
+- [880 · Küçük bir bütçeyle alışveriş](../usecases/tr/880.md)
+- [888 · Karlı dağlarda bir tren ve bir hediye paketi](../usecases/tr/888.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-action"></a>
 
-## Aksiyon sahneleri (132)
+## Aksiyon sahneleri (136)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [2 · Altı modelde wok alevleri ve kılıç dövüşü](../usecases/tr/002.md)
@@ -584,12 +600,16 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [876 · Dişli çarklar kentinde iple çatıdan çatıya](../usecases/tr/876.md)
 - [877 · Şelaleyi aşıp ejderhaya dönüşen sazan](../usecases/tr/877.md)
 - [879 · Kurgusal maç yayınında son dakika serbest vuruşu](../usecases/tr/879.md)
+- [881 · Koşunun sonunda çıkan nadir karakter kartı](../usecases/tr/881.md)
+- [883 · Buz dalışından kalabalık kayak merkezine](../usecases/tr/883.md)
+- [889 · Silindir şapkayla çatılar üzerinde gece uçuşu](../usecases/tr/889.md)
+- [892 · Özçekimden televizyonda gol sevincine](../usecases/tr/892.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-personification"></a>
 
-## Kişileştirme (68)
+## Kişileştirme (71)
 
 - [105 · Sohbetten kayarak uzaklaşan maskot](../usecases/tr/105.md)
 - [127 · Yuvarlak pelüş sokak mikrofonunda](../usecases/tr/127.md)
@@ -659,6 +679,9 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [867 · Jolly ile sabah selamı](../usecases/tr/867.md)
 - [871 · Küçük maceracının kamera arkası](../usecases/tr/871.md)
 - [873 · Jolly ve masadaki soğan](../usecases/tr/873.md)
+- [882 · İki çanla söylenen Noel şarkısı](../usecases/tr/882.md)
+- [887 · Banyodan yatağa uykulu adımlar](../usecases/tr/887.md)
+- [894 · Noel yemeğini üstlenen kedi](../usecases/tr/894.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -686,7 +709,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="tag-recreation"></a>
 
-## Videoyu yeniden çekme (10)
+## Videoyu yeniden çekme (11)
 
 - [46 · Oyuncuları plan plan değiştirmek](../usecases/tr/046.md)
 - [48 · Bir reklamdan beş dakikalık drama](../usecases/tr/048.md)
@@ -698,6 +721,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [106 · Örnek videonun ritmini ödünç almak](../usecases/tr/106.md)
 - [227 · Yeni ürüne tanıdık sunum](../usecases/tr/227.md)
 - [464 · Başka bir aileye durum komedisi jeneriği](../usecases/tr/464.md)
+- [892 · Özçekimden televizyonda gol sevincine](../usecases/tr/892.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -742,7 +766,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="comparisons"></a>
 
-## Model karşılaştırmaları (32)
+## Model karşılaştırmaları (33)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [2 · Altı modelde wok alevleri ve kılıç dövüşü](../usecases/tr/002.md)
@@ -776,12 +800,13 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [30 · Buzlu içecekle iki yürüyüş](../usecases/tr/030.md)
 - [863 · İki modelle aynı akşam koşusu](../usecases/tr/863.md)
 - [864 · Dört modelle dövüş ve asansör sahneleri](../usecases/tr/864.md)
+- [893 · Bir kruvasan ve iki kafe videosu](../usecases/tr/893.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="prompts"></a>
 
-## Tam istemler (50)
+## Tam istemler (53)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [37 · Eyfel Kulesi önünde altı moda referansı](../usecases/tr/037.md)
@@ -833,6 +858,9 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [859 · Sabit telefonla portre çekimi](../usecases/tr/859.md)
 - [875 · Tekrarları sayan spor ayakkabısı](../usecases/tr/875.md)
 - [879 · Kurgusal maç yayınında son dakika serbest vuruşu](../usecases/tr/879.md)
+- [881 · Koşunun sonunda çıkan nadir karakter kartı](../usecases/tr/881.md)
+- [886 · Kafede erken gelen kahkaha](../usecases/tr/886.md)
+- [892 · Özçekimden televizyonda gol sevincine](../usecases/tr/892.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 

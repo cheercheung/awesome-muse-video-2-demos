@@ -5,17 +5,17 @@
 Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que indicam as técnicas usadas. Clique no título para ver os detalhes.
 
 - [Avatares falando para a câmera](#tag-talking-avatar) (55)
-- [Interpretação de personagens](#tag-acting) (125)
-- [Diálogos em grupo](#tag-dialogue) (68)
-- [Continuidade narrativa](#tag-serial) (154)
-- [Cenas de ação](#tag-action) (132)
-- [Personificação](#tag-personification) (68)
+- [Interpretação de personagens](#tag-acting) (136)
+- [Diálogos em grupo](#tag-dialogue) (71)
+- [Continuidade narrativa](#tag-serial) (156)
+- [Cenas de ação](#tag-action) (136)
+- [Personificação](#tag-personification) (71)
 - [Quadrinhos animados](#tag-comics) (15)
-- [Recriação de vídeos](#tag-recreation) (10)
+- [Recriação de vídeos](#tag-recreation) (11)
 - [Transformação de vídeos](#tag-remix) (15)
 - [Edição no ritmo da música](#tag-beat-sync) (10)
-- [Comparações entre modelos](#comparisons) (32)
-- [Instruções de geração completas](#prompts) (50)
+- [Comparações entre modelos](#comparisons) (33)
+- [Instruções de geração completas](#prompts) (53)
 - [Sem etiquetas](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="tag-acting"></a>
 
-## Interpretação de personagens (125)
+## Interpretação de personagens (136)
 
 - [12 · Um roteiro de selfie, duas interpretações](../usecases/pt/012.md)
 - [13 · Uma conversa no sofá](../usecases/pt/013.md)
@@ -209,12 +209,23 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [872 · A noite no clipe de I Ain’t Down](../usecases/pt/872.md)
 - [875 · Um tênis que conta as repetições](../usecases/pt/875.md)
 - [878 · A dança de Ano Novo de Jolly com leque](../usecases/pt/878.md)
+- [880 · Compras com pouco dinheiro](../usecases/pt/880.md)
+- [882 · Um pequeno cantor com dois sinos](../usecases/pt/882.md)
+- [884 · Um beijo sob um boné branco](../usecases/pt/884.md)
+- [885 · Chocolate quente e violão junto à árvore de Natal](../usecases/pt/885.md)
+- [886 · Uma risada adiantada no café](../usecases/pt/886.md)
+- [887 · Do banho à cama com sono](../usecases/pt/887.md)
+- [890 · Duas apertadas no espremedor de alho](../usecases/pt/890.md)
+- [891 · Uma entrega para o chefão final](../usecases/pt/891.md)
+- [893 · Um croissant e dois vídeos na cafeteria](../usecases/pt/893.md)
+- [895 · Uma baleia na janela do trem](../usecases/pt/895.md)
+- [896 · Papai Noel no turno da noite](../usecases/pt/896.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Diálogos em grupo (68)
+## Diálogos em grupo (71)
 
 - [13 · Uma conversa no sofá](../usecases/pt/013.md)
 - [50 · Dois chefs discutem por causa de cebolas](../usecases/pt/050.md)
@@ -284,12 +295,15 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [866 · Uma ligação entre idiomas no deserto](../usecases/pt/866.md)
 - [868 · Diálogo, salto mortal e troca de roupa](../usecases/pt/868.md)
 - [874 · Diálogo em russo na quadra de tênis](../usecases/pt/874.md)
+- [886 · Uma risada adiantada no café](../usecases/pt/886.md)
+- [891 · Uma entrega para o chefão final](../usecases/pt/891.md)
+- [894 · Um gato prepara a ceia de Natal](../usecases/pt/894.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="tag-serial"></a>
 
-## Continuidade narrativa (154)
+## Continuidade narrativa (156)
 
 - [31 · Um conto de Natal com ficha de personagem](../usecases/pt/031.md)
 - [32 · Oito quadros para montar um boneco de neve](../usecases/pt/032.md)
@@ -445,12 +459,14 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [846 · Uma panqueca encontra um ventilador de teto](../usecases/pt/846.md)
 - [847 · Começando a fazer entregas aos setenta e dois anos](../usecases/pt/847.md)
 - [849 · Um gato na noite de declarar impostos](../usecases/pt/849.md)
+- [880 · Compras com pouco dinheiro](../usecases/pt/880.md)
+- [888 · Um trem na neve e um presente embrulhado](../usecases/pt/888.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="tag-action"></a>
 
-## Cenas de ação (132)
+## Cenas de ação (136)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [2 · Fogo na wok e esgrima em seis modelos](../usecases/pt/002.md)
@@ -584,12 +600,16 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [876 · Um salto de corda sobre a cidade das engrenagens](../usecases/pt/876.md)
 - [877 · A carpa que vence a cachoeira e vira dragão](../usecases/pt/877.md)
 - [879 · A cobrança de falta decisiva numa transmissão fictícia](../usecases/pt/879.md)
+- [881 · Uma corrida termina com uma carta rara](../usecases/pt/881.md)
+- [883 · Do mergulho no gelo à estação de esqui lotada](../usecases/pt/883.md)
+- [889 · Uma cartola e um voo sobre os telhados](../usecases/pt/889.md)
+- [892 · Uma selfie vira gol na televisão](../usecases/pt/892.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personificação (68)
+## Personificação (71)
 
 - [105 · Um mascote sai deslizando da conversa](../usecases/pt/105.md)
 - [127 · Uma pelúcia redonda diante de um microfone na rua](../usecases/pt/127.md)
@@ -659,6 +679,9 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [867 · Um bom dia com Jolly](../usecases/pt/867.md)
 - [871 · Bastidores de um pequeno aventureiro](../usecases/pt/871.md)
 - [873 · Jolly e a cebola na mesa](../usecases/pt/873.md)
+- [882 · Um pequeno cantor com dois sinos](../usecases/pt/882.md)
+- [887 · Do banho à cama com sono](../usecases/pt/887.md)
+- [894 · Um gato prepara a ceia de Natal](../usecases/pt/894.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
@@ -686,7 +709,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="tag-recreation"></a>
 
-## Recriação de vídeos (10)
+## Recriação de vídeos (11)
 
 - [46 · Troca de elenco plano a plano](../usecases/pt/046.md)
 - [48 · Um drama de cinco minutos inspirado em um anúncio](../usecases/pt/048.md)
@@ -698,6 +721,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [106 · O ritmo de um vídeo de referência](../usecases/pt/106.md)
 - [227 · Uma fórmula conhecida para apresentar um produto novo](../usecases/pt/227.md)
 - [464 · A abertura de uma comédia para outra família](../usecases/pt/464.md)
+- [892 · Uma selfie vira gol na televisão](../usecases/pt/892.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
@@ -742,7 +766,7 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 
 <a id="comparisons"></a>
 
-## Comparações entre modelos (32)
+## Comparações entre modelos (33)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [2 · Fogo na wok e esgrima em seis modelos](../usecases/pt/002.md)
@@ -776,12 +800,13 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [30 · Dois passeios com uma bebida gelada](../usecases/pt/030.md)
 - [863 · Dois modelos recriam a mesma corrida noturna](../usecases/pt/863.md)
 - [864 · Quatro modelos na luta e no elevador](../usecases/pt/864.md)
+- [893 · Um croissant e dois vídeos na cafeteria](../usecases/pt/893.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 
 <a id="prompts"></a>
 
-## Instruções de geração completas (50)
+## Instruções de geração completas (53)
 
 - [1 · Pular corda, tropeçar e tomar um gole](../usecases/pt/001.md)
 - [37 · Seis referências de moda diante da Torre Eiffel](../usecases/pt/037.md)
@@ -833,6 +858,9 @@ Cada exemplo pertence a uma única categoria e pode ter várias etiquetas que in
 - [859 · Retrato com o celular parado](../usecases/pt/859.md)
 - [875 · Um tênis que conta as repetições](../usecases/pt/875.md)
 - [879 · A cobrança de falta decisiva numa transmissão fictícia](../usecases/pt/879.md)
+- [881 · Uma corrida termina com uma carta rara](../usecases/pt/881.md)
+- [886 · Uma risada adiantada no café](../usecases/pt/886.md)
+- [892 · Uma selfie vira gol na televisão](../usecases/pt/892.md)
 
 [↑ Voltar à galeria](../README_pt.md#menu)
 

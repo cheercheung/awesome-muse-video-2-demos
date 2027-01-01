@@ -5,17 +5,17 @@
 Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die verwendeten Techniken haben. Klicke auf den Titel, um die Details zu sehen.
 
 - [Sprechende Avatare vor der Kamera](#tag-talking-avatar) (55)
-- [Rollendarstellung](#tag-acting) (125)
-- [Gespräche mit mehreren Personen](#tag-dialogue) (68)
-- [Fortlaufende Handlung](#tag-serial) (154)
-- [Actionszenen](#tag-action) (132)
-- [Personifizierung](#tag-personification) (68)
+- [Rollendarstellung](#tag-acting) (136)
+- [Gespräche mit mehreren Personen](#tag-dialogue) (71)
+- [Fortlaufende Handlung](#tag-serial) (156)
+- [Actionszenen](#tag-action) (136)
+- [Personifizierung](#tag-personification) (71)
 - [Animierte Comics](#tag-comics) (15)
-- [Videos nachstellen](#tag-recreation) (10)
+- [Videos nachstellen](#tag-recreation) (11)
 - [Videos umgestalten](#tag-remix) (15)
 - [Schnitt im Takt der Musik](#tag-beat-sync) (10)
-- [Modellvergleiche](#comparisons) (32)
-- [Vollständige Prompts](#prompts) (50)
+- [Modellvergleiche](#comparisons) (33)
+- [Vollständige Prompts](#prompts) (53)
 - [Ohne Tags](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
@@ -82,7 +82,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="tag-acting"></a>
 
-## Rollendarstellung (125)
+## Rollendarstellung (136)
 
 - [12 · Ein Selfie-Text, zwei Vortragsweisen](../usecases/de/012.md)
 - [13 · Ein Gespräch auf dem Sofa](../usecases/de/013.md)
@@ -209,12 +209,23 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [872 · Nachtbilder im Musikvideo I Ain’t Down](../usecases/de/872.md)
 - [875 · Ein Turnschuh zählt die Wiederholungen](../usecases/de/875.md)
 - [878 · Jollys Fächertanz zum neuen Jahr](../usecases/de/878.md)
+- [880 · Einkaufen mit kleinem Budget](../usecases/de/880.md)
+- [882 · Ein kleines Ständchen mit zwei Glocken](../usecases/de/882.md)
+- [884 · Ein Kuss unter einer weißen Kappe](../usecases/de/884.md)
+- [885 · Kakao und Gitarre am Weihnachtsbaum](../usecases/de/885.md)
+- [886 · Im Café kommt das Lachen zu früh](../usecases/de/886.md)
+- [887 · Müde aus dem Bad ins Bett](../usecases/de/887.md)
+- [890 · Zweimal die Knoblauchpresse drücken](../usecases/de/890.md)
+- [891 · Ein Paket für den Endgegner](../usecases/de/891.md)
+- [893 · Ein Croissant und zwei Cafébesuche](../usecases/de/893.md)
+- [895 · Ein Wal am Zugfenster](../usecases/de/895.md)
+- [896 · Nachtschicht beim Weihnachtsmann](../usecases/de/896.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Gespräche mit mehreren Personen (68)
+## Gespräche mit mehreren Personen (71)
 
 - [13 · Ein Gespräch auf dem Sofa](../usecases/de/013.md)
 - [50 · Zwei Köche streiten über Zwiebeln](../usecases/de/050.md)
@@ -284,12 +295,15 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [866 · Ein Anruf über Sprachgrenzen hinweg](../usecases/de/866.md)
 - [868 · Dialog, Rückwärtssalto und Kostümwechsel](../usecases/de/868.md)
 - [874 · Russischer Dialog auf dem Tennisplatz](../usecases/de/874.md)
+- [886 · Im Café kommt das Lachen zu früh](../usecases/de/886.md)
+- [891 · Ein Paket für den Endgegner](../usecases/de/891.md)
+- [894 · Eine Katze übernimmt das Weihnachtsessen](../usecases/de/894.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-serial"></a>
 
-## Fortlaufende Handlung (154)
+## Fortlaufende Handlung (156)
 
 - [31 · Eine Weihnachtsgeschichte nach einem Figurenblatt](../usecases/de/031.md)
 - [32 · Ein Schneemann in acht geplanten Bildern](../usecases/de/032.md)
@@ -445,12 +459,14 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [846 · Ein Pfannkuchen trifft auf einen Deckenventilator](../usecases/de/846.md)
 - [847 · Mit zweiundsiebzig als Fahrradkurier anfangen](../usecases/de/847.md)
 - [849 · Eine Katze bei der nächtlichen Steuererklärung](../usecases/de/849.md)
+- [880 · Einkaufen mit kleinem Budget](../usecases/de/880.md)
+- [888 · Eine Zugfahrt im Schnee und ein Geschenk](../usecases/de/888.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-action"></a>
 
-## Actionszenen (132)
+## Actionszenen (136)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [2 · Sechs Modelle für Wokfeuer und Schwertkampf](../usecases/de/002.md)
@@ -584,12 +600,16 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [876 · Am Seil über die Stadt der Zahnräder](../usecases/de/876.md)
 - [877 · Vom Karpfen zum Drachen am Wasserfall](../usecases/de/877.md)
 - [879 · Ein Freistoß in letzter Minute in einer fiktiven Übertragung](../usecases/de/879.md)
+- [881 · Nach dem Sprint erscheint eine seltene Karte](../usecases/de/881.md)
+- [883 · Eistauchen und Gedränge an der Skistation](../usecases/de/883.md)
+- [889 · Mit Zylinder über die Dächer](../usecases/de/889.md)
+- [892 · Vom Selfie zum Tor im Fernsehen](../usecases/de/892.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-personification"></a>
 
-## Personifizierung (68)
+## Personifizierung (71)
 
 - [105 · Ein Maskottchen gleitet aus dem Gespräch](../usecases/de/105.md)
 - [127 · Runder Plüsch am Straßenmikrofon](../usecases/de/127.md)
@@ -659,6 +679,9 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [867 · Morgengruß mit Jolly](../usecases/de/867.md)
 - [871 · Pannen beim Dreh mit einem kleinen Abenteurer](../usecases/de/871.md)
 - [873 · Jolly und die Zwiebel am Tisch](../usecases/de/873.md)
+- [882 · Ein kleines Ständchen mit zwei Glocken](../usecases/de/882.md)
+- [887 · Müde aus dem Bad ins Bett](../usecases/de/887.md)
+- [894 · Eine Katze übernimmt das Weihnachtsessen](../usecases/de/894.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -686,7 +709,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="tag-recreation"></a>
 
-## Videos nachstellen (10)
+## Videos nachstellen (11)
 
 - [46 · Ein Video Einstellung für Einstellung neu besetzen](../usecases/de/046.md)
 - [48 · Fünf Minuten Drama nach einer Werbevorlage](../usecases/de/048.md)
@@ -698,6 +721,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [106 · Der Rhythmus eines Referenzvideos](../usecases/de/106.md)
 - [227 · Ein neues Produkt im vertrauten Format](../usecases/de/227.md)
 - [464 · Ein Sitcom-Vorspann für eine andere Familie](../usecases/de/464.md)
+- [892 · Vom Selfie zum Tor im Fernsehen](../usecases/de/892.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -742,7 +766,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="comparisons"></a>
 
-## Modellvergleiche (32)
+## Modellvergleiche (33)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [2 · Sechs Modelle für Wokfeuer und Schwertkampf](../usecases/de/002.md)
@@ -776,12 +800,13 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [30 · Zwei Spaziergänge mit einem Getränk auf Eis](../usecases/de/030.md)
 - [863 · Zwei Modelle zeigen denselben Abendlauf](../usecases/de/863.md)
 - [864 · Vier Modelle im Kampf und im Aufzug](../usecases/de/864.md)
+- [893 · Ein Croissant und zwei Cafébesuche](../usecases/de/893.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="prompts"></a>
 
-## Vollständige Prompts (50)
+## Vollständige Prompts (53)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [37 · Sechs Modevorlagen vor dem Eiffelturm](../usecases/de/037.md)
@@ -833,6 +858,9 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [859 · Porträt mit feststehendem Handy](../usecases/de/859.md)
 - [875 · Ein Turnschuh zählt die Wiederholungen](../usecases/de/875.md)
 - [879 · Ein Freistoß in letzter Minute in einer fiktiven Übertragung](../usecases/de/879.md)
+- [881 · Nach dem Sprint erscheint eine seltene Karte](../usecases/de/881.md)
+- [886 · Im Café kommt das Lachen zu früh](../usecases/de/886.md)
+- [892 · Vom Selfie zum Tor im Fernsehen](../usecases/de/892.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
