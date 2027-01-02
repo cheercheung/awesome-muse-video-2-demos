@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · **es** · [pt](gallery-interview-pt.md) · [ja](gallery-interview-ja.md) · [ko](gallery-interview-ko.md) · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (33)](browse-es.md#comparisons) · [Instrucciones de generación completas (53)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (35)](browse-es.md#comparisons) · [Instrucciones de generación completas (55)](browse-es.md#prompts)
 
 <a id="category-interview"></a>
 

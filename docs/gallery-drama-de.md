@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · **de** · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (33)](browse-de.md#comparisons) · [Vollständige Prompts (53)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (55)](browse-de.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1809,6 +1809,17 @@
 </div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/de/894.md">Details</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-900"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.gif" alt="№ 900" width="100%">][mv-preview]
+
+<div>
+
+[<b>Ein Weihn&#8203;achts&#8203;pullo&#8203;ver in einer Büro-Mocku&#8203;menta&#8203;ry</b>][mv-title]
+
+</div><a href="https://x.com/KenTheRogers"><div><sub>@KenTheRogers</sub></div></a><a href="../usecases/de/900.md">Details</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📱 Kurzvideos für soziale Medien](gallery-social-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [🎨 Animation und Anime →](gallery-animation-de.md)

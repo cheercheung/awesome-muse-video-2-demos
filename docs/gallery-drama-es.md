@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · **es** · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (33)](browse-es.md#comparisons) · [Instrucciones de generación completas (53)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (35)](browse-es.md#comparisons) · [Instrucciones de generación completas (55)](browse-es.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1809,6 +1809,17 @@
 </div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/es/894.md">Detalles</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-900"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.gif" alt="№ 900" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un jersey navid&#8203;eño en un falso docum&#8203;ental de ofici&#8203;na</b>][mv-title]
+
+</div><a href="https://x.com/KenTheRogers"><div><sub>@KenTheRogers</sub></div></a><a href="../usecases/es/900.md">Detalles</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📱 Vídeos cortos para redes sociales](gallery-social-es.md) · [Volver a la galería](../README_es.md#menu) · [🎨 Animación y anime →](gallery-animation-es.md)

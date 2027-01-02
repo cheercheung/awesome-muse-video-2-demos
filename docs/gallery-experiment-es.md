@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · **es** · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (33)](browse-es.md#comparisons) · [Instrucciones de generación completas (53)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (35)](browse-es.md#comparisons) · [Instrucciones de generación completas (55)](browse-es.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1716,6 +1716,27 @@
 </div><a href="https://x.com/NovaC2001"><div><sub>@NovaC2001</sub></div></a><a href="../usecases/es/893.md">Detalles</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-897"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.gif" alt="№ 897" width="100%">][mv-preview]
+
+<div>
+
+[<b>Pelar una naran&#8203;ja desde dos ángul&#8203;os</b>][mv-title]
+
+</div><a href="https://x.com/BenMildenhall"><div><sub>@BenMildenhall</sub></div></a><a href="../usecases/es/897.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-899"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.gif" alt="№ 899" width="100%">][mv-preview]
+
+<div>
+
+[<b>Una frase sobre un vaso térmi&#8203;co en tres tomas</b>][mv-title]
+
+</div><a href="https://x.com/LeoGabrielny"><div><sub>@LeoGabrielny</sub></div></a><a href="../usecases/es/899.md">Detalles</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🏛️ Documentales y recreaciones históricas](gallery-documentary-es.md) · [Volver a la galería](../README_es.md#menu) · [🤳 Vídeos de estilo UGC →](gallery-ugc-es.md)

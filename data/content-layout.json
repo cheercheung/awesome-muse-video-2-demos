@@ -4377,6 +4377,25 @@
       "prompt_sha256": null
     },
     {
+      "number": 898,
+      "category": "category-social",
+      "slug": "898",
+      "source": "https://x.com/AIMevzulari/status/2136199557889552555",
+      "author": "https://x.com/AIMevzulari",
+      "handle": "AIMevzulari",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-24",
+      "prompt_sha256": null
+    },
+    {
       "number": 13,
       "category": "category-drama",
       "slug": "013",
@@ -7701,6 +7720,25 @@
       "type": "Demo",
       "date": "2026-12-25",
       "prompt_sha256": null
+    },
+    {
+      "number": 900,
+      "category": "category-drama",
+      "slug": "900",
+      "source": "https://x.com/KenTheRogers/status/2136196531946684738",
+      "author": "https://x.com/KenTheRogers",
+      "handle": "KenTheRogers",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-24",
+      "prompt_sha256": "409a1b5854159738e958c310e6c1963ceec57acc4770c75deafca240587436ca"
     },
     {
       "number": 7,
@@ -17265,6 +17303,52 @@
       "type": "Evaluation",
       "date": "2026-12-25",
       "prompt_sha256": null
+    },
+    {
+      "number": 897,
+      "category": "category-experiment",
+      "slug": "897",
+      "source": "https://x.com/BenMildenhall/status/2136197002346263020",
+      "author": "https://x.com/BenMildenhall",
+      "handle": "BenMildenhall",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3360777997c837.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3360777997c837.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/25f3fb635d2e5a.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/25f3fb635d2e5a.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-24",
+      "prompt_sha256": null
+    },
+    {
+      "number": 899,
+      "category": "category-experiment",
+      "slug": "899",
+      "source": "https://x.com/LeoGabrielny/status/2136197678543355995",
+      "author": "https://x.com/LeoGabrielny",
+      "handle": "LeoGabrielny",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-24",
+      "prompt_sha256": "26c2d88092cbc7097beee52ac93b31fdd1ec59085ac095d9782f0f508e52cd6c"
     }
   ]
 }

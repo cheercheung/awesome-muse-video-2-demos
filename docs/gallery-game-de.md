@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · [ko](gallery-game-ko.md) · **de** · [fr](gallery-game-fr.md) · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (33)](browse-de.md#comparisons) · [Vollständige Prompts (53)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (55)](browse-de.md#prompts)
 
 <a id="category-game"></a>
 

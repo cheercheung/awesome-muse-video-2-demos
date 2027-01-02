@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · **de** · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · [ru](gallery-social-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (33)](browse-de.md#comparisons) · [Vollständige Prompts (53)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (55)](browse-de.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1499,6 +1499,17 @@
 </div><a href="https://x.com/petrroyce"><div><sub>@petrroyce</sub></div></a><a href="../usecases/de/896.md">Details</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-898"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.gif" alt="№ 898" width="100%">][mv-preview]
+
+<div>
+
+[<b>Beim Straß&#8203;enfuß&#8203;ball ganz nah an der Kamera</b>][mv-title]
+
+</div><a href="https://x.com/AIMevzulari"><div><sub>@AIMevzulari</sub></div></a><a href="../usecases/de/898.md">Details</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📣 Markenwerbung](gallery-brand-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [🎬 Spielfilme und Kurzserien →](gallery-drama-de.md)

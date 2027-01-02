@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · **es** · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · [ru](gallery-social-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (33)](browse-es.md#comparisons) · [Instrucciones de generación completas (53)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (35)](browse-es.md#comparisons) · [Instrucciones de generación completas (55)](browse-es.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1499,6 +1499,17 @@
 </div><a href="https://x.com/petrroyce"><div><sub>@petrroyce</sub></div></a><a href="../usecases/es/896.md">Detalles</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-898"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.gif" alt="№ 898" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un parti&#8203;do calle&#8203;jero a un palmo de la cámara</b>][mv-title]
+
+</div><a href="https://x.com/AIMevzulari"><div><sub>@AIMevzulari</sub></div></a><a href="../usecases/es/898.md">Detalles</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📣 Promoción de marca](gallery-brand-es.md) · [Volver a la galería](../README_es.md#menu) · [🎬 Ficción y miniseries →](gallery-drama-es.md)

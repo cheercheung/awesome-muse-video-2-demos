@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · [es](gallery-experiment-es.md) · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · **fr** · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (33)](browse-fr.md#comparisons) · [Consignes de génération complètes (53)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (35)](browse-fr.md#comparisons) · [Consignes de génération complètes (55)](browse-fr.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1716,6 +1716,27 @@
 </div><a href="https://x.com/NovaC2001"><div><sub>@NovaC2001</sub></div></a><a href="../usecases/fr/893.md">Détails</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-897"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.gif" alt="№ 897" width="100%">][mv-preview]
+
+<div>
+
+[<b>Une orange épluc&#8203;hée sous deux angles</b>][mv-title]
+
+</div><a href="https://x.com/BenMildenhall"><div><sub>@BenMildenhall</sub></div></a><a href="../usecases/fr/897.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-899"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.gif" alt="№ 899" width="100%">][mv-preview]
+
+<div>
+
+[<b>Trois versi&#8203;ons d’une répli&#8203;que sur un mug de voyage</b>][mv-title]
+
+</div><a href="https://x.com/LeoGabrielny"><div><sub>@LeoGabrielny</sub></div></a><a href="../usecases/fr/899.md">Détails</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🏛️ Documentaires et reconstitutions historiques](gallery-documentary-fr.md) · [Retour à la galerie](../README_fr.md#menu) · [🤳 Vidéos de type UGC →](gallery-ugc-fr.md)

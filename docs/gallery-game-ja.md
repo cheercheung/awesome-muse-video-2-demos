@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · **ja** · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (33)](browse-ja.md#comparisons) · [プロンプト全文 (53)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (35)](browse-ja.md#comparisons) · [プロンプト全文 (55)](browse-ja.md#prompts)
 
 <a id="category-game"></a>
 

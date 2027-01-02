@@ -4,7 +4,7 @@
 
 [en](gallery-music-en.md) · [es](gallery-music-es.md) · [pt](gallery-music-pt.md) · [ja](gallery-music-ja.md) · [ko](gallery-music-ko.md) · [de](gallery-music-de.md) · **fr** · [tr](gallery-music-tr.md) · [zh-TW](gallery-music-zh-TW.md) · [zh-CN](gallery-music-zh-CN.md) · [ru](gallery-music-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (33)](browse-fr.md#comparisons) · [Consignes de génération complètes (53)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (35)](browse-fr.md#comparisons) · [Consignes de génération complètes (55)](browse-fr.md#prompts)
 
 <a id="category-music"></a>
 

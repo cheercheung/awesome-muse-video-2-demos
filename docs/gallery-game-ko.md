@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · **ko** · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (33)](browse-ko.md#comparisons) · [프롬프트 전문 (53)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (35)](browse-ko.md#comparisons) · [프롬프트 전문 (55)](browse-ko.md#prompts)
 
 <a id="category-game"></a>
 

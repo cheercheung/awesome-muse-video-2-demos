@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · **zh-TW** · [zh-CN](gallery-social-zh-CN.md) · [ru](gallery-social-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (33)](browse-zh-TW.md#comparisons) · [完整提示詞 (53)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (35)](browse-zh-TW.md#comparisons) · [完整提示詞 (55)](browse-zh-TW.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1499,6 +1499,17 @@
 </div><a href="https://x.com/petrroyce"><div><sub>@petrroyce</sub></div></a><a href="../usecases/zh-TW/896.md">詳情</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-898"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.gif" alt="№ 898" width="100%">][mv-preview]
+
+<div>
+
+[<b>巷口踢球的&#8203;男孩跑到鏡&#8203;頭前</b>][mv-title]
+
+</div><a href="https://x.com/AIMevzulari"><div><sub>@AIMevzulari</sub></div></a><a href="../usecases/zh-TW/898.md">詳情</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📣 品牌宣傳](gallery-brand-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [🎬 影視短劇 →](gallery-drama-zh-TW.md)

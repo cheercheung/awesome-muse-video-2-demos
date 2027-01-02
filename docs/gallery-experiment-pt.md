@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · [es](gallery-experiment-es.md) · **pt** · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (33)](browse-pt.md#comparisons) · [Instruções de geração completas (53)](browse-pt.md#prompts)
+[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (35)](browse-pt.md#comparisons) · [Instruções de geração completas (55)](browse-pt.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1716,6 +1716,27 @@
 </div><a href="https://x.com/NovaC2001"><div><sub>@NovaC2001</sub></div></a><a href="../usecases/pt/893.md">Detalhes</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-897"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.gif" alt="№ 897" width="100%">][mv-preview]
+
+<div>
+
+[<b>Uma laran&#8203;ja desca&#8203;scada de dois ângul&#8203;os</b>][mv-title]
+
+</div><a href="https://x.com/BenMildenhall"><div><sub>@BenMildenhall</sub></div></a><a href="../usecases/pt/897.md">Detalhes</a>
+
+</td><td width="33%" valign="top"><a id="case-899"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.gif" alt="№ 899" width="100%">][mv-preview]
+
+<div>
+
+[<b>Três versõ&#8203;es da mesma fala sobre uma caneca térmi&#8203;ca</b>][mv-title]
+
+</div><a href="https://x.com/LeoGabrielny"><div><sub>@LeoGabrielny</sub></div></a><a href="../usecases/pt/899.md">Detalhes</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🏛️ Documentários e reconstituições históricas](gallery-documentary-pt.md) · [Voltar à galeria](../README_pt.md#menu) · [🤳 Vídeos no estilo UGC →](gallery-ugc-pt.md)

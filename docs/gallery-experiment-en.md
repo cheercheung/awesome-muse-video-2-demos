@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-experiment-es.md) · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (33)](browse-en.md#comparisons) · [Full prompts (53)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (55)](browse-en.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1716,6 +1716,27 @@
 </div><a href="https://x.com/NovaC2001"><div><sub>@NovaC2001</sub></div></a><a href="../usecases/893.md">Details</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-897"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.gif" alt="№ 897" width="100%">][mv-preview]
+
+<div>
+
+[<b>Peeli&#8203;ng an orange from two camera angles</b>][mv-title]
+
+</div><a href="https://x.com/BenMildenhall"><div><sub>@BenMildenhall</sub></div></a><a href="../usecases/897.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-899"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.gif" alt="№ 899" width="100%">][mv-preview]
+
+<div>
+
+[<b>Three takes on a single line about a travel mug</b>][mv-title]
+
+</div><a href="https://x.com/LeoGabrielny"><div><sub>@LeoGabrielny</sub></div></a><a href="../usecases/899.md">Details</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🏛️ Documentaries and historical reenactments](gallery-documentary-en.md) · [Back to gallery](../README.md#menu) · [🤳 UGC content →](gallery-ugc-en.md)

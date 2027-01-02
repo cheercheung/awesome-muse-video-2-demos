@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · **pt** · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (33)](browse-pt.md#comparisons) · [Instruções de geração completas (53)](browse-pt.md#prompts)
+[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (35)](browse-pt.md#comparisons) · [Instruções de geração completas (55)](browse-pt.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1809,6 +1809,17 @@
 </div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/pt/894.md">Detalhes</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-900"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.gif" alt="№ 900" width="100%">][mv-preview]
+
+<div>
+
+[<b>Um suéter de Natal em um falso docum&#8203;entár&#8203;io de escri&#8203;tório</b>][mv-title]
+
+</div><a href="https://x.com/KenTheRogers"><div><sub>@KenTheRogers</sub></div></a><a href="../usecases/pt/900.md">Detalhes</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📱 Vídeos curtos para redes sociais](gallery-social-pt.md) · [Voltar à galeria](../README_pt.md#menu) · [🎨 Animação e anime →](gallery-animation-pt.md)

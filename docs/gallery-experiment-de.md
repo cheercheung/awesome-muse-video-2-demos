@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · [es](gallery-experiment-es.md) · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · **de** · [fr](gallery-experiment-fr.md) · [tr](gallery-experiment-tr.md) · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (33)](browse-de.md#comparisons) · [Vollständige Prompts (53)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (55)](browse-de.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1716,6 +1716,27 @@
 </div><a href="https://x.com/NovaC2001"><div><sub>@NovaC2001</sub></div></a><a href="../usecases/de/893.md">Details</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-897"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.gif" alt="№ 897" width="100%">][mv-preview]
+
+<div>
+
+[<b>Eine Orange aus zwei Blick&#8203;winke&#8203;ln schäl&#8203;en</b>][mv-title]
+
+</div><a href="https://x.com/BenMildenhall"><div><sub>@BenMildenhall</sub></div></a><a href="../usecases/de/897.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-899"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.gif" alt="№ 899" width="100%">][mv-preview]
+
+<div>
+
+[<b>Ein Satz über einen Therm&#8203;obech&#8203;er in drei Varia&#8203;nten</b>][mv-title]
+
+</div><a href="https://x.com/LeoGabrielny"><div><sub>@LeoGabrielny</sub></div></a><a href="../usecases/de/899.md">Details</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🏛️ Dokumentationen und historische Nachstellungen](gallery-documentary-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [🤳 Videos im UGC-Stil →](gallery-ugc-de.md)

@@ -1,5 +1,9 @@
 # Case updates
 
+## 2027-01-02
+
+Four additions bring the collection to 900 cases. Compare [an orange-peeling video and its 3D reconstruction](../usecases/897.md), follow [a street football game](../usecases/898.md), or listen to [three models read the same line](../usecases/899.md). The last comparison includes the original prompt. The [office mockumentary](../usecases/900.md) includes the instruction that started the planning session with the directing agent.
+
 ## 2027-01-01
 
 Added 17 videos, including a [character card reveal](../usecases/881.md) with the original reference sheet and a [café conversation](../usecases/886.md) with a joke about typos. Both entries include the full prompt. A [football broadcast](../usecases/892.md) includes the prompt from the creator’s reply. See [two versions of a café visit](../usecases/893.md) stacked vertically in a single clip. The [animation gallery](../docs/gallery-animation-en.md) also has two stories about a blue-haired shopper and her Christmas visit.

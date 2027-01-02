@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "model": "Muse Video 2",
-  "updated_at": "2027-01-01",
-  "expected_public_visual_count": 972,
+  "updated_at": "2027-01-02",
+  "expected_public_visual_count": 978,
   "items": [
     {
       "id": "x-2133602561181856024",
@@ -7270,6 +7270,38 @@
       ]
     },
     {
+      "id": "x-2136199557889552555",
+      "title": "A street football game comes right up to the lens",
+      "takeaway": "Watch the camera dip toward the pavement just before a player runs into close-up.",
+      "body_notes": "A group of boys chase the ball between parked cars. One of them breaks away and grins into the lens. The camera swings up to a balcony, then drops back to street level.",
+      "date": "2026-12-24",
+      "source_url": "https://x.com/AIMevzulari/status/2136199557889552555",
+      "source_urls": [
+        "https://x.com/AIMevzulari/status/2136199557889552555"
+      ],
+      "dedup_key": "https://x.com/AIMevzulari/status/2136199557889552555",
+      "category": "category-social",
+      "content_file": "usecases/898.md",
+      "public_number": 898,
+      "type": "Demo",
+      "author_handle": "AIMevzulari",
+      "author_url": "https://x.com/AIMevzulari",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting"
+      ]
+    },
+    {
       "id": "x-2134011568538996853",
       "title": "A conversation on the sofa",
       "takeaway": "Compare the timing of the sideways glance.",
@@ -12866,6 +12898,43 @@
         "dialogue",
         "personification"
       ]
+    },
+    {
+      "id": "x-2136196531946684738",
+      "title": "A Christmas sweater in an office mockumentary",
+      "takeaway": "Watch the two men at the desk react to the sweater on the screen.",
+      "body_notes": "The filmmaker used Astra 6.3 to direct the scenes and Muse Video 2 to generate them through OpenRouter MCP. The prompt below starts the planning session with the agent. The individual shot instructions were not shared.",
+      "date": "2026-12-24",
+      "source_url": "https://x.com/KenTheRogers/status/2136196531946684738",
+      "source_urls": [
+        "https://x.com/KenTheRogers/status/2136196531946684738",
+        "https://x.com/KenTheRogers/status/2136196555669655886"
+      ],
+      "dedup_key": "https://x.com/KenTheRogers/status/2136196531946684738",
+      "category": "category-drama",
+      "content_file": "usecases/900.md",
+      "public_number": 900,
+      "type": "Demo",
+      "author_handle": "KenTheRogers",
+      "author_url": "https://x.com/KenTheRogers",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": false,
+      "tags": [
+        "acting",
+        "dialogue"
+      ],
+      "prompt": "let’s make a high quality mockumentary, start by researching what makes mockumentaries like The Office and Parks and Rec great as far as camera work, and then let’s work through a script together before using muse video 2 to make the actual scenes. Be a director and describe the scenes and character actions in detail, letting muse handle the intricacies of expressing those.",
+      "prompt_sha256": "409a1b5854159738e958c310e6c1963ceec57acc4770c75deafca240587436ca",
+      "prompt_source": "post"
     },
     {
       "id": "x-2133483783529615777",
@@ -28516,6 +28585,85 @@
       "tags": [
         "acting"
       ]
+    },
+    {
+      "id": "x-2136197002346263020",
+      "title": "Peeling an orange from two camera angles",
+      "takeaway": "Watch the fingers and the curl of the peel as the viewpoint changes.",
+      "body_notes": "The first video places Muse Video 2 above a 3D reconstruction made with Codex. The next two show the original clip and how Codex built the scene. Compare the glance toward the camera before the smile.",
+      "date": "2026-12-24",
+      "source_url": "https://x.com/BenMildenhall/status/2136197002346263020",
+      "source_urls": [
+        "https://x.com/BenMildenhall/status/2136197002346263020",
+        "https://x.com/BenMildenhall/status/2136197005362016333",
+        "https://x.com/BenMildenhall/status/2136197004128915764"
+      ],
+      "dedup_key": "https://x.com/BenMildenhall/status/2136197002346263020",
+      "category": "category-experiment",
+      "content_file": "usecases/897.md",
+      "public_number": 897,
+      "type": "Evaluation",
+      "author_handle": "BenMildenhall",
+      "author_url": "https://x.com/BenMildenhall",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c09731e077fd45.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3360777997c837.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3360777997c837.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/25f3fb635d2e5a.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/25f3fb635d2e5a.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 3,
+      "comparison": true,
+      "tags": [
+        "recreation"
+      ]
+    },
+    {
+      "id": "x-2136197678543355995",
+      "title": "Three takes on a single line about a travel mug",
+      "takeaway": "Listen for what happens after the last word in the script.",
+      "body_notes": "From left to right, the panels show Wan 3.0, Kling 4.0 and Muse Video 2. Each gets 15 seconds with the same prompt. The author ran each model once and reports that only the speaker on the right stopped at the scripted line.",
+      "date": "2026-12-24",
+      "source_url": "https://x.com/LeoGabrielny/status/2136197678543355995",
+      "source_urls": [
+        "https://x.com/LeoGabrielny/status/2136197678543355995",
+        "https://x.com/LeoGabrielny/status/2136197824522113518"
+      ],
+      "dedup_key": "https://x.com/LeoGabrielny/status/2136197678543355995",
+      "category": "category-experiment",
+      "content_file": "usecases/899.md",
+      "public_number": 899,
+      "type": "Evaluation",
+      "author_handle": "LeoGabrielny",
+      "author_url": "https://x.com/LeoGabrielny",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3265f28e57965b.mp4"
+        }
+      ],
+      "image_urls": [],
+      "expected_public_visual_count": 1,
+      "comparison": true,
+      "tags": [
+        "talking-avatar",
+        "acting"
+      ],
+      "prompt": "Vertical 9:16 candid iPhone UGC video, 15 seconds. A woman in her late 20s sits at a small kitchen table in the morning, holding a matte ceramic travel mug, talks to the front camera like a friend: \"Okay so I've been using this for a week and I'm obsessed.\" Natural window light, phone mic audio, slight handheld wobble, real skin texture, no music.",
+      "prompt_sha256": "26c2d88092cbc7097beee52ac93b31fdd1ec59085ac095d9782f0f508e52cd6c",
+      "prompt_source": "post"
     }
   ]
 }

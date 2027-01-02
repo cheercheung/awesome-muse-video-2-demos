@@ -4,23 +4,23 @@
 
 Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que indican las técnicas utilizadas. Haz clic en el título para ver los detalles.
 
-- [Avatares que hablan a cámara](#tag-talking-avatar) (55)
-- [Interpretación de personajes](#tag-acting) (136)
-- [Diálogos en grupo](#tag-dialogue) (71)
+- [Avatares que hablan a cámara](#tag-talking-avatar) (56)
+- [Interpretación de personajes](#tag-acting) (139)
+- [Diálogos en grupo](#tag-dialogue) (72)
 - [Continuidad narrativa](#tag-serial) (156)
 - [Escenas de acción](#tag-action) (136)
 - [Personificación](#tag-personification) (71)
 - [Cómics animados](#tag-comics) (15)
-- [Recreación de vídeos](#tag-recreation) (11)
+- [Recreación de vídeos](#tag-recreation) (12)
 - [Transformación de vídeos](#tag-remix) (15)
 - [Montaje al ritmo de la música](#tag-beat-sync) (10)
-- [Comparativas de modelos](#comparisons) (33)
-- [Instrucciones de generación completas](#prompts) (53)
+- [Comparativas de modelos](#comparisons) (35)
+- [Instrucciones de generación completas](#prompts) (55)
 - [Sin etiquetas](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Avatares que hablan a cámara (55)
+## Avatares que hablan a cámara (56)
 
 - [5 · Tres selfis en pleno paseo](../usecases/es/005.md)
 - [12 · Un guion para selfi, dos interpretaciones](../usecases/es/012.md)
@@ -77,12 +77,13 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [285 · Una interrupción en plena crónica callejera](../usecases/es/285.md)
 - [602 · Reseña de una pizza junto al horno](../usecases/es/602.md)
 - [862 · Cuidado facial ante el móvil](../usecases/es/862.md)
+- [899 · Una frase sobre un vaso térmico en tres tomas](../usecases/es/899.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="tag-acting"></a>
 
-## Interpretación de personajes (136)
+## Interpretación de personajes (139)
 
 - [12 · Un guion para selfi, dos interpretaciones](../usecases/es/012.md)
 - [13 · Una conversación en el sofá](../usecases/es/013.md)
@@ -220,12 +221,15 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [893 · Un cruasán y dos vídeos en una cafetería](../usecases/es/893.md)
 - [895 · Una ballena junto a la ventanilla](../usecases/es/895.md)
 - [896 · Santa en el turno de noche](../usecases/es/896.md)
+- [898 · Un partido callejero a un palmo de la cámara](../usecases/es/898.md)
+- [899 · Una frase sobre un vaso térmico en tres tomas](../usecases/es/899.md)
+- [900 · Un jersey navideño en un falso documental de oficina](../usecases/es/900.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Diálogos en grupo (71)
+## Diálogos en grupo (72)
 
 - [13 · Una conversación en el sofá](../usecases/es/013.md)
 - [50 · Dos chefs discuten por las cebollas](../usecases/es/050.md)
@@ -298,6 +302,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [886 · Una risa se adelanta en el café](../usecases/es/886.md)
 - [891 · Un regalo para el jefe final](../usecases/es/891.md)
 - [894 · Un gato organiza la cena navideña](../usecases/es/894.md)
+- [900 · Un jersey navideño en un falso documental de oficina](../usecases/es/900.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
@@ -709,7 +714,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="tag-recreation"></a>
 
-## Recreación de vídeos (11)
+## Recreación de vídeos (12)
 
 - [46 · Cambio de reparto plano a plano](../usecases/es/046.md)
 - [48 · Un drama de cinco minutos inspirado en un anuncio](../usecases/es/048.md)
@@ -722,6 +727,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [227 · Una fórmula conocida para presentar un producto nuevo](../usecases/es/227.md)
 - [464 · Una cabecera de comedia para otra familia](../usecases/es/464.md)
 - [892 · De un selfi a un gol televisado](../usecases/es/892.md)
+- [897 · Pelar una naranja desde dos ángulos](../usecases/es/897.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
@@ -766,7 +772,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="comparisons"></a>
 
-## Comparativas de modelos (33)
+## Comparativas de modelos (35)
 
 - [1 · Saltos de cuerda, un tropiezo y un trago](../usecases/es/001.md)
 - [2 · Llamas en el wok y esgrima con seis modelos](../usecases/es/002.md)
@@ -801,12 +807,14 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [863 · Dos modelos recrean la misma carrera nocturna](../usecases/es/863.md)
 - [864 · Cuatro modelos entre una pelea y un ascensor](../usecases/es/864.md)
 - [893 · Un cruasán y dos vídeos en una cafetería](../usecases/es/893.md)
+- [897 · Pelar una naranja desde dos ángulos](../usecases/es/897.md)
+- [899 · Una frase sobre un vaso térmico en tres tomas](../usecases/es/899.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="prompts"></a>
 
-## Instrucciones de generación completas (53)
+## Instrucciones de generación completas (55)
 
 - [1 · Saltos de cuerda, un tropiezo y un trago](../usecases/es/001.md)
 - [37 · Seis referencias de moda ante la Torre Eiffel](../usecases/es/037.md)
@@ -861,6 +869,8 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [881 · Una carrera que revela una carta rara](../usecases/es/881.md)
 - [886 · Una risa se adelanta en el café](../usecases/es/886.md)
 - [892 · De un selfi a un gol televisado](../usecases/es/892.md)
+- [899 · Una frase sobre un vaso térmico en tres tomas](../usecases/es/899.md)
+- [900 · Un jersey navideño en un falso documental de oficina](../usecases/es/900.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 

@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · **tr** · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · [ru](gallery-social-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (33)](browse-tr.md#comparisons) · [Tam istemler (53)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (35)](browse-tr.md#comparisons) · [Tam istemler (55)](browse-tr.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1499,6 +1499,17 @@
 </div><a href="https://x.com/petrroyce"><div><sub>@petrroyce</sub></div></a><a href="../usecases/tr/896.md">Detay</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-898"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.gif" alt="№ 898" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sokak maçın&#8203;dan kamer&#8203;aya koşan çocuk</b>][mv-title]
+
+</div><a href="https://x.com/AIMevzulari"><div><sub>@AIMevzulari</sub></div></a><a href="../usecases/tr/898.md">Detay</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📣 Marka tanıtımı](gallery-brand-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🎬 Filmler ve kısa diziler →](gallery-drama-tr.md)

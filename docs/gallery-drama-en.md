@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (33)](browse-en.md#comparisons) · [Full prompts (53)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (55)](browse-en.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1809,6 +1809,17 @@
 </div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/894.md">Details</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-900"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.gif" alt="№ 900" width="100%">][mv-preview]
+
+<div>
+
+[<b>A Chris&#8203;tmas sweat&#8203;er in an office mocku&#8203;menta&#8203;ry</b>][mv-title]
+
+</div><a href="https://x.com/KenTheRogers"><div><sub>@KenTheRogers</sub></div></a><a href="../usecases/900.md">Details</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📱 Social shorts](gallery-social-en.md) · [Back to gallery](../README.md#menu) · [🎨 Animation and anime →](gallery-animation-en.md)

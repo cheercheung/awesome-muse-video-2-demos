@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · [ru](gallery-social-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (33)](browse-en.md#comparisons) · [Full prompts (53)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (55)](browse-en.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1499,6 +1499,17 @@
 </div><a href="https://x.com/petrroyce"><div><sub>@petrroyce</sub></div></a><a href="../usecases/896.md">Details</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-898"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d04199c2c1eb9a.gif" alt="№ 898" width="100%">][mv-preview]
+
+<div>
+
+[<b>A street footb&#8203;all game comes right up to the lens</b>][mv-title]
+
+</div><a href="https://x.com/AIMevzulari"><div><sub>@AIMevzulari</sub></div></a><a href="../usecases/898.md">Details</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📣 Brand campaigns](gallery-brand-en.md) · [Back to gallery](../README.md#menu) · [🎬 Film and short drama →](gallery-drama-en.md)

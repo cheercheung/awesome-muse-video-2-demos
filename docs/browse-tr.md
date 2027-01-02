@@ -4,23 +4,23 @@
 
 Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taşıyabilir. Ayrıntıları görmek için başlığa tıklayın.
 
-- [Kameraya konuşan dijital karakterler](#tag-talking-avatar) (55)
-- [Karakter oyunculuğu](#tag-acting) (136)
-- [Çok kişili diyaloglar](#tag-dialogue) (71)
+- [Kameraya konuşan dijital karakterler](#tag-talking-avatar) (56)
+- [Karakter oyunculuğu](#tag-acting) (139)
+- [Çok kişili diyaloglar](#tag-dialogue) (72)
 - [Birbirini izleyen sahneler](#tag-serial) (156)
 - [Aksiyon sahneleri](#tag-action) (136)
 - [Kişileştirme](#tag-personification) (71)
 - [Çizgi romanları canlandırma](#tag-comics) (15)
-- [Videoyu yeniden çekme](#tag-recreation) (11)
+- [Videoyu yeniden çekme](#tag-recreation) (12)
 - [Videoyu dönüştürme](#tag-remix) (15)
 - [Müziğin ritmine göre kurgu](#tag-beat-sync) (10)
-- [Model karşılaştırmaları](#comparisons) (33)
-- [Tam istemler](#prompts) (53)
+- [Model karşılaştırmaları](#comparisons) (35)
+- [Tam istemler](#prompts) (55)
 - [Etiketsiz](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Kameraya konuşan dijital karakterler (55)
+## Kameraya konuşan dijital karakterler (56)
 
 - [5 · Yürürken üç özçekim](../usecases/tr/005.md)
 - [12 · Tek özçekim metni, iki anlatım](../usecases/tr/012.md)
@@ -77,12 +77,13 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [285 · Sokak haberine beklenmedik müdahale](../usecases/tr/285.md)
 - [602 · Fırının yanında pizza değerlendirmesi](../usecases/tr/602.md)
 - [862 · Telefon karşısında cilt bakımı](../usecases/tr/862.md)
+- [899 · Termos bardakla ilgili tek cümlenin üç yorumu](../usecases/tr/899.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-acting"></a>
 
-## Karakter oyunculuğu (136)
+## Karakter oyunculuğu (139)
 
 - [12 · Tek özçekim metni, iki anlatım](../usecases/tr/012.md)
 - [13 · Kanepede sohbet](../usecases/tr/013.md)
@@ -220,12 +221,15 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [893 · Bir kruvasan ve iki kafe videosu](../usecases/tr/893.md)
 - [895 · Tren penceresinde bir balina](../usecases/tr/895.md)
 - [896 · Noel Baba gece vardiyasında](../usecases/tr/896.md)
+- [898 · Sokak maçından kameraya koşan çocuk](../usecases/tr/898.md)
+- [899 · Termos bardakla ilgili tek cümlenin üç yorumu](../usecases/tr/899.md)
+- [900 · Ofiste geçen bir sahte belgeselde Noel kazağı](../usecases/tr/900.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Çok kişili diyaloglar (71)
+## Çok kişili diyaloglar (72)
 
 - [13 · Kanepede sohbet](../usecases/tr/013.md)
 - [50 · Soğan tartışmasına giren iki aşçı](../usecases/tr/050.md)
@@ -298,6 +302,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [886 · Kafede erken gelen kahkaha](../usecases/tr/886.md)
 - [891 · Son bölümün canavarına teslimat](../usecases/tr/891.md)
 - [894 · Noel yemeğini üstlenen kedi](../usecases/tr/894.md)
+- [900 · Ofiste geçen bir sahte belgeselde Noel kazağı](../usecases/tr/900.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -709,7 +714,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="tag-recreation"></a>
 
-## Videoyu yeniden çekme (11)
+## Videoyu yeniden çekme (12)
 
 - [46 · Oyuncuları plan plan değiştirmek](../usecases/tr/046.md)
 - [48 · Bir reklamdan beş dakikalık drama](../usecases/tr/048.md)
@@ -722,6 +727,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [227 · Yeni ürüne tanıdık sunum](../usecases/tr/227.md)
 - [464 · Başka bir aileye durum komedisi jeneriği](../usecases/tr/464.md)
 - [892 · Özçekimden televizyonda gol sevincine](../usecases/tr/892.md)
+- [897 · İki açıdan portakal soyma](../usecases/tr/897.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
@@ -766,7 +772,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="comparisons"></a>
 
-## Model karşılaştırmaları (33)
+## Model karşılaştırmaları (35)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [2 · Altı modelde wok alevleri ve kılıç dövüşü](../usecases/tr/002.md)
@@ -801,12 +807,14 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [863 · İki modelle aynı akşam koşusu](../usecases/tr/863.md)
 - [864 · Dört modelle dövüş ve asansör sahneleri](../usecases/tr/864.md)
 - [893 · Bir kruvasan ve iki kafe videosu](../usecases/tr/893.md)
+- [897 · İki açıdan portakal soyma](../usecases/tr/897.md)
+- [899 · Termos bardakla ilgili tek cümlenin üç yorumu](../usecases/tr/899.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="prompts"></a>
 
-## Tam istemler (53)
+## Tam istemler (55)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [37 · Eyfel Kulesi önünde altı moda referansı](../usecases/tr/037.md)
@@ -861,6 +869,8 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [881 · Koşunun sonunda çıkan nadir karakter kartı](../usecases/tr/881.md)
 - [886 · Kafede erken gelen kahkaha](../usecases/tr/886.md)
 - [892 · Özçekimden televizyonda gol sevincine](../usecases/tr/892.md)
+- [899 · Termos bardakla ilgili tek cümlenin üç yorumu](../usecases/tr/899.md)
+- [900 · Ofiste geçen bir sahte belgeselde Noel kazağı](../usecases/tr/900.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 

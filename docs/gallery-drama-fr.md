@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · **fr** · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (33)](browse-fr.md#comparisons) · [Consignes de génération complètes (53)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (35)](browse-fr.md#comparisons) · [Consignes de génération complètes (55)](browse-fr.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1809,6 +1809,17 @@
 </div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/fr/894.md">Détails</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-900"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93228e417dcc45.gif" alt="№ 900" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un pull de Noël dans un faux docum&#8203;entai&#8203;re au bureau</b>][mv-title]
+
+</div><a href="https://x.com/KenTheRogers"><div><sub>@KenTheRogers</sub></div></a><a href="../usecases/fr/900.md">Détails</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📱 Vidéos courtes pour les réseaux sociaux](gallery-social-fr.md) · [Retour à la galerie](../README_fr.md#menu) · [🎨 Animation et anime →](gallery-animation-fr.md)

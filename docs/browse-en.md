@@ -4,23 +4,23 @@
 
 Each example has one primary use and can have several technique tags. Select a title to open its case page.
 
-- [Talking avatars](#tag-talking-avatar) (55)
-- [Character acting](#tag-acting) (136)
-- [Group dialogue](#tag-dialogue) (71)
+- [Talking avatars](#tag-talking-avatar) (56)
+- [Character acting](#tag-acting) (139)
+- [Group dialogue](#tag-dialogue) (72)
 - [Continuous storytelling](#tag-serial) (156)
 - [Action choreography](#tag-action) (136)
 - [Personification](#tag-personification) (71)
 - [Animated comics](#tag-comics) (15)
-- [Video recreation](#tag-recreation) (11)
+- [Video recreation](#tag-recreation) (12)
 - [Video remixing](#tag-remix) (15)
 - [Editing to the beat](#tag-beat-sync) (10)
-- [Model comparisons](#comparisons) (33)
-- [Full prompts](#prompts) (53)
+- [Model comparisons](#comparisons) (35)
+- [Full prompts](#prompts) (55)
 - [No technique tag](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Talking avatars (55)
+## Talking avatars (56)
 
 - [5 · Three takes on a walking selfie](../usecases/005.md)
 - [12 · One selfie script, two deliveries](../usecases/012.md)
@@ -77,12 +77,13 @@ Each example has one primary use and can have several technique tags. Select a t
 - [285 · An interruption during a street report](../usecases/285.md)
 - [602 · A pizza review beside the oven](../usecases/602.md)
 - [862 · A skincare routine at arm’s length](../usecases/862.md)
+- [899 · Three takes on a single line about a travel mug](../usecases/899.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-acting"></a>
 
-## Character acting (136)
+## Character acting (139)
 
 - [12 · One selfie script, two deliveries](../usecases/012.md)
 - [13 · A conversation on the sofa](../usecases/013.md)
@@ -220,12 +221,15 @@ Each example has one primary use and can have several technique tags. Select a t
 - [893 · One croissant, two café videos](../usecases/893.md)
 - [895 · A whale at the train window](../usecases/895.md)
 - [896 · Santa on the night shift](../usecases/896.md)
+- [898 · A street football game comes right up to the lens](../usecases/898.md)
+- [899 · Three takes on a single line about a travel mug](../usecases/899.md)
+- [900 · A Christmas sweater in an office mockumentary](../usecases/900.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Group dialogue (71)
+## Group dialogue (72)
 
 - [13 · A conversation on the sofa](../usecases/013.md)
 - [50 · Two chefs argue about onions](../usecases/050.md)
@@ -298,6 +302,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [886 · A café joke lands a beat early](../usecases/886.md)
 - [891 · Santa delivers to the final boss](../usecases/891.md)
 - [894 · A cat takes charge of Christmas dinner](../usecases/894.md)
+- [900 · A Christmas sweater in an office mockumentary](../usecases/900.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -709,7 +714,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="tag-recreation"></a>
 
-## Video recreation (11)
+## Video recreation (12)
 
 - [46 · Recasting a video one shot at a time](../usecases/046.md)
 - [48 · A five-minute drama from a reference ad](../usecases/048.md)
@@ -722,6 +727,7 @@ Each example has one primary use and can have several technique tags. Select a t
 - [227 · A familiar pitch for a new product](../usecases/227.md)
 - [464 · A sitcom opening for a different family](../usecases/464.md)
 - [892 · A selfie becomes a televised goal](../usecases/892.md)
+- [897 · Peeling an orange from two camera angles](../usecases/897.md)
 
 [↑ Back to gallery](../README.md#menu)
 
@@ -766,7 +772,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="comparisons"></a>
 
-## Model comparisons (33)
+## Model comparisons (35)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [2 · Wok fire and swordplay across six models](../usecases/002.md)
@@ -801,12 +807,14 @@ Each example has one primary use and can have several technique tags. Select a t
 - [863 · Two models follow the same evening run](../usecases/863.md)
 - [864 · Four models take the fight and elevator tests](../usecases/864.md)
 - [893 · One croissant, two café videos](../usecases/893.md)
+- [897 · Peeling an orange from two camera angles](../usecases/897.md)
+- [899 · Three takes on a single line about a travel mug](../usecases/899.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="prompts"></a>
 
-## Full prompts (53)
+## Full prompts (55)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [37 · Six fashion references in front of the Eiffel Tower](../usecases/037.md)
@@ -861,6 +869,8 @@ Each example has one primary use and can have several technique tags. Select a t
 - [881 · A sprint ends in a rare character card](../usecases/881.md)
 - [886 · A café joke lands a beat early](../usecases/886.md)
 - [892 · A selfie becomes a televised goal](../usecases/892.md)
+- [899 · Three takes on a single line about a travel mug](../usecases/899.md)
+- [900 · A Christmas sweater in an office mockumentary](../usecases/900.md)
 
 [↑ Back to gallery](../README.md#menu)
 

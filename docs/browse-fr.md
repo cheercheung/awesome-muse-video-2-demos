@@ -4,23 +4,23 @@
 
 Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes décrivant les techniques employées. Cliquez sur le titre pour voir les détails.
 
-- [Avatars qui parlent face caméra](#tag-talking-avatar) (55)
-- [Jeu d’acteur](#tag-acting) (136)
-- [Conversations à plusieurs](#tag-dialogue) (71)
+- [Avatars qui parlent face caméra](#tag-talking-avatar) (56)
+- [Jeu d’acteur](#tag-acting) (139)
+- [Conversations à plusieurs](#tag-dialogue) (72)
 - [Continuité narrative](#tag-serial) (156)
 - [Scènes d’action](#tag-action) (136)
 - [Personnification](#tag-personification) (71)
 - [BD animées](#tag-comics) (15)
-- [Recréation de vidéos](#tag-recreation) (11)
+- [Recréation de vidéos](#tag-recreation) (12)
 - [Transformation de vidéos](#tag-remix) (15)
 - [Montage au rythme de la musique](#tag-beat-sync) (10)
-- [Comparatifs de modèles](#comparisons) (33)
-- [Consignes de génération complètes](#prompts) (53)
+- [Comparatifs de modèles](#comparisons) (35)
+- [Consignes de génération complètes](#prompts) (55)
 - [Sans étiquette](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Avatars qui parlent face caméra (55)
+## Avatars qui parlent face caméra (56)
 
 - [5 · Trois versions d’un selfie en marchant](../usecases/fr/005.md)
 - [12 · Un texte de selfie, deux interprétations](../usecases/fr/012.md)
@@ -77,12 +77,13 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [285 · Un reportage de rue interrompu](../usecases/fr/285.md)
 - [602 · Une critique de pizza près du four](../usecases/fr/602.md)
 - [862 · Des soins du visage devant le téléphone](../usecases/fr/862.md)
+- [899 · Trois versions d’une réplique sur un mug de voyage](../usecases/fr/899.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-acting"></a>
 
-## Jeu d’acteur (136)
+## Jeu d’acteur (139)
 
 - [12 · Un texte de selfie, deux interprétations](../usecases/fr/012.md)
 - [13 · Une conversation sur le canapé](../usecases/fr/013.md)
@@ -220,12 +221,15 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [893 · Un croissant et deux vidéos au café](../usecases/fr/893.md)
 - [895 · Une baleine à la fenêtre du train](../usecases/fr/895.md)
 - [896 · La tournée de nuit du père Noël](../usecases/fr/896.md)
+- [898 · Un match de foot de rue au ras de l’objectif](../usecases/fr/898.md)
+- [899 · Trois versions d’une réplique sur un mug de voyage](../usecases/fr/899.md)
+- [900 · Un pull de Noël dans un faux documentaire au bureau](../usecases/fr/900.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Conversations à plusieurs (71)
+## Conversations à plusieurs (72)
 
 - [13 · Une conversation sur le canapé](../usecases/fr/013.md)
 - [50 · Deux chefs se disputent à propos des oignons](../usecases/fr/050.md)
@@ -298,6 +302,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [886 · Un rire en avance au café](../usecases/fr/886.md)
 - [891 · Un colis pour le boss final](../usecases/fr/891.md)
 - [894 · Un chat organise le dîner de Noël](../usecases/fr/894.md)
+- [900 · Un pull de Noël dans un faux documentaire au bureau](../usecases/fr/900.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -709,7 +714,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="tag-recreation"></a>
 
-## Recréation de vidéos (11)
+## Recréation de vidéos (12)
 
 - [46 · Changer la distribution d’une vidéo plan par plan](../usecases/fr/046.md)
 - [48 · Un drame de cinq minutes inspiré d’une publicité](../usecases/fr/048.md)
@@ -722,6 +727,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [227 · Un argumentaire familier pour un nouveau produit](../usecases/fr/227.md)
 - [464 · Un générique de comédie pour une autre famille](../usecases/fr/464.md)
 - [892 · Un selfie pour marquer un but à la télévision](../usecases/fr/892.md)
+- [897 · Une orange épluchée sous deux angles](../usecases/fr/897.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
@@ -766,7 +772,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="comparisons"></a>
 
-## Comparatifs de modèles (33)
+## Comparatifs de modèles (35)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [2 · Flammes au wok et escrime avec six modèles](../usecases/fr/002.md)
@@ -801,12 +807,14 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [863 · Deux modèles filment la même course du soir](../usecases/fr/863.md)
 - [864 · Quatre modèles entre combat et ascenseur](../usecases/fr/864.md)
 - [893 · Un croissant et deux vidéos au café](../usecases/fr/893.md)
+- [897 · Une orange épluchée sous deux angles](../usecases/fr/897.md)
+- [899 · Trois versions d’une réplique sur un mug de voyage](../usecases/fr/899.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="prompts"></a>
 
-## Consignes de génération complètes (53)
+## Consignes de génération complètes (55)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [37 · Six références de mode devant la tour Eiffel](../usecases/fr/037.md)
@@ -861,6 +869,8 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [881 · Une carte rare au bout du sprint](../usecases/fr/881.md)
 - [886 · Un rire en avance au café](../usecases/fr/886.md)
 - [892 · Un selfie pour marquer un but à la télévision](../usecases/fr/892.md)
+- [899 · Trois versions d’une réplique sur un mug de voyage](../usecases/fr/899.md)
+- [900 · Un pull de Noël dans un faux documentaire au bureau](../usecases/fr/900.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 

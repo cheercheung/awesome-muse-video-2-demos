@@ -4,23 +4,23 @@
 
 Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die verwendeten Techniken haben. Klicke auf den Titel, um die Details zu sehen.
 
-- [Sprechende Avatare vor der Kamera](#tag-talking-avatar) (55)
-- [Rollendarstellung](#tag-acting) (136)
-- [Gespräche mit mehreren Personen](#tag-dialogue) (71)
+- [Sprechende Avatare vor der Kamera](#tag-talking-avatar) (56)
+- [Rollendarstellung](#tag-acting) (139)
+- [Gespräche mit mehreren Personen](#tag-dialogue) (72)
 - [Fortlaufende Handlung](#tag-serial) (156)
 - [Actionszenen](#tag-action) (136)
 - [Personifizierung](#tag-personification) (71)
 - [Animierte Comics](#tag-comics) (15)
-- [Videos nachstellen](#tag-recreation) (11)
+- [Videos nachstellen](#tag-recreation) (12)
 - [Videos umgestalten](#tag-remix) (15)
 - [Schnitt im Takt der Musik](#tag-beat-sync) (10)
-- [Modellvergleiche](#comparisons) (33)
-- [Vollständige Prompts](#prompts) (53)
+- [Modellvergleiche](#comparisons) (35)
+- [Vollständige Prompts](#prompts) (55)
 - [Ohne Tags](#untagged) (357)
 
 <a id="tag-talking-avatar"></a>
 
-## Sprechende Avatare vor der Kamera (55)
+## Sprechende Avatare vor der Kamera (56)
 
 - [5 · Drei Selfies im Gehen](../usecases/de/005.md)
 - [12 · Ein Selfie-Text, zwei Vortragsweisen](../usecases/de/012.md)
@@ -77,12 +77,13 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [285 · Störung bei einer Straßenreportage](../usecases/de/285.md)
 - [602 · Pizzatest direkt am Ofen](../usecases/de/602.md)
 - [862 · Hautpflege vor der Handykamera](../usecases/de/862.md)
+- [899 · Ein Satz über einen Thermobecher in drei Varianten](../usecases/de/899.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-acting"></a>
 
-## Rollendarstellung (136)
+## Rollendarstellung (139)
 
 - [12 · Ein Selfie-Text, zwei Vortragsweisen](../usecases/de/012.md)
 - [13 · Ein Gespräch auf dem Sofa](../usecases/de/013.md)
@@ -220,12 +221,15 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [893 · Ein Croissant und zwei Cafébesuche](../usecases/de/893.md)
 - [895 · Ein Wal am Zugfenster](../usecases/de/895.md)
 - [896 · Nachtschicht beim Weihnachtsmann](../usecases/de/896.md)
+- [898 · Beim Straßenfußball ganz nah an der Kamera](../usecases/de/898.md)
+- [899 · Ein Satz über einen Thermobecher in drei Varianten](../usecases/de/899.md)
+- [900 · Ein Weihnachtspullover in einer Büro-Mockumentary](../usecases/de/900.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="tag-dialogue"></a>
 
-## Gespräche mit mehreren Personen (71)
+## Gespräche mit mehreren Personen (72)
 
 - [13 · Ein Gespräch auf dem Sofa](../usecases/de/013.md)
 - [50 · Zwei Köche streiten über Zwiebeln](../usecases/de/050.md)
@@ -298,6 +302,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [886 · Im Café kommt das Lachen zu früh](../usecases/de/886.md)
 - [891 · Ein Paket für den Endgegner](../usecases/de/891.md)
 - [894 · Eine Katze übernimmt das Weihnachtsessen](../usecases/de/894.md)
+- [900 · Ein Weihnachtspullover in einer Büro-Mockumentary](../usecases/de/900.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -709,7 +714,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="tag-recreation"></a>
 
-## Videos nachstellen (11)
+## Videos nachstellen (12)
 
 - [46 · Ein Video Einstellung für Einstellung neu besetzen](../usecases/de/046.md)
 - [48 · Fünf Minuten Drama nach einer Werbevorlage](../usecases/de/048.md)
@@ -722,6 +727,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [227 · Ein neues Produkt im vertrauten Format](../usecases/de/227.md)
 - [464 · Ein Sitcom-Vorspann für eine andere Familie](../usecases/de/464.md)
 - [892 · Vom Selfie zum Tor im Fernsehen](../usecases/de/892.md)
+- [897 · Eine Orange aus zwei Blickwinkeln schälen](../usecases/de/897.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
@@ -766,7 +772,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="comparisons"></a>
 
-## Modellvergleiche (33)
+## Modellvergleiche (35)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [2 · Sechs Modelle für Wokfeuer und Schwertkampf](../usecases/de/002.md)
@@ -801,12 +807,14 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [863 · Zwei Modelle zeigen denselben Abendlauf](../usecases/de/863.md)
 - [864 · Vier Modelle im Kampf und im Aufzug](../usecases/de/864.md)
 - [893 · Ein Croissant und zwei Cafébesuche](../usecases/de/893.md)
+- [897 · Eine Orange aus zwei Blickwinkeln schälen](../usecases/de/897.md)
+- [899 · Ein Satz über einen Thermobecher in drei Varianten](../usecases/de/899.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="prompts"></a>
 
-## Vollständige Prompts (53)
+## Vollständige Prompts (55)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [37 · Sechs Modevorlagen vor dem Eiffelturm](../usecases/de/037.md)
@@ -861,6 +869,8 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [881 · Nach dem Sprint erscheint eine seltene Karte](../usecases/de/881.md)
 - [886 · Im Café kommt das Lachen zu früh](../usecases/de/886.md)
 - [892 · Vom Selfie zum Tor im Fernsehen](../usecases/de/892.md)
+- [899 · Ein Satz über einen Thermobecher in drei Varianten](../usecases/de/899.md)
+- [900 · Ein Weihnachtspullover in einer Büro-Mockumentary](../usecases/de/900.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
