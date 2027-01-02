@@ -2,7 +2,7 @@
 
 ## 2027-01-02
 
-This first group adds 419 examples in eleven languages, bringing the total to 1,320.
+Added 1,214 examples across the twelve scene galleries, including 90 model comparisons and 123 complete prompts. [Case 1957](../usecases/1957.md) follows a fight in one continuous shot, with the original prompt and four reference images. [Case 1574](../usecases/1574.md) follows a rescue at sea in *Blue Box*.
 
 [Case 901](../usecases/901.md) follows a white cat across a roof at sunset. The author shares six illustrated guides and a complete prompt for planning the shot.
 

@@ -2,7 +2,7 @@
 
 [Video gallery](../README.md) · [CSV](use-cases.csv) · [JSON](use-cases.json)
 
-1320 cases from 1460 public posts. Select a title to see the example, or a post number to open its source.
+2115 cases from 2426 public posts. Select a title to see the example, or a post number to open its source.
 
 ## 🤳 UGC content
 
@@ -116,6 +116,115 @@
 | 1299 | [Winter scene · Footsteps · 30 seconds](../usecases/1299.md) | [@follow8801](https://x.com/follow8801) | 2026-12-26 | [1](https://x.com/follow8801/status/2136734841219723353) |
 | 1302 | [After dark · Dance steps](../usecases/1302.md) | [@iambiluchan](https://x.com/iambiluchan) | 2026-12-26 | [1](https://x.com/iambiluchan/status/2136712558040207533) |
 | 1306 | [Face in frame · Turning (0:15)](../usecases/1306.md) | [@FioreGloves](https://x.com/FioreGloves) | 2026-12-26 | [1](https://x.com/FioreGloves/status/2136699660907786461) |
+| 1330 | [Fashion look · Holding a pose · 15 seconds](../usecases/1330.md) | [@ariferdieansyah](https://x.com/ariferdieansyah) | 2026-12-25 | [1](https://x.com/ariferdieansyah/status/2136520439786828018) |
+| 1334 | [Holiday gifts · Transformation](../usecases/1334.md) | [@mirai_ai2050](https://x.com/mirai_ai2050) | 2026-12-25 | [1](https://x.com/mirai_ai2050/status/2136475162770116637) |
+| 1339 | [Face in frame · Gaze (0:05)](../usecases/1339.md) | [@luccaaiart](https://x.com/luccaaiart) | 2026-12-25 | [1](https://x.com/luccaaiart/status/2136463976988897292) |
+| 1368 | [Face in frame · Turning (0:09.9)](../usecases/1368.md) | [@KishenArt](https://x.com/KishenArt) | 2026-12-25 | [1](https://x.com/KishenArt/status/2136347198556373051) · [2](https://x.com/KishenArt/status/2136394856910225580) |
+| 1373 | [In the garden · Selfie framing · 10 seconds](../usecases/1373.md) | [@Allin1828](https://x.com/Allin1828) | 2026-12-25 | [1](https://x.com/Allin1828/status/2136311975248302349) · [2](https://x.com/Allin1828/status/2136311978205303123) |
+| 1403 | [Face in frame · Small gestures](../usecases/1403.md) | [@vip_laosiji](https://x.com/vip_laosiji) | 2026-12-24 | [1](https://x.com/vip_laosiji/status/2136114179618824605) |
+| 1449 | [By the sea · A shift in angle](../usecases/1449.md) | [@EmyBeyondBeauty](https://x.com/EmyBeyondBeauty) | 2026-12-23 | [1](https://x.com/EmyBeyondBeauty/status/2135754800537149539) |
+| 1461 | [In the kitchen · Step by step · 28.7 seconds](../usecases/1461.md) | [@Alexneyef](https://x.com/Alexneyef) | 2026-12-22 | [1](https://x.com/Alexneyef/status/2135394517759009007) |
+| 1462 | [Interior scene · Spoken lines · 15 seconds](../usecases/1462.md) | [@3NIHAL](https://x.com/3NIHAL) | 2026-12-19 | [1](https://x.com/3NIHAL/status/2134169311858352547) |
+| 1467 | [Face in frame · Spoken lines · 53.4 seconds](../usecases/1467.md) | [@whitehatmrr](https://x.com/whitehatmrr) | 2026-12-31 | [1](https://x.com/whitehatmrr/status/2138651513618616386) · [2](https://x.com/FabianDivi70552/status/2139102767280996733) |
+| 1468 | [Around the table · Speaking (0:15)](../usecases/1468.md) | [@quilkes_dev](https://x.com/quilkes_dev) | 2027-01-01 | [1](https://x.com/quilkes_dev/status/2139087333307666509) |
+| 1482 | [Fashion look · Transformation · 11.8 seconds](../usecases/1482.md) | [@overhaulscales](https://x.com/overhaulscales) | 2026-12-31 | [1](https://x.com/overhaulscales/status/2138748704089886877) |
+| 1497 | [Beauty close-up · Step by step · 10 seconds](../usecases/1497.md) | [@VibloAI](https://x.com/VibloAI) | 2026-12-30 | [1](https://x.com/VibloAI/status/2138410074527678926) |
+| 1505 | [Cityscape · A shift in angle](../usecases/1505.md) | [@DarthSsirc](https://x.com/DarthSsirc) | 2026-12-30 | [1](https://x.com/DarthSsirc/status/2138384632987242524) |
+| 1512 | [Workout · Step by step](../usecases/1512.md) | [@chrisonss](https://x.com/chrisonss) | 2026-12-30 | [1](https://x.com/chrisonss/status/2138374178398998896) |
+| 1518 | [Beauty close-up · Selfie framing · 15 seconds](../usecases/1518.md) | [@simonecanciello](https://x.com/simonecanciello) | 2026-12-30 | [1](https://x.com/simonecanciello/status/2138364230340600060) |
+| 1519 | [Beauty close-up · Step by step · 28 seconds](../usecases/1519.md) | [@FakeUGC](https://x.com/FakeUGC) | 2026-12-30 | [1](https://x.com/FakeUGC/status/2138364141794660805) |
+| 1523 | [Fashion look · A shift in angle · 30 seconds](../usecases/1523.md) | [@lopez_gillopez](https://x.com/lopez_gillopez) | 2026-12-30 | [1](https://x.com/lopez_gillopez/status/2138352673774776819) |
+| 1525 | [Beauty close-up · Step by step · 30 seconds](../usecases/1525.md) | [@murodovsultan](https://x.com/murodovsultan) | 2026-12-30 | [1](https://x.com/murodovsultan/status/2138346435795906992) |
+| 1526 | [At work · Step by step](../usecases/1526.md) | [@maxxmalist](https://x.com/maxxmalist) | 2026-12-30 | [1](https://x.com/maxxmalist/status/2138345856608751948) |
+| 1527 | [Training session · Step by step · 20.4 seconds](../usecases/1527.md) | [@murodovsultan](https://x.com/murodovsultan) | 2026-12-30 | [1](https://x.com/murodovsultan/status/2138345080402657365) |
+| 1531 | [On the phone · Spoken lines · 5 seconds](../usecases/1531.md) | [@VancePoitier](https://x.com/VancePoitier) | 2026-12-30 | [1](https://x.com/VancePoitier/status/2138341662858342477) |
+| 1533 | [Fashion look · Dance steps · 10 seconds · @entyper](../usecases/1533.md) | [@entyper](https://x.com/entyper) | 2026-12-30 | [1](https://x.com/entyper/status/2138339532516847728) |
+| 1543 | [A drink in hand · Spoken lines · 30 seconds](../usecases/1543.md) | [@CreateWithRaza](https://x.com/CreateWithRaza) | 2026-12-30 | [1](https://x.com/CreateWithRaza/status/2138313573721899469) |
+| 1551 | [Beauty close-up · Step by step · 27.2 seconds](../usecases/1551.md) | [@Zaak_Muro](https://x.com/Zaak_Muro) | 2026-12-30 | [1](https://x.com/Zaak_Muro/status/2138303306523103268) |
+| 1556 | [Face in frame · Selfie framing · 15 seconds](../usecases/1556.md) | [@georgesttock](https://x.com/georgesttock) | 2026-12-30 | [1](https://x.com/georgesttock/status/2138295076174348612) |
+| 1557 | [Interior scene · Spoken lines · 14.8 seconds](../usecases/1557.md) | [@mauricioo_ai](https://x.com/mauricioo_ai) | 2026-12-30 | [1](https://x.com/mauricioo_ai/status/2138294209006473716) |
+| 1559 | [Beauty close-up · Selfie framing · 15 seconds · @FynCas](../usecases/1559.md) | [@FynCas](https://x.com/FynCas) | 2026-12-30 | [1](https://x.com/FynCas/status/2138291891040866597) |
+| 1562 | [Face in frame · Selfie (0:15)](../usecases/1562.md) | [@salbareesh](https://x.com/salbareesh) | 2026-12-30 | [1](https://x.com/salbareesh/status/2138287227021279389) · [2](https://x.com/salbareesh/status/2138287413923656175) |
+| 1563 | [Interior scene · Dance steps · 7.6 seconds](../usecases/1563.md) | [@entyper](https://x.com/entyper) | 2026-12-30 | [1](https://x.com/entyper/status/2138282622618886173) |
+| 1564 | [Behind the wheel · Spoken lines](../usecases/1564.md) | [@Aswin_Aji_Raj](https://x.com/Aswin_Aji_Raj) | 2026-12-30 | [1](https://x.com/Aswin_Aji_Raj/status/2138281705790484896) |
+| 1573 | [Interior scene · Step by step · 11 seconds](../usecases/1573.md) | [@heyitskevinai](https://x.com/heyitskevinai) | 2026-12-30 | [1](https://x.com/heyitskevinai/status/2138268913393975438) |
+| 1591 | [Workout · Dance steps · 20 seconds](../usecases/1591.md) | [@sakatayasha](https://x.com/sakatayasha) | 2026-12-30 | [1](https://x.com/sakatayasha/status/2138240818301603996) |
+| 1593 | [Riverside · Selfie framing](../usecases/1593.md) | [@leaf_sanren](https://x.com/leaf_sanren) | 2026-12-30 | [1](https://x.com/leaf_sanren/status/2138240257065963857) · [2](https://x.com/leaf_sanren/status/2138240261541265778) |
+| 1594 | [Street scene · Selfie framing · 20 seconds](../usecases/1594.md) | [@soldyai](https://x.com/soldyai) | 2026-12-30 | [1](https://x.com/soldyai/status/2138237075422089574) |
+| 1602 | [Beauty close-up · A shift in angle](../usecases/1602.md) | [@Tiff_Glt](https://x.com/Tiff_Glt) | 2026-12-30 | [1](https://x.com/Tiff_Glt/status/2138228747522527622) |
+| 1605 | [On stage · Dance steps · 10 seconds](../usecases/1605.md) | [@FioreGloves](https://x.com/FioreGloves) | 2026-12-30 | [1](https://x.com/FioreGloves/status/2138197272752214480) |
+| 1607 | [Face in frame · Spoken lines · 9.4 seconds](../usecases/1607.md) | [@bobolv235824](https://x.com/bobolv235824) | 2026-12-30 | [1](https://x.com/bobolv235824/status/2138188211180683775) · [2](https://x.com/bobolv235824/status/2138188219166691588) |
+| 1619 | [Fashion look · Transformation · 11 seconds](../usecases/1619.md) | [@chrisonss](https://x.com/chrisonss) | 2026-12-28 | [1](https://x.com/chrisonss/status/2137670308345610262) · [2](https://x.com/tritree0079/status/2138048531827220804) |
+| 1629 | [Behind the wheel · Spoken lines · 121.6 seconds](../usecases/1629.md) | [@zedmadeit](https://x.com/zedmadeit) | 2026-12-29 | [1](https://x.com/zedmadeit/status/2137993451094573120) |
+| 1631 | [At the ranch · Selfie framing](../usecases/1631.md) | [@georgesttock](https://x.com/georgesttock) | 2026-12-28 | [1](https://x.com/georgesttock/status/2137567130400784425) · [2](https://x.com/AtharvaKesh23/status/2137990631666684364) |
+| 1632 | [Face in frame · Spoken lines · 24 seconds](../usecases/1632.md) | [@wajiscales](https://x.com/wajiscales) | 2026-12-29 | [1](https://x.com/wajiscales/status/2137985155784749241) |
+| 1633 | [Bedside scene · Spoken lines · 15 seconds · @nikhilosophy](../usecases/1633.md) | [@nikhilosophy](https://x.com/nikhilosophy) | 2026-12-28 | [1](https://x.com/nikhilosophy/status/2137566306555797991) · [2](https://x.com/nikhilosophy/status/2137983479417798846) |
+| 1635 | [Behind the wheel · Spoken lines · 12 seconds](../usecases/1635.md) | [@thesoragirls](https://x.com/thesoragirls) | 2026-12-29 | [1](https://x.com/thesoragirls/status/2137814830996160515) · [2](https://x.com/thesoragirls/status/2137955901675917593) |
+| 1636 | [Beauty close-up · Selfie framing · 30 seconds](../usecases/1636.md) | [@georgesttock](https://x.com/georgesttock) | 2026-12-29 | [1](https://x.com/georgesttock/status/2137949268589899875) |
+| 1638 | [Face in frame · Spoken lines · 27 seconds](../usecases/1638.md) | [@Aswin_Aji_Raj](https://x.com/Aswin_Aji_Raj) | 2026-12-29 | [1](https://x.com/Aswin_Aji_Raj/status/2137925366799102346) |
+| 1641 | [Fashion look · Transformation · 7.4 seconds](../usecases/1641.md) | [@cratoxlipper](https://x.com/cratoxlipper) | 2026-12-29 | [1](https://x.com/cratoxlipper/status/2137912270302933076) |
+| 1646 | [Interior scene · Holding a pose · 10 seconds](../usecases/1646.md) | [@aCRRAV](https://x.com/aCRRAV) | 2026-12-29 | [1](https://x.com/aCRRAV/status/2137895065175429347) |
+| 1652 | [Fashion look · Dance steps · 9.6 seconds](../usecases/1652.md) | [@entyper](https://x.com/entyper) | 2026-12-29 | [1](https://x.com/entyper/status/2137883401944269214) |
+| 1681 | [Fashion look · Dance steps · 8.7 seconds](../usecases/1681.md) | [@BrunoF566](https://x.com/BrunoF566) | 2026-12-29 | [1](https://x.com/BrunoF566/status/2137817932386160940) |
+| 1684 | [A drink in hand · Selfie framing · 8.9 seconds](../usecases/1684.md) | [@quietpartsx](https://x.com/quietpartsx) | 2026-12-29 | [1](https://x.com/quietpartsx/status/2137799751982866806) |
+| 1694 | [Interior scene · Step by step · 12 seconds](../usecases/1694.md) | [@twid](https://x.com/twid) | 2026-12-29 | [1](https://x.com/twid/status/2137774529237877129) |
+| 1695 | [A drink in hand · Selfie framing · 15 seconds](../usecases/1695.md) | [@chiziterem92555](https://x.com/chiziterem92555) | 2026-12-29 | [1](https://x.com/chiziterem92555/status/2137773720999465085) |
+| 1700 | [Street scene · Selfie framing · 57.4 seconds](../usecases/1700.md) | [@newtake_korea](https://x.com/newtake_korea) | 2026-12-29 | [1](https://x.com/newtake_korea/status/2137760529183916247) |
+| 1701 | [Cityscape · Selfie framing](../usecases/1701.md) | [@DeepWhiteAI](https://x.com/DeepWhiteAI) | 2026-12-29 | [1](https://x.com/DeepWhiteAI/status/2137760524171444514) · [2](https://x.com/DeepWhiteAI/status/2137760524980846727) |
+| 1702 | [Interior scene · Spoken lines · 15 seconds · @DeepWhiteAI](../usecases/1702.md) | [@DeepWhiteAI](https://x.com/DeepWhiteAI) | 2026-12-29 | [1](https://x.com/DeepWhiteAI/status/2137760523399954432) · [2](https://x.com/DeepWhiteAI/status/2137760524091973796) |
+| 1704 | [Face in frame · Spoken lines · 16 seconds](../usecases/1704.md) | [@reapi_api](https://x.com/reapi_api) | 2026-12-29 | [1](https://x.com/reapi_api/status/2137756524789534894) · [2](https://x.com/reapi_api/status/2137756692066787577) |
+| 1710 | [Interior scene · Step by step · 4.6 seconds](../usecases/1710.md) | [@Esseaghost](https://x.com/Esseaghost) | 2026-12-29 | [1](https://x.com/Esseaghost/status/2137735205905428777) |
+| 1712 | [Food close-up · Step by step](../usecases/1712.md) | [@maxxmalist](https://x.com/maxxmalist) | 2026-12-28 | [1](https://x.com/maxxmalist/status/2137587456966856972) · [2](https://x.com/k6qnbd/status/2137730507731611915) |
+| 1718 | [In the kitchen · Step by step · 24 seconds](../usecases/1718.md) | [@ArmandasPuckus](https://x.com/ArmandasPuckus) | 2026-12-29 | [1](https://x.com/ArmandasPuckus/status/2137706173478691261) |
+| 1723 | [Interior scene · Spoken lines · 12 seconds](../usecases/1723.md) | [@simonecanciello](https://x.com/simonecanciello) | 2026-12-25 | [1](https://x.com/simonecanciello/status/2136525564202684815) · [2](https://x.com/xaiwind/status/2137700132011270609) |
+| 1726 | [Training session · Spoken lines](../usecases/1726.md) | [@zach_sndr](https://x.com/zach_sndr) | 2026-12-28 | [1](https://x.com/zach_sndr/status/2137687531248652692) |
+| 1727 | [Beauty close-up · Step by step · 38.8 seconds](../usecases/1727.md) | [@Mho_23](https://x.com/Mho_23) | 2026-12-28 | [1](https://x.com/Mho_23/status/2137679561923965005) |
+| 1731 | [Fashion look · A shift in angle · 6.1 seconds](../usecases/1731.md) | [@MeME2P00](https://x.com/MeME2P00) | 2026-12-28 | [1](https://x.com/MeME2P00/status/2137449821107888163) · [2](https://x.com/MeME2P00/status/2137451716413214923) |
+| 1739 | [Interior scene · Holding a pose · 10.9 seconds](../usecases/1739.md) | [@cratoxlipper](https://x.com/cratoxlipper) | 2026-12-27 | [1](https://x.com/cratoxlipper/status/2137322645506912516) |
+| 1740 | [Bedside scene · Selfie framing · 10 seconds](../usecases/1740.md) | [@29meat_ai](https://x.com/29meat_ai) | 2026-12-27 | [1](https://x.com/29meat_ai/status/2137147320169087035) · [2](https://x.com/29meat_ai/status/2137316675293007930) · [3](https://x.com/29meat_ai/status/2137315762822066549) |
+| 1742 | [Interior scene · Spoken lines · 30 seconds](../usecases/1742.md) | [@spring_come0114](https://x.com/spring_come0114) | 2026-12-27 | [1](https://x.com/spring_come0114/status/2137289768182657294) |
+| 1747 | [Fashion look · A shift in angle · 11.3 seconds](../usecases/1747.md) | [@kar4arodon](https://x.com/kar4arodon) | 2026-12-27 | [1](https://x.com/kar4arodon/status/2137244395166667228) |
+| 1759 | [Behind the wheel · Spoken lines · 3.9 seconds](../usecases/1759.md) | [@ERYEYER_Rohan](https://x.com/ERYEYER_Rohan) | 2026-12-27 | [1](https://x.com/ERYEYER_Rohan/status/2137203673151528961) |
+| 1761 | [After dark · Selfie framing · 10 seconds · @Allin1828](../usecases/1761.md) | [@Allin1828](https://x.com/Allin1828) | 2026-12-27 | [1](https://x.com/Allin1828/status/2137202594099736830) · [2](https://x.com/Allin1828/status/2137202597086036270) |
+| 1766 | [Interior scene · Spoken lines · 273.7 seconds](../usecases/1766.md) | [@foundmoneymedia](https://x.com/foundmoneymedia) | 2026-12-27 | [1](https://x.com/foundmoneymedia/status/2137196785043173519) |
+| 1779 | [Fashion look · Spoken lines · 15 seconds](../usecases/1779.md) | [@DeepWhiteAI](https://x.com/DeepWhiteAI) | 2026-12-27 | [1](https://x.com/DeepWhiteAI/status/2137171643512520994) · [2](https://x.com/DeepWhiteAI/status/2137171644435321303) |
+| 1785 | [Street scene · A change of gaze](../usecases/1785.md) | [@yooyoyoy](https://x.com/yooyoyoy) | 2026-12-27 | [1](https://x.com/yooyoyoy/status/2137160518486082039) |
+| 1788 | [Fashion look · Vocal performance](../usecases/1788.md) | [@entyper](https://x.com/entyper) | 2026-12-27 | [1](https://x.com/entyper/status/2137158484139397131) |
+| 1790 | [Street scene · Selfie framing · 15 seconds](../usecases/1790.md) | [@DeepWhiteAI](https://x.com/DeepWhiteAI) | 2026-12-27 | [1](https://x.com/DeepWhiteAI/status/2137156543271358614) · [2](https://x.com/DeepWhiteAI/status/2137156544366072150) |
+| 1797 | [Interior scene · Selfie framing](../usecases/1797.md) | [@Allin1828](https://x.com/Allin1828) | 2026-12-27 | [1](https://x.com/Allin1828/status/2137149493988512093) · [2](https://x.com/Allin1828/status/2137149497100599521) |
+| 1806 | [After dark · Small gestures](../usecases/1806.md) | [@lucky_note_lab](https://x.com/lucky_note_lab) | 2026-12-27 | [1](https://x.com/lucky_note_lab/status/2137116285448384651) |
+| 1808 | [Training session · Step by step · 11 seconds](../usecases/1808.md) | [@ItsNazar17](https://x.com/ItsNazar17) | 2026-12-25 | [1](https://x.com/ItsNazar17/status/2136454361412718632) · [2](https://x.com/anjmaxx/status/2137108569317339297) |
+| 1811 | [Bowl of noodles · The first bite · 12 seconds](../usecases/1811.md) | [@zephyrhdsi](https://x.com/zephyrhdsi) | 2026-12-27 | [1](https://x.com/zephyrhdsi/status/2137097178489487365) |
+| 1814 | [A drink in hand · Contact (0:15)](../usecases/1814.md) | [@akiweb8528](https://x.com/akiweb8528) | 2026-12-27 | [1](https://x.com/akiweb8528/status/2137090243408863713) |
+| 1822 | [After dark · A shift in angle](../usecases/1822.md) | [@DeepWhiteAI](https://x.com/DeepWhiteAI) | 2026-12-27 | [1](https://x.com/DeepWhiteAI/status/2137081047883886949) · [2](https://x.com/DeepWhiteAI/status/2137081048814997777) |
+| 1824 | [Face in frame · Spoken lines · 29.8 seconds](../usecases/1824.md) | [@builtwithai_](https://x.com/builtwithai_) | 2026-12-27 | [1](https://x.com/builtwithai_/status/2137077267733860777) |
+| 1850 | [Beauty close-up · Step by step · 20.6 seconds](../usecases/1850.md) | [@SophieNavarrett](https://x.com/SophieNavarrett) | 2026-12-26 | [1](https://x.com/SophieNavarrett/status/2136965499024285892) |
+| 1858 | [Behind the wheel · Selfie framing · 14.1 seconds](../usecases/1858.md) | [@buildwithkirooo](https://x.com/buildwithkirooo) | 2026-12-26 | [1](https://x.com/buildwithkirooo/status/2136942947191132389) |
+| 1859 | [Interior scene · Spoken lines · 30 seconds · @omar_afonso](../usecases/1859.md) | [@omar_afonso](https://x.com/omar_afonso) | 2026-12-26 | [1](https://x.com/omar_afonso/status/2136941255850377545) |
+| 1865 | [A drink in hand · Demonstration (0:15)](../usecases/1865.md) | [@falconortiz](https://x.com/falconortiz) | 2026-12-26 | [1](https://x.com/falconortiz/status/2136923187065545176) |
+| 1867 | [Beauty close-up · Demonstration (0:30)](../usecases/1867.md) | [@talakoubali](https://x.com/talakoubali) | 2026-12-26 | [1](https://x.com/talakoubali/status/2136917077915287852) |
+| 1872 | [Training session · Step by step · 10 seconds](../usecases/1872.md) | [@foundercolombo](https://x.com/foundercolombo) | 2026-12-26 | [1](https://x.com/foundercolombo/status/2136898950204379359) |
+| 1875 | [Beauty close-up · Step by step · 12 seconds](../usecases/1875.md) | [@wizofugc](https://x.com/wizofugc) | 2026-12-26 | [1](https://x.com/wizofugc/status/2136894272183960009) |
+| 1877 | [Fashion look · Holding a pose · 30 seconds](../usecases/1877.md) | [@brainwhocodes](https://x.com/brainwhocodes) | 2026-12-26 | [1](https://x.com/brainwhocodes/status/2136887637248020529) |
+| 1879 | [Interior scene · Dance steps · 16.6 seconds](../usecases/1879.md) | [@chrisonss](https://x.com/chrisonss) | 2026-12-26 | [1](https://x.com/chrisonss/status/2136887049458196500) |
+| 1887 | [Interior scene · Spoken lines · 19 seconds](../usecases/1887.md) | [@whotanish](https://x.com/whotanish) | 2026-12-26 | [1](https://x.com/whotanish/status/2136863107914080302) |
+| 1888 | [Fashion look · Step by step · 9.1 seconds](../usecases/1888.md) | [@heyitskevinai](https://x.com/heyitskevinai) | 2026-12-26 | [1](https://x.com/heyitskevinai/status/2136859922327593021) |
+| 1916 | [Behind the wheel · Selfie framing · 15 seconds](../usecases/1916.md) | [@RonRauwerda](https://x.com/RonRauwerda) | 2026-12-26 | [1](https://x.com/RonRauwerda/status/2136816843033923750) |
+| 1924 | [Fashion look · Selfie framing](../usecases/1924.md) | [@DeepWhiteAI](https://x.com/DeepWhiteAI) | 2026-12-26 | [1](https://x.com/DeepWhiteAI/status/2136804541643514356) · [2](https://x.com/DeepWhiteAI/status/2136804544327659619) |
+| 1964 | [Face in frame · Small gestures (0:12.2)](../usecases/1964.md) | [@bobolv235824](https://x.com/bobolv235824) | 2026-12-22 | [1](https://x.com/bobolv235824/status/2135373184044269741) · [2](https://x.com/bobolv235824/status/2135373191841562681) |
+| 1970 | [Street scene · Selfie framing · 30 seconds](../usecases/1970.md) | [@KKOZSOM](https://x.com/KKOZSOM) | 2026-12-22 | [1](https://x.com/KKOZSOM/status/2135319100385841205) |
+| 1973 | [Face in frame · Turning (0:09.7)](../usecases/1973.md) | [@brickbot_trade](https://x.com/brickbot_trade) | 2026-12-22 | [1](https://x.com/brickbot_trade/status/2135301946064113855) |
+| 1984 | [After dark · A change of gaze · 10 seconds](../usecases/1984.md) | [@mzixioxio155612](https://x.com/mzixioxio155612) | 2026-12-22 | [1](https://x.com/mzixioxio155612/status/2135201634426995104) · [2](https://x.com/mzixioxio155612/status/2135201973284835770) |
+| 1992 | [Face in frame · Spoken lines · 9 seconds](../usecases/1992.md) | [@SilasThorne25](https://x.com/SilasThorne25) | 2026-12-21 | [1](https://x.com/SilasThorne25/status/2135070728185929817) · [2](https://x.com/SilasThorne25/status/2135070826752078318) |
+| 1994 | [Fashion look · Dance steps · 15 seconds · @mirai_ai2050](../usecases/1994.md) | [@mirai_ai2050](https://x.com/mirai_ai2050) | 2026-12-21 | [1](https://x.com/mirai_ai2050/status/2135048083272769679) |
+| 1995 | [After dark · Dance steps · 10 seconds](../usecases/1995.md) | [@Allin1828](https://x.com/Allin1828) | 2026-12-21 | [1](https://x.com/Allin1828/status/2135043114683248998) · [2](https://x.com/Allin1828/status/2135043117724184830) |
+| 2011 | [Face in frame · Speaking (0:09)](../usecases/2011.md) | [@bobolv235824](https://x.com/bobolv235824) | 2026-12-21 | [1](https://x.com/bobolv235824/status/2134963616592138563) · [2](https://x.com/bobolv235824/status/2134963694736199707) |
+| 2029 | [Street scene · Selfie framing · 30 seconds · @yoko_y__](../usecases/2029.md) | [@yoko_y__](https://x.com/yoko_y__) | 2026-12-20 | [1](https://x.com/yoko_y__/status/2134687470910632435) |
+| 2035 | [Training session · Step by step · 15 seconds](../usecases/2035.md) | [@Eason__08](https://x.com/Eason__08) | 2026-12-20 | [1](https://x.com/Eason__08/status/2134630034702843905) |
+| 2036 | [Face in frame · Gaze (0:18)](../usecases/2036.md) | [@MADCREATE_AI](https://x.com/MADCREATE_AI) | 2026-12-20 | [1](https://x.com/MADCREATE_AI/status/2134626132620382466) |
+| 2051 | [Training session · Small gestures](../usecases/2051.md) | [@tocchan_labo](https://x.com/tocchan_labo) | 2026-12-20 | [1](https://x.com/tocchan_labo/status/2134532238255821051) |
+| 2080 | [Street scene · Selfie framing · 3 seconds](../usecases/2080.md) | [@akiho_watanabe](https://x.com/akiho_watanabe) | 2026-12-19 | [1](https://x.com/akiho_watanabe/status/2134335042315014253) |
+| 2112 | [A steady face in close-up](../usecases/2112.md) | [@diverlife_jp](https://x.com/diverlife_jp) | 2026-12-19 | [1](https://x.com/diverlife_jp/status/2134149641348542794) |
 
 ## 🛍️ Product showcases
 
@@ -142,6 +251,36 @@
 | 1277 | [Guitar · Step by step](../usecases/1277.md) | [@meng_dagg695](https://x.com/meng_dagg695) | 2026-12-26 | [1](https://x.com/meng_dagg695/status/2136808258870575387) |
 | 1283 | [Yarn and stitches · Step by step](../usecases/1283.md) | [@ElaraVisionAI](https://x.com/ElaraVisionAI) | 2026-12-26 | [1](https://x.com/ElaraVisionAI/status/2136803504572207157) |
 | 1292 | [Everyday object · Step by step](../usecases/1292.md) | [@RizwanAly07](https://x.com/RizwanAly07) | 2026-12-26 | [1](https://x.com/RizwanAly07/status/2136785306091479237) |
+| 1396 | [A drink in hand · Selfie framing](../usecases/1396.md) | [@spwfeijen](https://x.com/spwfeijen) | 2026-12-24 | [1](https://x.com/spwfeijen/status/2136151002617167885) |
+| 1491 | [A drink in hand · Building the scene](../usecases/1491.md) | [@Moon_Bit_com](https://x.com/Moon_Bit_com) | 2026-12-30 | [1](https://x.com/Moon_Bit_com/status/2138228680216424916) · [2](https://x.com/Moon_Bit_com/status/2138228913549762804) · [3](https://x.com/Moon_Bit_com/status/2138426860656857267) |
+| 1539 | [Everyday object · Step by step · 15 seconds](../usecases/1539.md) | [@iZeykoai](https://x.com/iZeykoai) | 2026-12-30 | [1](https://x.com/iZeykoai/status/2138321289202839838) |
+| 1548 | [Everyday object · Opening up](../usecases/1548.md) | [@NovaIAHQ](https://x.com/NovaIAHQ) | 2026-12-30 | [1](https://x.com/NovaIAHQ/status/2138312100489388132) |
+| 1617 | [A drink in hand · First appearance · 10 seconds](../usecases/1617.md) | [@MasBuluk12](https://x.com/MasBuluk12) | 2026-12-30 | [1](https://x.com/MasBuluk12/status/2138077927959142551) |
+| 1672 | [Everyday object · Opening up · 8 seconds](../usecases/1672.md) | [@OrhanGhazi65942](https://x.com/OrhanGhazi65942) | 2026-12-29 | [1](https://x.com/OrhanGhazi65942/status/2137845398509359534) |
+| 1675 | [In the kitchen · Step by step · 8 seconds](../usecases/1675.md) | [@MissDelulu9](https://x.com/MissDelulu9) | 2026-12-29 | [1](https://x.com/MissDelulu9/status/2137833423058382908) |
+| 1690 | [A drink in hand · Demonstration (0:08)](../usecases/1690.md) | [@RizwanAly07](https://x.com/RizwanAly07) | 2026-12-29 | [1](https://x.com/RizwanAly07/status/2137789974799929350) |
+| 1692 | [At the door · Point of contact](../usecases/1692.md) | [@MohdAdnanA86218](https://x.com/MohdAdnanA86218) | 2026-12-29 | [1](https://x.com/MohdAdnanA86218/status/2137787783544733829) |
+| 1693 | [On the table · Food preparation](../usecases/1693.md) | [@hey_am_cherry](https://x.com/hey_am_cherry) | 2026-12-29 | [1](https://x.com/hey_am_cherry/status/2137786784511922273) |
+| 1724 | [On the phone · Step by step · 43.1 seconds](../usecases/1724.md) | [@gheedbizri21](https://x.com/gheedbizri21) | 2026-12-28 | [1](https://x.com/gheedbizri21/status/2137690539785118038) |
+| 1754 | [Everyday object · Step by step · 8 seconds](../usecases/1754.md) | [@RizwanAly07](https://x.com/RizwanAly07) | 2026-12-27 | [1](https://x.com/RizwanAly07/status/2137213280380924178) |
+| 1756 | [Food close-up · Step by step · 30.9 seconds](../usecases/1756.md) | [@keemfinity](https://x.com/keemfinity) | 2026-12-27 | [1](https://x.com/keemfinity/status/2137208847529918599) · [2](https://x.com/keemfinity/status/2137208851321499751) |
+| 1757 | [Toy figure · Step by step](../usecases/1757.md) | [@meng_dagg695](https://x.com/meng_dagg695) | 2026-12-27 | [1](https://x.com/meng_dagg695/status/2137205669052981747) |
+| 1760 | [At home · Step by step](../usecases/1760.md) | [@ElaraVisionAI](https://x.com/ElaraVisionAI) | 2026-12-27 | [1](https://x.com/ElaraVisionAI/status/2137202822601232883) · [2](https://x.com/ElaraVisionAI/status/2137202924942246200) |
+| 1763 | [Overhead · In flight](../usecases/1763.md) | [@john_my07](https://x.com/john_my07) | 2026-12-27 | [1](https://x.com/john_my07/status/2137201693356163233) |
+| 1769 | [Training session · Step by step · 8 seconds](../usecases/1769.md) | [@harboriis](https://x.com/harboriis) | 2026-12-27 | [1](https://x.com/harboriis/status/2137191518264029201) |
+| 1775 | [Everyday object · Demonstration (0:08)](../usecases/1775.md) | [@MissDelulu9](https://x.com/MissDelulu9) | 2026-12-27 | [1](https://x.com/MissDelulu9/status/2137183893102989782) · [2](https://x.com/MissDelulu9/status/2137183954159694008) |
+| 1786 | [Fashion look · Step by step](../usecases/1786.md) | [@hey_am_cherry](https://x.com/hey_am_cherry) | 2026-12-27 | [1](https://x.com/hey_am_cherry/status/2137159973138477176) |
+| 1812 | [Everyday object · Demonstration (0:08, @arsalannazir07)](../usecases/1812.md) | [@arsalannazir07](https://x.com/arsalannazir07) | 2026-12-27 | [1](https://x.com/arsalannazir07/status/2137091587557425308) |
+| 1816 | [Beauty close-up · Step by step · 8 seconds](../usecases/1816.md) | [@MohdAdnanA86218](https://x.com/MohdAdnanA86218) | 2026-12-27 | [1](https://x.com/MohdAdnanA86218/status/2137087165222068673) |
+| 1826 | [Everyday object · First appearance](../usecases/1826.md) | [@dsingh948](https://x.com/dsingh948) | 2026-12-27 | [1](https://x.com/dsingh948/status/2137073792681918847) |
+| 1833 | [Everyday object · Demonstration (0:08, @JohnSmith5912)](../usecases/1833.md) | [@JohnSmith5912](https://x.com/JohnSmith5912) | 2026-12-27 | [1](https://x.com/JohnSmith5912/status/2137043359156031523) |
+| 1834 | [Gameplay · Point of contact](../usecases/1834.md) | [@OrhanGhazi65942](https://x.com/OrhanGhazi65942) | 2026-12-27 | [1](https://x.com/OrhanGhazi65942/status/2137042623273787476) |
+| 1889 | [Everyday object · Demonstration (0:08, @john_my07)](../usecases/1889.md) | [@john_my07](https://x.com/john_my07) | 2026-12-26 | [1](https://x.com/john_my07/status/2136859568470990993) |
+| 1895 | [Workout · Step by step · 8 seconds](../usecases/1895.md) | [@harboriis](https://x.com/harboriis) | 2026-12-26 | [1](https://x.com/harboriis/status/2136851961848926619) |
+| 1908 | [Holiday gifts · Step by step](../usecases/1908.md) | [@MissDelulu9](https://x.com/MissDelulu9) | 2026-12-26 | [1](https://x.com/MissDelulu9/status/2136831988770464242) |
+| 1909 | [Yarn and stitches · Step by step · 8 seconds](../usecases/1909.md) | [@hey_am_cherry](https://x.com/hey_am_cherry) | 2026-12-26 | [1](https://x.com/hey_am_cherry/status/2136827402789757195) · [2](https://x.com/hey_am_cherry/status/2136827519370448976) |
+| 1915 | [Line drawing · Step by step](../usecases/1915.md) | [@JohnSmith5912](https://x.com/JohnSmith5912) | 2026-12-26 | [1](https://x.com/JohnSmith5912/status/2136821090995536245) |
+| 1942 | [A logo on a moving perfume bottle](../usecases/1942.md) | [@ryu_aifilm](https://x.com/ryu_aifilm) | 2026-12-23 | [1](https://x.com/ryu_aifilm/status/2135688487001268484) |
 
 ## 📣 Brand campaigns
 
@@ -178,6 +317,23 @@
 | 1259 | [Winter scene · Ensemble scene](../usecases/1259.md) | [@Alarel2026](https://x.com/Alarel2026) | 2026-12-26 | [1](https://x.com/Alarel2026/status/2136943708587049242) |
 | 1282 | [A drink in hand · Picking up speed](../usecases/1282.md) | [@MonetizationDon](https://x.com/MonetizationDon) | 2026-12-26 | [1](https://x.com/MonetizationDon/status/2136804294649159900) |
 | 1293 | [Cityscape · Shot transitions · 20 seconds](../usecases/1293.md) | [@lufei_cn](https://x.com/lufei_cn) | 2026-12-26 | [1](https://x.com/lufei_cn/status/2136784932349562921) |
+| 1379 | [A drink in hand · Point of contact](../usecases/1379.md) | [@syashinlab](https://x.com/syashinlab) | 2026-12-25 | [1](https://x.com/syashinlab/status/2136273519411654739) |
+| 1475 | [Fireworks · Two in frame · 20 seconds](../usecases/1475.md) | [@dreamyotter](https://x.com/dreamyotter) | 2027-01-01 | [1](https://x.com/dreamyotter/status/2139040707017163217) |
+| 1509 | [Interior scene · Spoken lines · 15 seconds · @theart777](../usecases/1509.md) | [@theart777](https://x.com/theart777) | 2026-12-30 | [1](https://x.com/theart777/status/2138380228372406703) |
+| 1567 | [Fashion look · Shot transitions · 15 seconds](../usecases/1567.md) | [@AyccAI](https://x.com/AyccAI) | 2026-12-30 | [1](https://x.com/AyccAI/status/2138275581628387835) · [2](https://x.com/AyccAI/status/2138275697827438957) |
+| 1600 | [A drink in hand · First appearance · 36 seconds](../usecases/1600.md) | [@dsingh948](https://x.com/dsingh948) | 2026-12-30 | [1](https://x.com/dsingh948/status/2138231626861822031) |
+| 1628 | [Kinetic type · Shot transitions · 62.6 seconds](../usecases/1628.md) | [@harigmii](https://x.com/harigmii) | 2026-12-28 | [1](https://x.com/harigmii/status/2137338692679417965) · [2](https://x.com/harigmii/status/2137994187853410373) |
+| 1650 | [Fashion look · Shot transitions · 30 seconds](../usecases/1650.md) | [@soldyai](https://x.com/soldyai) | 2026-12-29 | [1](https://x.com/soldyai/status/2137889591701225614) |
+| 1676 | [Mascot · Shot transitions · 69 seconds](../usecases/1676.md) | [@Muse](https://x.com/Muse) | 2026-12-16 | [1](https://x.com/Muse/status/2133324113347256617) · [2](https://x.com/agent_a_dx/status/2137830578355679366) |
+| 1683 | [In the kitchen · Downward motion](../usecases/1683.md) | [@irsaa24](https://x.com/irsaa24) | 2026-12-29 | [1](https://x.com/irsaa24/status/2137810836605501791) |
+| 1687 | [Cityscape · Shot transitions · 37.1 seconds](../usecases/1687.md) | [@fotor_com](https://x.com/fotor_com) | 2026-12-28 | [1](https://x.com/fotor_com/status/2137378251995828579) · [2](https://x.com/ChiuChou_AI/status/2137794862808494208) |
+| 1815 | [Street scene · Shot transitions · 30 seconds · @cognitzun](../usecases/1815.md) | [@cognitzun](https://x.com/cognitzun) | 2026-12-27 | [1](https://x.com/cognitzun/status/2137088349420536051) |
+| 1898 | [After dark · Two in frame](../usecases/1898.md) | [@niakjaw](https://x.com/niakjaw) | 2026-12-26 | [1](https://x.com/niakjaw/status/2136848197125570896) |
+| 1913 | [A drink in hand · Demonstration (0:20)](../usecases/1913.md) | [@sam10xads](https://x.com/sam10xads) | 2026-12-26 | [1](https://x.com/sam10xads/status/2136824369099772353) |
+| 1918 | [Kimono · Shot transitions · 30 seconds](../usecases/1918.md) | [@0xmomonifty](https://x.com/0xmomonifty) | 2026-12-26 | [1](https://x.com/0xmomonifty/status/2136814858180202713) |
+| 2061 | [Mascot · Step by step · 23.3 seconds](../usecases/2061.md) | [@chihou_engineer](https://x.com/chihou_engineer) | 2026-12-20 | [1](https://x.com/chihou_engineer/status/2134491423345119454) |
+| 2073 | [On the page · First appearance · 30 seconds](../usecases/2073.md) | [@nagatsuki952](https://x.com/nagatsuki952) | 2026-12-19 | [1](https://x.com/nagatsuki952/status/2134429910794129906) |
+| 2078 | [The Rush races the clock](../usecases/2078.md) | [@nblxba](https://x.com/nblxba) | 2026-12-19 | [1](https://x.com/nblxba/status/2134336100692812022) |
 
 ## 📱 Social shorts
 
@@ -360,6 +516,75 @@
 | 1262 | [Football · The strike · 41.3 seconds](../usecases/1262.md) | [@dreamina_ai](https://x.com/dreamina_ai) | 2026-12-26 | [1](https://x.com/dreamina_ai/status/2136884748903485468) |
 | 1287 | [Winter scene · Pursuit](../usecases/1287.md) | [@art_MManowska](https://x.com/art_MManowska) | 2026-12-26 | [1](https://x.com/art_MManowska/status/2136800046880612398) |
 | 1289 | [Bowl of noodles · In flight](../usecases/1289.md) | [@itxsarmadd](https://x.com/itxsarmadd) | 2026-12-26 | [1](https://x.com/itxsarmadd/status/2136794167808503978) |
+| 1331 | [Canine character · First appearance](../usecases/1331.md) | [@MidnightOrbittt](https://x.com/MidnightOrbittt) | 2026-12-25 | [1](https://x.com/MidnightOrbittt/status/2136511288423723066) |
+| 1343 | [On the water · Leap and landing](../usecases/1343.md) | [@taa0802](https://x.com/taa0802) | 2026-12-25 | [1](https://x.com/taa0802/status/2136446320680608041) |
+| 1369 | [Cat scene · Ensemble scene](../usecases/1369.md) | [@donttrusthelens](https://x.com/donttrusthelens) | 2026-12-25 | [1](https://x.com/donttrusthelens/status/2136346583406924105) |
+| 1422 | [Street scene · Spoken lines](../usecases/1422.md) | [@phonezxc](https://x.com/phonezxc) | 2026-12-24 | [1](https://x.com/phonezxc/status/2136030714152014052) |
+| 1439 | [Face in frame · Small gestures · 12.2 seconds](../usecases/1439.md) | [@tomochacafe](https://x.com/tomochacafe) | 2026-12-24 | [1](https://x.com/tomochacafe/status/2135898987756700053) |
+| 1465 | [In the woods · Pursuit · 16 seconds](../usecases/1465.md) | [@Scratcherrrr](https://x.com/Scratcherrrr) | 2027-01-01 | [1](https://x.com/Scratcherrrr/status/2139115700027281860) |
+| 1503 | [At work · Spoken lines · 60 seconds](../usecases/1503.md) | [@VinnyWarDawg_70](https://x.com/VinnyWarDawg_70) | 2026-12-30 | [1](https://x.com/VinnyWarDawg_70/status/2138394113649303769) |
+| 1514 | [Street scene · A shift in angle · 6 seconds](../usecases/1514.md) | [@mpumzi_rozani](https://x.com/mpumzi_rozani) | 2026-12-30 | [1](https://x.com/mpumzi_rozani/status/2138366012768882905) |
+| 1524 | [Food close-up · Shot transitions · 15.9 seconds](../usecases/1524.md) | [@murodovsultan](https://x.com/murodovsultan) | 2026-12-30 | [1](https://x.com/murodovsultan/status/2138347568740405520) |
+| 1528 | [Young characters · Spoken lines](../usecases/1528.md) | [@enesozcanileai](https://x.com/enesozcanileai) | 2026-12-30 | [1](https://x.com/enesozcanileai/status/2138344556592513297) |
+| 1560 | [Cityscape · In flight · 30.6 seconds](../usecases/1560.md) | [@keita_work_ai](https://x.com/keita_work_ai) | 2026-12-30 | [1](https://x.com/keita_work_ai/status/2138288751071682592) |
+| 1572 | [Around the table · Two in frame · 57.1 seconds](../usecases/1572.md) | [@TheEdgerPoe](https://x.com/TheEdgerPoe) | 2026-12-30 | [1](https://x.com/TheEdgerPoe/status/2138269007803195805) |
+| 1586 | [Holiday gifts · Opening up · 42.4 seconds](../usecases/1586.md) | [@BridgebyWekoya](https://x.com/BridgebyWekoya) | 2026-12-30 | [1](https://x.com/BridgebyWekoya/status/2138245203412533411) |
+| 1592 | [In the kitchen · Food preparation (0:30)](../usecases/1592.md) | [@yuka1027_vrc](https://x.com/yuka1027_vrc) | 2026-12-30 | [1](https://x.com/yuka1027_vrc/status/2138240573110886461) |
+| 1601 | [Railway scene · Two in frame](../usecases/1601.md) | [@ImagineArt_X](https://x.com/ImagineArt_X) | 2026-12-30 | [1](https://x.com/ImagineArt_X/status/2138229073587695731) |
+| 1625 | [Water surface · Downward motion](../usecases/1625.md) | [@MaxVOAO](https://x.com/MaxVOAO) | 2026-12-29 | [1](https://x.com/MaxVOAO/status/2137963287946117302) · [2](https://x.com/MaxVOAO/status/2138024002899890405) |
+| 1627 | [Street scene · Picking up speed](../usecases/1627.md) | [@ekoyum01](https://x.com/ekoyum01) | 2026-12-29 | [1](https://x.com/ekoyum01/status/2137974648532799643) · [2](https://x.com/ekoyum01/status/2138009203180707881) |
+| 1663 | [Canine character · Small gestures](../usecases/1663.md) | [@MigooAI](https://x.com/MigooAI) | 2026-12-29 | [1](https://x.com/MigooAI/status/2137859639316525514) · [2](https://x.com/Mr_Xavier_Ai/status/2138215654872269118) |
+| 1686 | [Creature encounter · Point of contact](../usecases/1686.md) | [@jamboochuuu999](https://x.com/jamboochuuu999) | 2026-12-29 | [1](https://x.com/jamboochuuu999/status/2137796539363831923) |
+| 1770 | [Cat scene · Two in frame · 30 seconds](../usecases/1770.md) | [@marco_a_b_c](https://x.com/marco_a_b_c) | 2026-12-27 | [1](https://x.com/marco_a_b_c/status/2137190496803991948) |
+| 1793 | [Around the table · A pair (0:30)](../usecases/1793.md) | [@marco_a_b_c](https://x.com/marco_a_b_c) | 2026-12-27 | [1](https://x.com/marco_a_b_c/status/2137152155098509450) |
+| 1807 | [Canine character · First appearance · 30 seconds](../usecases/1807.md) | [@DtheW1995](https://x.com/DtheW1995) | 2026-12-27 | [1](https://x.com/DtheW1995/status/2137110932950008208) |
+| 1846 | [Interior scene · A pair (0:30)](../usecases/1846.md) | [@venturetwins](https://x.com/venturetwins) | 2026-12-26 | [1](https://x.com/venturetwins/status/2136919289307562179) · [2](https://x.com/venturetwins/status/2137003855334592865) |
+| 1852 | [Race day · Picking up speed](../usecases/1852.md) | [@kabupoyo2023](https://x.com/kabupoyo2023) | 2026-12-26 | [1](https://x.com/kabupoyo2023/status/2136623795310088445) · [2](https://x.com/kabupoyo2023/status/2136959260051513667) · [3](https://x.com/kabupoyo2023/status/2137069795992580142) |
+| 1876 | [Interior scene · A pair (0:30, @Alarel2026)](../usecases/1876.md) | [@Alarel2026](https://x.com/Alarel2026) | 2026-12-26 | [1](https://x.com/Alarel2026/status/2136889238839050747) |
+| 1885 | [Around the table · Spoken lines · 30 seconds](../usecases/1885.md) | [@itxsarmadd](https://x.com/itxsarmadd) | 2026-12-26 | [1](https://x.com/itxsarmadd/status/2136867588386988200) |
+| 1893 | [Training session · Leap and landing](../usecases/1893.md) | [@janmexico](https://x.com/janmexico) | 2026-12-26 | [1](https://x.com/janmexico/status/2136854742298972270) · [2](https://x.com/janmexico/status/2136854744631062712) |
+| 1902 | [Cat scene · Step by step](../usecases/1902.md) | [@zxoyan](https://x.com/zxoyan) | 2026-12-26 | [1](https://x.com/zxoyan/status/2136843945816866989) |
+| 1903 | [On the phone · Spoken lines · 30 seconds](../usecases/1903.md) | [@marco_a_b_c](https://x.com/marco_a_b_c) | 2026-12-26 | [1](https://x.com/marco_a_b_c/status/2136843805857063279) |
+| 1917 | [On the phone · Shot transitions · 30 seconds](../usecases/1917.md) | [@marco_a_b_c](https://x.com/marco_a_b_c) | 2026-12-26 | [1](https://x.com/marco_a_b_c/status/2136815718809190864) |
+| 1932 | [Fashion look · Dance steps · 15.6 seconds](../usecases/1932.md) | [@aiartchallenge](https://x.com/aiartchallenge) | 2026-12-24 | [1](https://x.com/aiartchallenge/status/2136044210956402991) · [2](https://x.com/aiartchallenge/status/2136311714690085013) |
+| 1965 | [Behind the wheel · First appearance](../usecases/1965.md) | [@Feo_ozz](https://x.com/Feo_ozz) | 2026-12-22 | [1](https://x.com/Feo_ozz/status/2135337382962663602) · [2](https://x.com/Feo_ozz/status/2135764171522498564) |
+| 1974 | [Race day · Pursuit · 10 seconds · @botcyan_beikabu](../usecases/1974.md) | [@botcyan_beikabu](https://x.com/botcyan_beikabu) | 2026-12-22 | [1](https://x.com/botcyan_beikabu/status/2135298406885253205) |
+| 1982 | [Street scene · Ensemble scene](../usecases/1982.md) | [@minmin_4410](https://x.com/minmin_4410) | 2026-12-22 | [1](https://x.com/minmin_4410/status/2135216948397113488) |
+| 1986 | [At work · Spoken lines · 25 seconds](../usecases/1986.md) | [@KITAcore1203](https://x.com/KITAcore1203) | 2026-12-22 | [1](https://x.com/KITAcore1203/status/2135193487293476998) |
+| 1987 | [At work · Step by step · 25 seconds](../usecases/1987.md) | [@KITAcore1203](https://x.com/KITAcore1203) | 2026-12-22 | [1](https://x.com/KITAcore1203/status/2135191760553038206) |
+| 2004 | [Winter scene · Leap and landing · 10 seconds](../usecases/2004.md) | [@PHizxi14heynSG2](https://x.com/PHizxi14heynSG2) | 2026-12-21 | [1](https://x.com/PHizxi14heynSG2/status/2134996944540082631) |
+| 2013 | [Street scene · Footsteps · 30 seconds · @osu7u](../usecases/2013.md) | [@osu7u](https://x.com/osu7u) | 2026-12-21 | [1](https://x.com/osu7u/status/2134958120845938759) |
+| 2016 | [Toy figure · First appearance · 12 seconds](../usecases/2016.md) | [@kodama_aiojisan](https://x.com/kodama_aiojisan) | 2026-12-21 | [1](https://x.com/kodama_aiojisan/status/2134929368367702384) |
+| 2017 | [Cat scene · Leap and landing](../usecases/2017.md) | [@snobuyjp](https://x.com/snobuyjp) | 2026-12-21 | [1](https://x.com/snobuyjp/status/2134928882252083695) |
+| 2019 | [Cat scene · Dance steps · 5 seconds](../usecases/2019.md) | [@osamuts](https://x.com/osamuts) | 2026-12-21 | [1](https://x.com/osamuts/status/2134882945412550836) |
+| 2032 | [Mascot · Food preparation · 30 seconds](../usecases/2032.md) | [@miho_07](https://x.com/miho_07) | 2026-12-20 | [1](https://x.com/miho_07/status/2134645583159922975) |
+| 2033 | [Cityscape · A moving viewpoint · 45 seconds](../usecases/2033.md) | [@ol_ive99](https://x.com/ol_ive99) | 2026-12-20 | [1](https://x.com/ol_ive99/status/2134636899977588831) |
+| 2034 | [Holiday gifts · Dance steps · 20 seconds](../usecases/2034.md) | [@takamasa045](https://x.com/takamasa045) | 2026-12-20 | [1](https://x.com/takamasa045/status/2134633370932097170) |
+| 2042 | [School days · Combat timing](../usecases/2042.md) | [@PadawanLATE](https://x.com/PadawanLATE) | 2026-12-20 | [1](https://x.com/PadawanLATE/status/2134595917424574785) |
+| 2043 | [Mascot · Dance steps · 15 seconds · @TomoSlow](../usecases/2043.md) | [@TomoSlow](https://x.com/TomoSlow) | 2026-12-20 | [1](https://x.com/TomoSlow/status/2134594322045751725) |
+| 2046 | [Mascot · Small gestures · 15 seconds](../usecases/2046.md) | [@TomoSlow](https://x.com/TomoSlow) | 2026-12-20 | [1](https://x.com/TomoSlow/status/2134571098184540644) |
+| 2047 | [A drink in hand · Reveal (0:10)](../usecases/2047.md) | [@NekozeBGM](https://x.com/NekozeBGM) | 2026-12-20 | [1](https://x.com/NekozeBGM/status/2134564669499302076) |
+| 2048 | [On the page · First appearance · 10 seconds](../usecases/2048.md) | [@___mochi_mlife](https://x.com/___mochi_mlife) | 2026-12-20 | [1](https://x.com/___mochi_mlife/status/2134561645158715555) |
+| 2055 | [In the garden · Leap and landing](../usecases/2055.md) | [@Future_ASI](https://x.com/Future_ASI) | 2026-12-20 | [1](https://x.com/Future_ASI/status/2134503599980105992) |
+| 2056 | [On the road · Footsteps](../usecases/2056.md) | [@AoQh5UbO2oUiRJZ](https://x.com/AoQh5UbO2oUiRJZ) | 2026-12-20 | [1](https://x.com/AoQh5UbO2oUiRJZ/status/2134501164846841976) |
+| 2063 | [Mascot · Small gestures · 30 seconds](../usecases/2063.md) | [@suzuiro](https://x.com/suzuiro) | 2026-12-20 | [1](https://x.com/suzuiro/status/2134488357396955386) |
+| 2074 | [Mascot · A shift in angle · 8 seconds](../usecases/2074.md) | [@zangyo_arai](https://x.com/zangyo_arai) | 2026-12-19 | [1](https://x.com/zangyo_arai/status/2134403875864248353) |
+| 2076 | [Mascot · Downward motion](../usecases/2076.md) | [@komorikko](https://x.com/komorikko) | 2026-12-19 | [1](https://x.com/komorikko/status/2134336731130589377) |
+| 2083 | [Mascot · Footsteps · 30.1 seconds](../usecases/2083.md) | [@mel_ne](https://x.com/mel_ne) | 2026-12-19 | [1](https://x.com/mel_ne/status/2134293478196826274) |
+| 2084 | [On the road · Footsteps · 30 seconds](../usecases/2084.md) | [@miho_07](https://x.com/miho_07) | 2026-12-19 | [1](https://x.com/miho_07/status/2134292575968456953) |
+| 2088 | [A drink in hand · Demonstration (0:10)](../usecases/2088.md) | [@myukun_hime](https://x.com/myukun_hime) | 2026-12-19 | [1](https://x.com/myukun_hime/status/2134257554209567004) |
+| 2089 | [Mascot · On the verge of tears · 10 seconds](../usecases/2089.md) | [@___mochi_mlife](https://x.com/___mochi_mlife) | 2026-12-19 | [1](https://x.com/___mochi_mlife/status/2134257376232694155) |
+| 2092 | [Bedside scene · Small gestures](../usecases/2092.md) | [@NekozeBGM](https://x.com/NekozeBGM) | 2026-12-19 | [1](https://x.com/NekozeBGM/status/2134240955167572275) |
+| 2095 | [Mascot · Shot transitions · 36 seconds](../usecases/2095.md) | [@Tuina_chan_PJ](https://x.com/Tuina_chan_PJ) | 2026-12-19 | [1](https://x.com/Tuina_chan_PJ/status/2134218349987156015) |
+| 2096 | [At work · Step by step · 30 seconds](../usecases/2096.md) | [@malulani0429](https://x.com/malulani0429) | 2026-12-19 | [1](https://x.com/malulani0429/status/2134217300140273755) |
+| 2097 | [In the garden · Footsteps · 69.1 seconds](../usecases/2097.md) | [@image__lab](https://x.com/image__lab) | 2026-12-19 | [1](https://x.com/image__lab/status/2134212388228563136) |
+| 2099 | [Training session · A growing crowd](../usecases/2099.md) | [@FutureAlpha_HQ](https://x.com/FutureAlpha_HQ) | 2026-12-19 | [1](https://x.com/FutureAlpha_HQ/status/2134198377923637707) |
+| 2101 | [Mascot · On the verge of tears · 51.6 seconds](../usecases/2101.md) | [@mimitabulab](https://x.com/mimitabulab) | 2026-12-19 | [1](https://x.com/mimitabulab/status/2134196594643984622) |
+| 2102 | [In the garden · Ensemble scene](../usecases/2102.md) | [@soraaikaihatsu](https://x.com/soraaikaihatsu) | 2026-12-19 | [1](https://x.com/soraaikaihatsu/status/2134195945038635037) |
+| 2103 | [Mascot · Step by step · 12 seconds](../usecases/2103.md) | [@___mochi_mlife](https://x.com/___mochi_mlife) | 2026-12-19 | [1](https://x.com/___mochi_mlife/status/2134193791120875555) |
+| 2104 | [Mascot · Footsteps · 25 seconds](../usecases/2104.md) | [@alpaca_mofu](https://x.com/alpaca_mofu) | 2026-12-19 | [1](https://x.com/alpaca_mofu/status/2134188613420425584) |
+| 2110 | [Food close-up · The first bite](../usecases/2110.md) | [@boke_ai](https://x.com/boke_ai) | 2026-12-19 | [1](https://x.com/boke_ai/status/2134153148436816322) |
+| 2115 | [A mascot waves to the audience](../usecases/2115.md) | [@paku_paku_u](https://x.com/paku_paku_u) | 2026-12-19 | [1](https://x.com/paku_paku_u/status/2134140840432001230) |
 
 ## 🎬 Film and short drama
 
@@ -577,6 +802,88 @@
 | 1267 | [Interior scene · First appearance](../usecases/1267.md) | [@dreamina_ai](https://x.com/dreamina_ai) | 2026-12-26 | [1](https://x.com/dreamina_ai/status/2136839468158005738) |
 | 1296 | [Around the table · Shot transitions](../usecases/1296.md) | [@rutinelabo](https://x.com/rutinelabo) | 2026-12-26 | [1](https://x.com/rutinelabo/status/2136771526523515243) |
 | 1303 | [At work · Spoken lines · 128.1 seconds](../usecases/1303.md) | [@RickyBabaTweets](https://x.com/RickyBabaTweets) | 2026-12-26 | [1](https://x.com/RickyBabaTweets/status/2136704112129622104) |
+| 1357 | [Palace grounds · A shift in angle](../usecases/1357.md) | [@paipiange](https://x.com/paipiange) | 2026-12-25 | [1](https://x.com/paipiange/status/2136397791392133529) |
+| 1375 | [Interior scene · Two in frame](../usecases/1375.md) | [@tekari_m](https://x.com/tekari_m) | 2026-12-25 | [1](https://x.com/tekari_m/status/2136290074203771174) |
+| 1388 | [In the woods · A change of gaze](../usecases/1388.md) | [@Glitc_hStudio](https://x.com/Glitc_hStudio) | 2026-12-24 | [1](https://x.com/Glitc_hStudio/status/2136241670434009243) |
+| 1390 | [At the bar · First appearance](../usecases/1390.md) | [@LiaXO_singer](https://x.com/LiaXO_singer) | 2026-12-24 | [1](https://x.com/LiaXO_singer/status/2136225115373531494) |
+| 1398 | [Around the table · Two in frame · 150.8 seconds](../usecases/1398.md) | [@EZheng66099](https://x.com/EZheng66099) | 2026-12-24 | [1](https://x.com/EZheng66099/status/2136139986831393060) · [2](https://x.com/EZheng66099/status/2136140022193459223) · [3](https://x.com/EZheng66099/status/2136140043949396421) · [4](https://x.com/EZheng66099/status/2136140076824322397) · [5](https://x.com/EZheng66099/status/2136140110332592206) · [6](https://x.com/EZheng66099/status/2136140121023914393) |
+| 1416 | [On the phone · Spoken lines](../usecases/1416.md) | [@LordofShadow89](https://x.com/LordofShadow89) | 2026-12-24 | [1](https://x.com/LordofShadow89/status/2136049635701739555) · [2](https://x.com/LordofShadow89/status/2136051279147495811) |
+| 1428 | [Street scene · Shot transitions · 34.5 seconds](../usecases/1428.md) | [@count3to1interr](https://x.com/count3to1interr) | 2026-12-24 | [1](https://x.com/count3to1interr/status/2135985763284320755) |
+| 1431 | [Holiday gifts · Two in frame · 60 seconds](../usecases/1431.md) | [@fuuro_ito](https://x.com/fuuro_ito) | 2026-12-24 | [1](https://x.com/fuuro_ito/status/2135972627110113673) |
+| 1448 | [Creature encounter · Shot transitions](../usecases/1448.md) | [@404_frames](https://x.com/404_frames) | 2026-12-23 | [1](https://x.com/404_frames/status/2135807479292293160) |
+| 1457 | [At work · Ensemble scene](../usecases/1457.md) | [@apple_tea_94](https://x.com/apple_tea_94) | 2026-12-23 | [1](https://x.com/apple_tea_94/status/2135709319987712125) |
+| 1463 | [Cityscape · Shot transitions · 64.3 seconds](../usecases/1463.md) | [@second_bassoon](https://x.com/second_bassoon) | 2027-01-02 | [1](https://x.com/second_bassoon/status/2139154998814457954) |
+| 1464 | [Around the table · Gaze (0:24.7)](../usecases/1464.md) | [@chatx_ai](https://x.com/chatx_ai) | 2026-12-31 | [1](https://x.com/chatx_ai/status/2138736440833978567) · [2](https://x.com/chatx_ai/status/2139115897457377312) |
+| 1470 | [Face in frame · Gaze (0:30)](../usecases/1470.md) | [@ademolabegone](https://x.com/ademolabegone) | 2027-01-01 | [1](https://x.com/ademolabegone/status/2139067326221734345) |
+| 1478 | [At work · Spoken lines · 43.7 seconds](../usecases/1478.md) | [@yatmita43616](https://x.com/yatmita43616) | 2027-01-01 | [1](https://x.com/yatmita43616/status/2138972248912613640) · [2](https://x.com/yatmita43616/status/2138973835710148778) |
+| 1493 | [Winter scene · Two in frame · 60 seconds](../usecases/1493.md) | [@PixelAigc](https://x.com/PixelAigc) | 2026-12-30 | [1](https://x.com/PixelAigc/status/2138422472534081863) |
+| 1498 | [Face in frame · Gaze (0:11)](../usecases/1498.md) | [@TonyBava](https://x.com/TonyBava) | 2026-12-30 | [1](https://x.com/TonyBava/status/2138407282350207468) |
+| 1513 | [On the phone · Spoken lines · 20 seconds](../usecases/1513.md) | [@O_Emmanuel_](https://x.com/O_Emmanuel_) | 2026-12-30 | [1](https://x.com/O_Emmanuel_/status/2138371472943206881) |
+| 1520 | [In the woods · Shot transitions](../usecases/1520.md) | [@TonyBava](https://x.com/TonyBava) | 2026-12-30 | [1](https://x.com/TonyBava/status/2138364034126856609) |
+| 1542 | [Face in frame · Spoken lines · 5 seconds](../usecases/1542.md) | [@TonyBava](https://x.com/TonyBava) | 2026-12-30 | [1](https://x.com/TonyBava/status/2138318445997646182) |
+| 1544 | [At the station · Picking up speed](../usecases/1544.md) | [@TheoBuildsAI](https://x.com/TheoBuildsAI) | 2026-12-30 | [1](https://x.com/TheoBuildsAI/status/2138313348454154385) · [2](https://x.com/TheoBuildsAI/status/2138313438845874638) |
+| 1546 | [Around the table · Two in frame · 80.6 seconds](../usecases/1546.md) | [@soundsof_echoes](https://x.com/soundsof_echoes) | 2026-12-30 | [1](https://x.com/soundsof_echoes/status/2138313145307353200) |
+| 1558 | [Street scene · Combat timing](../usecases/1558.md) | [@AmirMosheAI](https://x.com/AmirMosheAI) | 2026-12-30 | [1](https://x.com/AmirMosheAI/status/2138292015414862271) |
+| 1561 | [After dark · Spoken lines](../usecases/1561.md) | [@ogzkblyhn](https://x.com/ogzkblyhn) | 2026-12-30 | [1](https://x.com/ogzkblyhn/status/2138288553532785072) |
+| 1574 | [Blue Box and the kitten on the radio](../usecases/1574.md) | [@PromptSin](https://x.com/PromptSin) | 2026-12-28 | [1](https://x.com/PromptSin/status/2137623771502764065) · [2](https://x.com/Prori_ai/status/2138264853408264552) |
+| 1576 | [Face in frame · Two in frame](../usecases/1576.md) | [@morgoth_raven](https://x.com/morgoth_raven) | 2026-12-30 | [1](https://x.com/morgoth_raven/status/2138260358800306470) |
+| 1587 | [Around the table · Shot transitions · 32.3 seconds](../usecases/1587.md) | [@du_zt523523523](https://x.com/du_zt523523523) | 2026-12-30 | [1](https://x.com/du_zt523523523/status/2138242871342019059) |
+| 1604 | [Behind the wheel · Shot transitions](../usecases/1604.md) | [@YuK1_Game](https://x.com/YuK1_Game) | 2026-12-30 | [1](https://x.com/YuK1_Game/status/2138217391125626925) |
+| 1618 | [Beyond Earth · Spoken lines](../usecases/1618.md) | [@Toy_Maestro](https://x.com/Toy_Maestro) | 2026-12-29 | [1](https://x.com/Toy_Maestro/status/2138049507476549940) |
+| 1622 | [Face in frame · Speaking (0:25)](../usecases/1622.md) | [@jymmyelloco](https://x.com/jymmyelloco) | 2026-12-29 | [1](https://x.com/jymmyelloco/status/2138031445314515345) |
+| 1624 | [Fantasy world · Transformation](../usecases/1624.md) | [@CodeWithTamara](https://x.com/CodeWithTamara) | 2026-12-29 | [1](https://x.com/CodeWithTamara/status/2138024067835760643) · [2](https://x.com/CodeWithTamara/status/2138025689974779934) |
+| 1634 | [Around the table · Ensemble scene · 5 seconds](../usecases/1634.md) | [@magicatastrophe](https://x.com/magicatastrophe) | 2026-12-29 | [1](https://x.com/magicatastrophe/status/2137959678399398028) |
+| 1651 | [At work · Spoken lines · 74.5 seconds](../usecases/1651.md) | [@MadeByEmdee](https://x.com/MadeByEmdee) | 2026-12-29 | [1](https://x.com/MadeByEmdee/status/2137888631243034803) |
+| 1655 | [At work · Combat timing](../usecases/1655.md) | [@xaiwind](https://x.com/xaiwind) | 2026-12-29 | [1](https://x.com/xaiwind/status/2137881341161267531) |
+| 1657 | [Interior scene · First appearance · 56.7 seconds](../usecases/1657.md) | [@EhabAhmedtawfiq](https://x.com/EhabAhmedtawfiq) | 2026-12-29 | [1](https://x.com/EhabAhmedtawfiq/status/2137868646667940044) |
+| 1666 | [Beyond Earth · Shot transitions · 56 seconds](../usecases/1666.md) | [@lopez_gillopez](https://x.com/lopez_gillopez) | 2026-12-29 | [1](https://x.com/lopez_gillopez/status/2137857015808426320) |
+| 1685 | [Open water · First appearance](../usecases/1685.md) | [@JingnaC7451](https://x.com/JingnaC7451) | 2026-12-29 | [1](https://x.com/JingnaC7451/status/2137799260238438887) |
+| 1714 | [At work · Spoken lines · 33.7 seconds](../usecases/1714.md) | [@runwayml](https://x.com/runwayml) | 2026-12-22 | [1](https://x.com/runwayml/status/2135393606555013326) · [2](https://x.com/Jinchuanshuo/status/2137723022995820872) |
+| 1721 | [By the sea · A change of gaze](../usecases/1721.md) | [@morningfznl1](https://x.com/morningfznl1) | 2026-12-29 | [1](https://x.com/morningfznl1/status/2137704371106599318) |
+| 1725 | [Face in frame · Gaze (0:25)](../usecases/1725.md) | [@ai_artworkgen](https://x.com/ai_artworkgen) | 2026-12-28 | [1](https://x.com/ai_artworkgen/status/2137688024431423591) |
+| 1728 | [Open water · Shot transitions · 166 seconds](../usecases/1728.md) | [@CuriousRefuge](https://x.com/CuriousRefuge) | 2026-12-23 | [1](https://x.com/CuriousRefuge/status/2135807049388683567) · [2](https://x.com/Jinchuanshuo/status/2137678227758104813) |
+| 1729 | [Street scene · Footsteps · 66 seconds](../usecases/1729.md) | [@TomLikesRobots](https://x.com/TomLikesRobots) | 2026-12-16 | [1](https://x.com/TomLikesRobots/status/2133327585085907445) · [2](https://x.com/TomLikesRobots/status/2133327588391072224) · [3](https://x.com/TomLikesRobots/status/2133327591138296319) · [4](https://x.com/TomLikesRobots/status/2133327594103689415) · [5](https://x.com/MachineCinemaAI/status/2137587178251120855) · [6](https://x.com/MachineCinemaAI/status/2137587177273823742) |
+| 1736 | [Rome on screen · A change of gaze](../usecases/1736.md) | [@DtheW1995](https://x.com/DtheW1995) | 2026-12-27 | [1](https://x.com/DtheW1995/status/2137330206331543934) |
+| 1743 | [At work · Shot transitions · 515.2 seconds](../usecases/1743.md) | [@stinkycubert](https://x.com/stinkycubert) | 2026-12-27 | [1](https://x.com/stinkycubert/status/2137273316381454792) · [2](https://x.com/stinkycubert/status/2136500466993320185) |
+| 1748 | [Street scene · Combat timing · 25 seconds](../usecases/1748.md) | [@ariefkurniaDL](https://x.com/ariefkurniaDL) | 2026-12-27 | [1](https://x.com/ariefkurniaDL/status/2137229110980305286) |
+| 1762 | [In the shop · Shot transitions](../usecases/1762.md) | [@bschspace](https://x.com/bschspace) | 2026-12-27 | [1](https://x.com/bschspace/status/2137201851678560677) |
+| 1765 | [Creature encounter · Combat timing · 30 seconds · @amie1906_](../usecases/1765.md) | [@amie1906_](https://x.com/amie1906_) | 2026-12-27 | [1](https://x.com/amie1906_/status/2137198678565703701) |
+| 1768 | [After dark · Spoken lines · 25 seconds](../usecases/1768.md) | [@ai_artworkgen](https://x.com/ai_artworkgen) | 2026-12-27 | [1](https://x.com/ai_artworkgen/status/2137194078341321141) |
+| 1777 | [Street scene · Two in frame · 15 seconds](../usecases/1777.md) | [@shimetuki](https://x.com/shimetuki) | 2026-12-27 | [1](https://x.com/shimetuki/status/2137174186795925848) |
+| 1778 | [At the window · A shift in angle](../usecases/1778.md) | [@Junomuseai](https://x.com/Junomuseai) | 2026-12-27 | [1](https://x.com/Junomuseai/status/2137171684839035064) |
+| 1781 | [Interior scene · First appearance · 118.5 seconds](../usecases/1781.md) | [@alsoguppyme_](https://x.com/alsoguppyme_) | 2026-12-27 | [1](https://x.com/alsoguppyme_/status/2137022494477607014) · [2](https://x.com/alsoguppyme_/status/2137169596235043032) |
+| 1784 | [Beyond Earth · On the verge of tears](../usecases/1784.md) | [@maxescu](https://x.com/maxescu) | 2026-12-27 | [1](https://x.com/maxescu/status/2137162467067175242) |
+| 1809 | [Beyond Earth · Shot transitions · 34.5 seconds](../usecases/1809.md) | [@tamiliscript](https://x.com/tamiliscript) | 2026-12-27 | [1](https://x.com/tamiliscript/status/2137101805406327249) |
+| 1821 | [Beyond Earth · Shot transitions · 30 seconds](../usecases/1821.md) | [@zeng_wt](https://x.com/zeng_wt) | 2026-12-27 | [1](https://x.com/zeng_wt/status/2137081340767993895) |
+| 1828 | [Street scene · Two in frame · 29.5 seconds](../usecases/1828.md) | [@AtmostAI](https://x.com/AtmostAI) | 2026-12-27 | [1](https://x.com/AtmostAI/status/2137060918890496247) |
+| 1832 | [Beyond Earth · In flight · 45 seconds](../usecases/1832.md) | [@CheungWaiPan5](https://x.com/CheungWaiPan5) | 2026-12-27 | [1](https://x.com/CheungWaiPan5/status/2137045696608116759) |
+| 1836 | [On the phone · Spoken lines · 90 seconds](../usecases/1836.md) | [@woleswoosh](https://x.com/woleswoosh) | 2026-12-27 | [1](https://x.com/woleswoosh/status/2137038593260720576) |
+| 1853 | [Music scene · Shot transitions · 92.7 seconds](../usecases/1853.md) | [@second_bassoon](https://x.com/second_bassoon) | 2026-12-26 | [1](https://x.com/second_bassoon/status/2136956089618808930) |
+| 1854 | [Bedside scene · Two in frame](../usecases/1854.md) | [@simulart](https://x.com/simulart) | 2026-12-26 | [1](https://x.com/simulart/status/2136946825529876687) |
+| 1861 | [Around the table · Ensemble scene · 215 seconds](../usecases/1861.md) | [@Boro_gpt](https://x.com/Boro_gpt) | 2026-12-26 | [1](https://x.com/Boro_gpt/status/2136936820651032715) |
+| 1863 | [Holiday gifts · Shot transitions · 39.8 seconds](../usecases/1863.md) | [@alexnazarov_ai](https://x.com/alexnazarov_ai) | 2026-12-26 | [1](https://x.com/alexnazarov_ai/status/2136930771776446913) |
+| 1869 | [Around the table · Two in frame · 20 seconds](../usecases/1869.md) | [@O_Emmanuel_](https://x.com/O_Emmanuel_) | 2026-12-26 | [1](https://x.com/O_Emmanuel_/status/2136913695900897655) |
+| 1870 | [Winter scene · Spoken lines · 30 seconds](../usecases/1870.md) | [@marco_a_b_c](https://x.com/marco_a_b_c) | 2026-12-26 | [1](https://x.com/marco_a_b_c/status/2136908200456642700) |
+| 1873 | [Overhead · First appearance](../usecases/1873.md) | [@Boro_gpt](https://x.com/Boro_gpt) | 2026-12-26 | [1](https://x.com/Boro_gpt/status/2136896276411056232) |
+| 1882 | [Fashion look · Two in frame](../usecases/1882.md) | [@alexnazarov_ai](https://x.com/alexnazarov_ai) | 2026-12-26 | [1](https://x.com/alexnazarov_ai/status/2136870706977653181) |
+| 1884 | [In the garden · Footsteps](../usecases/1884.md) | [@KishenArt](https://x.com/KishenArt) | 2026-12-26 | [1](https://x.com/KishenArt/status/2136869842921881663) · [2](https://x.com/KishenArt/status/2136870370762514904) |
+| 1891 | [Training session · Combat timing](../usecases/1891.md) | [@BDFrankHoubre](https://x.com/BDFrankHoubre) | 2026-12-26 | [1](https://x.com/BDFrankHoubre/status/2136856561028854024) |
+| 1897 | [Behind the wheel · Shot transitions · 32.5 seconds](../usecases/1897.md) | [@ikaripress](https://x.com/ikaripress) | 2026-12-26 | [1](https://x.com/ikaripress/status/2136851677529448697) |
+| 1907 | [Interior scene · Shot transitions · 143.2 seconds](../usecases/1907.md) | [@Boro_gpt](https://x.com/Boro_gpt) | 2026-12-26 | [1](https://x.com/Boro_gpt/status/2136836252448223612) |
+| 1911 | [Street scene · At the microphone · 39.8 seconds](../usecases/1911.md) | [@alexnazarov_ai](https://x.com/alexnazarov_ai) | 2026-12-26 | [1](https://x.com/alexnazarov_ai/status/2136825289153933510) |
+| 1919 | [Rome on screen · On the verge of tears](../usecases/1919.md) | [@DtheW1995](https://x.com/DtheW1995) | 2026-12-26 | [1](https://x.com/DtheW1995/status/2136813978026131730) |
+| 1922 | [After dark · Spoken lines · 15 seconds](../usecases/1922.md) | [@DeepWhiteAI](https://x.com/DeepWhiteAI) | 2026-12-26 | [1](https://x.com/DeepWhiteAI/status/2136804682093969679) · [2](https://x.com/DeepWhiteAI/status/2136804684602245362) |
+| 1923 | [Street scene · A shift in angle · 15 seconds](../usecases/1923.md) | [@DeepWhiteAI](https://x.com/DeepWhiteAI) | 2026-12-26 | [1](https://x.com/DeepWhiteAI/status/2136804604545470958) · [2](https://x.com/DeepWhiteAI/status/2136804606818558092) |
+| 1940 | [Interior scene · A shift in angle · 10 seconds](../usecases/1940.md) | [@kawaii_chikyugi](https://x.com/kawaii_chikyugi) | 2026-12-24 | [1](https://x.com/kawaii_chikyugi/status/2135911573818593778) |
+| 1949 | [Around the table · Shot transitions · 30 seconds](../usecases/1949.md) | [@irekawarimaniax](https://x.com/irekawarimaniax) | 2026-12-23 | [1](https://x.com/irekawarimaniax/status/2135619598603223506) |
+| 1951 | [Beyond Earth · Footsteps](../usecases/1951.md) | [@Aqib__786Ai](https://x.com/Aqib__786Ai) | 2026-12-23 | [1](https://x.com/Aqib__786Ai/status/2135590476522954944) |
+| 1981 | [The cake · The first bite · 36.2 seconds](../usecases/1981.md) | [@Distribea](https://x.com/Distribea) | 2026-12-22 | [1](https://x.com/Distribea/status/2135223813298123114) |
+| 2007 | [Cityscape · Picking up speed · 90 seconds](../usecases/2007.md) | [@yourPlugAI](https://x.com/yourPlugAI) | 2026-12-21 | [1](https://x.com/yourPlugAI/status/2134985901172228461) |
+| 2008 | [After dark · Shot transitions · 9 seconds](../usecases/2008.md) | [@Goldym_30](https://x.com/Goldym_30) | 2026-12-21 | [1](https://x.com/Goldym_30/status/2134981459777896513) |
+| 2010 | [School days · Two in frame](../usecases/2010.md) | [@MADCREATE_AI](https://x.com/MADCREATE_AI) | 2026-12-21 | [1](https://x.com/MADCREATE_AI/status/2134963703200301244) |
+| 2025 | [Palace grounds · A moving viewpoint · 30.1 seconds](../usecases/2025.md) | [@shimis_88](https://x.com/shimis_88) | 2026-12-20 | [1](https://x.com/shimis_88/status/2134799086029291851) · [2](https://x.com/shimis_88/status/2134800602735706359) |
+| 2068 | [In the woods · Pursuit · 25 seconds](../usecases/2068.md) | [@genryu_kentarou](https://x.com/genryu_kentarou) | 2026-12-19 | [1](https://x.com/genryu_kentarou/status/2134412229957296422) · [2](https://x.com/genryu_kentarou/status/2134444867585757570) |
+| 2087 | [A steampunk walk home](../usecases/2087.md) | [@MADCREATE_AI](https://x.com/MADCREATE_AI) | 2026-12-19 | [1](https://x.com/MADCREATE_AI/status/2134263327979405454) |
 
 ## 🎨 Animation and anime
 
@@ -951,6 +1258,224 @@
 | 1317 | [Around the table · Shot transitions · 60 seconds](../usecases/1317.md) | [@tiktac121](https://x.com/tiktac121) | 2026-12-26 | [1](https://x.com/tiktac121/status/2136664467404620256) |
 | 1318 | [Interior scene · Shot transitions · 30 seconds](../usecases/1318.md) | [@besurei_vtuber](https://x.com/besurei_vtuber) | 2026-12-26 | [1](https://x.com/besurei_vtuber/status/2136660586981388597) |
 | 1320 | [Mascot · Shot transitions · 27 seconds](../usecases/1320.md) | [@karou2rikon](https://x.com/karou2rikon) | 2026-12-26 | [1](https://x.com/karou2rikon/status/2136647764750778548) |
+| 1323 | [Line drawing · Building the scene](../usecases/1323.md) | [@8v8oe](https://x.com/8v8oe) | 2026-12-26 | [1](https://x.com/8v8oe/status/2136618682306769281) |
+| 1325 | [Bedside scene · A change of gaze · 16 seconds](../usecases/1325.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-25 | [1](https://x.com/wagachanmini/status/2136608516253323537) |
+| 1332 | [Street scene · Pursuit · 15 seconds](../usecases/1332.md) | [@sakuya398ai](https://x.com/sakuya398ai) | 2026-12-25 | [1](https://x.com/sakuya398ai/status/2136482090501935542) |
+| 1333 | [Digital character · Spoken lines · 34.5 seconds](../usecases/1333.md) | [@route163_V9](https://x.com/route163_V9) | 2026-12-25 | [1](https://x.com/route163_V9/status/2136478206702371273) |
+| 1338 | [Armored fighter · Combat timing · 15 seconds](../usecases/1338.md) | [@xSpring_Lightx](https://x.com/xSpring_Lightx) | 2026-12-25 | [1](https://x.com/xSpring_Lightx/status/2136464336726163481) |
+| 1340 | [Mascot · Shopping trip · 24 seconds](../usecases/1340.md) | [@n_e_r_o](https://x.com/n_e_r_o) | 2026-12-25 | [1](https://x.com/n_e_r_o/status/2136462420193517644) |
+| 1342 | [Holiday gifts · Two in frame](../usecases/1342.md) | [@AICREATOR_A](https://x.com/AICREATOR_A) | 2026-12-25 | [1](https://x.com/AICREATOR_A/status/2136451750928486423) · [2](https://x.com/AICREATOR_A/status/2136451957263143082) |
+| 1344 | [Holiday gifts · First appearance](../usecases/1344.md) | [@NekozeBGM](https://x.com/NekozeBGM) | 2026-12-25 | [1](https://x.com/NekozeBGM/status/2136443185610318157) |
+| 1346 | [Mascot · Food preparation](../usecases/1346.md) | [@miho_07](https://x.com/miho_07) | 2026-12-25 | [1](https://x.com/miho_07/status/2136435701688463729) |
+| 1349 | [Holiday gifts · Shopping trip](../usecases/1349.md) | [@koshian_aomochi](https://x.com/koshian_aomochi) | 2026-12-25 | [1](https://x.com/koshian_aomochi/status/2136434290548457551) |
+| 1350 | [Mascot · Shot transitions · 58 seconds](../usecases/1350.md) | [@ee95102](https://x.com/ee95102) | 2026-12-25 | [1](https://x.com/ee95102/status/2136433811206365556) |
+| 1351 | [Mascot · Footsteps · 10 seconds · @myukun_hime](../usecases/1351.md) | [@myukun_hime](https://x.com/myukun_hime) | 2026-12-25 | [1](https://x.com/myukun_hime/status/2136431965012472057) |
+| 1353 | [Holiday gifts · Opening up · 39 seconds](../usecases/1353.md) | [@nkt_nekotehe](https://x.com/nkt_nekotehe) | 2026-12-25 | [1](https://x.com/nkt_nekotehe/status/2136426739576545400) |
+| 1355 | [Around the table · Two in frame · 10 seconds](../usecases/1355.md) | [@838twt](https://x.com/838twt) | 2026-12-25 | [1](https://x.com/838twt/status/2136421277351195125) |
+| 1356 | [Cat scene · Point of contact](../usecases/1356.md) | [@kuki_stock](https://x.com/kuki_stock) | 2026-12-25 | [1](https://x.com/kuki_stock/status/2136419930975408470) |
+| 1358 | [Maid costume · Combat timing](../usecases/1358.md) | [@DISTANCE867964](https://x.com/DISTANCE867964) | 2026-12-25 | [1](https://x.com/DISTANCE867964/status/2136392770851889187) · [2](https://x.com/DISTANCE867964/status/2135595169798082771) |
+| 1362 | [Street scene · Two in frame · 20 seconds](../usecases/1362.md) | [@oohiro35](https://x.com/oohiro35) | 2026-12-25 | [1](https://x.com/oohiro35/status/2136359049570714095) |
+| 1363 | [The cake · The first bite · 16 seconds](../usecases/1363.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-25 | [1](https://x.com/wagachanmini/status/2136357455852610008) |
+| 1364 | [A drink in hand · First appearance](../usecases/1364.md) | [@KonatsuAIFilm](https://x.com/KonatsuAIFilm) | 2026-12-25 | [1](https://x.com/KonatsuAIFilm/status/2136356217555763392) |
+| 1370 | [Yarn and stitches · Transformation](../usecases/1370.md) | [@calark2020](https://x.com/calark2020) | 2026-12-25 | [1](https://x.com/calark2020/status/2136333662392082875) |
+| 1371 | [Mascot · A change of gaze](../usecases/1371.md) | [@AkoBkun](https://x.com/AkoBkun) | 2026-12-25 | [1](https://x.com/AkoBkun/status/2136326761944395915) |
+| 1372 | [In the kitchen · Food preparation · 30 seconds](../usecases/1372.md) | [@Aqib__786Ai](https://x.com/Aqib__786Ai) | 2026-12-25 | [1](https://x.com/Aqib__786Ai/status/2136325383452516676) |
+| 1374 | [Holiday gifts · Two in frame · 24 seconds](../usecases/1374.md) | [@funofhiroic](https://x.com/funofhiroic) | 2026-12-25 | [1](https://x.com/funofhiroic/status/2136309161617199561) |
+| 1376 | [In the kitchen · Two in frame](../usecases/1376.md) | [@Sunny_Moon_Sky](https://x.com/Sunny_Moon_Sky) | 2026-12-25 | [1](https://x.com/Sunny_Moon_Sky/status/2136287460430864591) |
+| 1377 | [Holiday gifts · Holding a pose](../usecases/1377.md) | [@Gi5Oyr](https://x.com/Gi5Oyr) | 2026-12-25 | [1](https://x.com/Gi5Oyr/status/2136286423741563332) |
+| 1378 | [Mascot · Shot transitions · 30 seconds · @01apple30](../usecases/1378.md) | [@01apple30](https://x.com/01apple30) | 2026-12-25 | [1](https://x.com/01apple30/status/2136280929408794744) |
+| 1380 | [Holiday gifts · Opening up · 10 seconds](../usecases/1380.md) | [@Eringillust](https://x.com/Eringillust) | 2026-12-25 | [1](https://x.com/Eringillust/status/2136271556192133265) |
+| 1381 | [Winter scene · In flight · 16 seconds](../usecases/1381.md) | [@takechan_haitou](https://x.com/takechan_haitou) | 2026-12-25 | [1](https://x.com/takechan_haitou/status/2136266673389019344) |
+| 1382 | [Canine character · Two in frame · 37 seconds](../usecases/1382.md) | [@pukumongold](https://x.com/pukumongold) | 2026-12-25 | [1](https://x.com/pukumongold/status/2136263018514456802) |
+| 1383 | [Winter scene · In flight · 15 seconds](../usecases/1383.md) | [@take004006](https://x.com/take004006) | 2026-12-25 | [1](https://x.com/take004006/status/2136259417272369478) |
+| 1385 | [Mascot · Dance steps · 30 seconds](../usecases/1385.md) | [@HainoHaruu](https://x.com/HainoHaruu) | 2026-12-25 | [1](https://x.com/HainoHaruu/status/2136254345658384448) |
+| 1386 | [Interior scene · Footsteps](../usecases/1386.md) | [@count3to1interr](https://x.com/count3to1interr) | 2026-12-25 | [1](https://x.com/count3to1interr/status/2136252617139573218) |
+| 1389 | [Fox character · A shift in angle](../usecases/1389.md) | [@TanukiUkulele](https://x.com/TanukiUkulele) | 2026-12-24 | [1](https://x.com/TanukiUkulele/status/2136226202365079852) |
+| 1392 | [Holiday gifts · Opening up · 15 seconds](../usecases/1392.md) | [@inuyama_inuo](https://x.com/inuyama_inuo) | 2026-12-24 | [1](https://x.com/inuyama_inuo/status/2136220392058437924) |
+| 1393 | [Holiday gifts · Small gestures](../usecases/1393.md) | [@hmhm_vanilla_](https://x.com/hmhm_vanilla_) | 2026-12-24 | [1](https://x.com/hmhm_vanilla_/status/2136182465714868645) |
+| 1397 | [Interior scene · A change of gaze](../usecases/1397.md) | [@geeslab2522222](https://x.com/geeslab2522222) | 2026-12-24 | [1](https://x.com/geeslab2522222/status/2136142247976726921) |
+| 1399 | [Cat scene · Pursuit](../usecases/1399.md) | [@0xposa](https://x.com/0xposa) | 2026-12-24 | [1](https://x.com/0xposa/status/2136131222279798819) |
+| 1400 | [Face in frame · Transformation · 15 seconds · @xSpring_Lightx](../usecases/1400.md) | [@xSpring_Lightx](https://x.com/xSpring_Lightx) | 2026-12-24 | [1](https://x.com/xSpring_Lightx/status/2136129517639111110) |
+| 1402 | [Mascot · A change of gaze · 10 seconds](../usecases/1402.md) | [@allforbigfire](https://x.com/allforbigfire) | 2026-12-24 | [1](https://x.com/allforbigfire/status/2136115128886268148) |
+| 1404 | [Armored fighter · Picking up speed](../usecases/1404.md) | [@xSpring_Lightx](https://x.com/xSpring_Lightx) | 2026-12-24 | [1](https://x.com/xSpring_Lightx/status/2136092994797539585) |
+| 1407 | [School days · Shot transitions · 15 seconds](../usecases/1407.md) | [@KonatsuAIFilm](https://x.com/KonatsuAIFilm) | 2026-12-24 | [1](https://x.com/KonatsuAIFilm/status/2136083175785038089) |
+| 1408 | [Shrine visit · Small gestures · 36 seconds](../usecases/1408.md) | [@marohiko39](https://x.com/marohiko39) | 2026-12-24 | [1](https://x.com/marohiko39/status/2136082738231021696) |
+| 1411 | [In the kitchen · The first bite · 15 seconds](../usecases/1411.md) | [@Lilianna_felf](https://x.com/Lilianna_felf) | 2026-12-24 | [1](https://x.com/Lilianna_felf/status/2136063879704916082) |
+| 1412 | [Mascot · Dance steps · 15 seconds](../usecases/1412.md) | [@toriiRed](https://x.com/toriiRed) | 2026-12-24 | [1](https://x.com/toriiRed/status/2136056160944026051) |
+| 1414 | [Winter scene · Two in frame](../usecases/1414.md) | [@manatsu_aki](https://x.com/manatsu_aki) | 2026-12-24 | [1](https://x.com/manatsu_aki/status/2136055157335134664) |
+| 1415 | [In the garden · Picking up speed](../usecases/1415.md) | [@cfenghub](https://x.com/cfenghub) | 2026-12-24 | [1](https://x.com/cfenghub/status/2136050502928323019) |
+| 1417 | [Holiday gifts · Transformation · 30.1 seconds](../usecases/1417.md) | [@cu_kaleido](https://x.com/cu_kaleido) | 2026-12-24 | [1](https://x.com/cu_kaleido/status/2136049347599229340) |
+| 1418 | [Holiday gifts · Footsteps](../usecases/1418.md) | [@NekozeBGM](https://x.com/NekozeBGM) | 2026-12-24 | [1](https://x.com/NekozeBGM/status/2136044125640360304) |
+| 1419 | [Line drawing · Transformation](../usecases/1419.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-24 | [1](https://x.com/wagachanmini/status/2136043367004049819) |
+| 1420 | [After dark · Footsteps](../usecases/1420.md) | [@8T4q7caQPDuqQm2](https://x.com/8T4q7caQPDuqQm2) | 2026-12-24 | [1](https://x.com/8T4q7caQPDuqQm2/status/2136040636419813583) |
+| 1421 | [Mascot · Combat timing · 5 seconds](../usecases/1421.md) | [@watson_mahalo](https://x.com/watson_mahalo) | 2026-12-24 | [1](https://x.com/watson_mahalo/status/2136033615838650383) |
+| 1423 | [Holiday gifts · Small gestures · 15 seconds](../usecases/1423.md) | [@baeseuking98461](https://x.com/baeseuking98461) | 2026-12-24 | [1](https://x.com/baeseuking98461/status/2136010973668630703) |
+| 1424 | [In the kitchen · Food preparation · 32 seconds](../usecases/1424.md) | [@studio_oneroom](https://x.com/studio_oneroom) | 2026-12-24 | [1](https://x.com/studio_oneroom/status/2136010766163825111) |
+| 1425 | [Holiday gifts · A shift in angle](../usecases/1425.md) | [@baeseuking98461](https://x.com/baeseuking98461) | 2026-12-24 | [1](https://x.com/baeseuking98461/status/2136008700959846483) |
+| 1426 | [Winter scene · Footsteps · 30 seconds · @Sunny_Moon_Sky](../usecases/1426.md) | [@Sunny_Moon_Sky](https://x.com/Sunny_Moon_Sky) | 2026-12-24 | [1](https://x.com/Sunny_Moon_Sky/status/2135999471909802080) |
+| 1427 | [Planet Earth · The first bite](../usecases/1427.md) | [@maxz600](https://x.com/maxz600) | 2026-12-24 | [1](https://x.com/maxz600/status/2135999196612510119) |
+| 1430 | [Street scene · Shot transitions · 49 seconds](../usecases/1430.md) | [@n_gti](https://x.com/n_gti) | 2026-12-24 | [1](https://x.com/n_gti/status/2135977790080160145) |
+| 1432 | [Winter scene · Spoken lines · 15 seconds](../usecases/1432.md) | [@sudokou1203](https://x.com/sudokou1203) | 2026-12-24 | [1](https://x.com/sudokou1203/status/2135963317139022208) |
+| 1433 | [After dark · In flight](../usecases/1433.md) | [@suntaku10](https://x.com/suntaku10) | 2026-12-24 | [1](https://x.com/suntaku10/status/2135948507236503995) |
+| 1434 | [Holiday gifts · In flight](../usecases/1434.md) | [@TAKAOOOOOO](https://x.com/TAKAOOOOOO) | 2026-12-24 | [1](https://x.com/TAKAOOOOOO/status/2135946494322905146) |
+| 1436 | [School days · Picking up speed](../usecases/1436.md) | [@KonatsuAIFilm](https://x.com/KonatsuAIFilm) | 2026-12-24 | [1](https://x.com/KonatsuAIFilm/status/2135933488448851985) |
+| 1438 | [Face in frame · Gaze (0:15)](../usecases/1438.md) | [@kikoushi_peer](https://x.com/kikoushi_peer) | 2026-12-24 | [1](https://x.com/kikoushi_peer/status/2135917822744404318) |
+| 1440 | [Holiday gifts · First appearance · 12 seconds](../usecases/1440.md) | [@vliver0sane](https://x.com/vliver0sane) | 2026-12-24 | [1](https://x.com/vliver0sane/status/2135897735664693407) |
+| 1442 | [Mascot · Step by step](../usecases/1442.md) | [@Land_Y](https://x.com/Land_Y) | 2026-12-23 | [1](https://x.com/Land_Y/status/2135887986630033435) |
+| 1443 | [Winter scene · In flight · 15 seconds · @Eris_Create_Lab](../usecases/1443.md) | [@Eris_Create_Lab](https://x.com/Eris_Create_Lab) | 2026-12-23 | [1](https://x.com/Eris_Create_Lab/status/2135886831204118953) |
+| 1444 | [Bedside scene · A change of gaze · 60 seconds](../usecases/1444.md) | [@Feo_ozz](https://x.com/Feo_ozz) | 2026-12-23 | [1](https://x.com/Feo_ozz/status/2135865535741206626) · [2](https://x.com/Feo_ozz/status/2136231940365959613) |
+| 1445 | [Kimono · Small gestures · 10 seconds](../usecases/1445.md) | [@allforbigfire](https://x.com/allforbigfire) | 2026-12-23 | [1](https://x.com/allforbigfire/status/2135860029647663379) |
+| 1447 | [Winter scene · Footsteps · 10 seconds · @count3to1interr](../usecases/1447.md) | [@count3to1interr](https://x.com/count3to1interr) | 2026-12-23 | [1](https://x.com/count3to1interr/status/2135847310592803313) |
+| 1450 | [By the sea · Combat timing](../usecases/1450.md) | [@JukaStudiousdev](https://x.com/JukaStudiousdev) | 2026-12-23 | [1](https://x.com/JukaStudiousdev/status/2135749214395314372) |
+| 1451 | [Mascot · Ensemble scene · 30 seconds](../usecases/1451.md) | [@michoco96o8](https://x.com/michoco96o8) | 2026-12-23 | [1](https://x.com/michoco96o8/status/2135743865818898616) |
+| 1455 | [At work · Shot transitions · 28 seconds](../usecases/1455.md) | [@muse_to_nichijo](https://x.com/muse_to_nichijo) | 2026-12-23 | [1](https://x.com/muse_to_nichijo/status/2135714543133155699) |
+| 1456 | [Digital character · Transformation · 15 seconds](../usecases/1456.md) | [@Chiyu_AIart](https://x.com/Chiyu_AIart) | 2026-12-23 | [1](https://x.com/Chiyu_AIart/status/2135714238115307597) |
+| 1458 | [Open water · Leap and landing](../usecases/1458.md) | [@teghral](https://x.com/teghral) | 2026-12-23 | [1](https://x.com/teghral/status/2135706536035184825) |
+| 1460 | [Mascot · In motion · 24 seconds](../usecases/1460.md) | [@PeopoLyncher](https://x.com/PeopoLyncher) | 2026-12-23 | [1](https://x.com/PeopoLyncher/status/2135686963403354185) |
+| 1473 | [Anime sequence · Combat timing · 140 seconds](../usecases/1473.md) | [@rosexSi](https://x.com/rosexSi) | 2027-01-01 | [1](https://x.com/rosexSi/status/2139045324576702555) · [2](https://x.com/rosexSi/status/2139047448559648777) |
+| 1477 | [Street scene · Footsteps · 30 seconds](../usecases/1477.md) | [@SALLOW_SL](https://x.com/SALLOW_SL) | 2026-12-17 | [1](https://x.com/SALLOW_SL/status/2133441595110490374) · [2](https://x.com/SALLOW_SL/status/2139012268868407721) |
+| 1480 | [Winter scene · Small gestures · 10 seconds](../usecases/1480.md) | [@moltikuji](https://x.com/moltikuji) | 2026-12-31 | [1](https://x.com/moltikuji/status/2138709419588542505) · [2](https://x.com/moltikuji/status/2138873738477416857) |
+| 1484 | [Interior scene · Two in frame · 20 seconds](../usecases/1484.md) | [@logicolman](https://x.com/logicolman) | 2026-12-31 | [1](https://x.com/logicolman/status/2138713936987865594) |
+| 1485 | [Around the table · Two in frame · 18 seconds](../usecases/1485.md) | [@marulimoai](https://x.com/marulimoai) | 2026-12-31 | [1](https://x.com/marulimoai/status/2138613816162386432) · [2](https://x.com/marulimoai/status/2138627628571717642) |
+| 1489 | [On the road · Shot transitions](../usecases/1489.md) | [@MeguruAtlas](https://x.com/MeguruAtlas) | 2026-12-30 | [1](https://x.com/MeguruAtlas/status/2138387153302470660) · [2](https://x.com/MeguruAtlas/status/2138427374844903543) |
+| 1490 | [Creature encounter · First appearance](../usecases/1490.md) | [@glark0x](https://x.com/glark0x) | 2026-12-31 | [1](https://x.com/glark0x/status/2138427243529470240) |
+| 1492 | [Cityscape · First appearance](../usecases/1492.md) | [@___mochi_mlife](https://x.com/___mochi_mlife) | 2026-12-30 | [1](https://x.com/___mochi_mlife/status/2138423920814682250) |
+| 1494 | [Mascot · Holding a pose · 10 seconds](../usecases/1494.md) | [@micchan_works](https://x.com/micchan_works) | 2026-12-30 | [1](https://x.com/micchan_works/status/2138420814131462627) |
+| 1504 | [Line drawing · Transformation · 140.1 seconds](../usecases/1504.md) | [@sakuya398ai](https://x.com/sakuya398ai) | 2026-12-30 | [1](https://x.com/sakuya398ai/status/2138388134987809165) · [2](https://x.com/sakuya398ai/status/2138388413766328549) |
+| 1506 | [At work · At the microphone](../usecases/1506.md) | [@sirop](https://x.com/sirop) | 2026-12-30 | [1](https://x.com/sirop/status/2138382568101974468) |
+| 1510 | [Anime sequence · Combat timing · 10 seconds](../usecases/1510.md) | [@satoshicaio](https://x.com/satoshicaio) | 2026-12-30 | [1](https://x.com/satoshicaio/status/2138380137146233022) |
+| 1522 | [Mascot · Two in frame · 10 seconds](../usecases/1522.md) | [@katayokusan](https://x.com/katayokusan) | 2026-12-30 | [1](https://x.com/katayokusan/status/2138353479009947663) |
+| 1529 | [Mascot · Holding a pose · 6 seconds](../usecases/1529.md) | [@teghral](https://x.com/teghral) | 2026-12-30 | [1](https://x.com/teghral/status/2138343779405042150) |
+| 1530 | [Mascot · A shift in angle](../usecases/1530.md) | [@teghral](https://x.com/teghral) | 2026-12-30 | [1](https://x.com/teghral/status/2138343542275883458) |
+| 1536 | [Bedside scene · A change of gaze · 10 seconds](../usecases/1536.md) | [@otofuuu_ai](https://x.com/otofuuu_ai) | 2026-12-30 | [1](https://x.com/otofuuu_ai/status/2138331232308208036) |
+| 1553 | [Open water · A shift in angle](../usecases/1553.md) | [@walkan7S](https://x.com/walkan7S) | 2026-12-27 | [1](https://x.com/walkan7S/status/2137193957486702647) · [2](https://x.com/walkan7S/status/2138297303358407149) |
+| 1554 | [The cake · Two in frame](../usecases/1554.md) | [@walkan7S](https://x.com/walkan7S) | 2026-12-29 | [1](https://x.com/walkan7S/status/2137790686833602662) · [2](https://x.com/walkan7S/status/2138297082415042651) |
+| 1569 | [Toy figure · Shot transitions · 15 seconds](../usecases/1569.md) | [@getkomusen](https://x.com/getkomusen) | 2026-12-30 | [1](https://x.com/getkomusen/status/2138274258426229007) |
+| 1583 | [Mascot · Shot transitions · 28 seconds](../usecases/1583.md) | [@muse_to_nichijo](https://x.com/muse_to_nichijo) | 2026-12-30 | [1](https://x.com/muse_to_nichijo/status/2138251260591755410) |
+| 1598 | [In the kitchen · The first bite · 10 seconds](../usecases/1598.md) | [@myukun_hime](https://x.com/myukun_hime) | 2026-12-30 | [1](https://x.com/myukun_hime/status/2138233676789944543) |
+| 1603 | [Face in frame · Turning (0:09.4)](../usecases/1603.md) | [@bobolv235824](https://x.com/bobolv235824) | 2026-12-30 | [1](https://x.com/bobolv235824/status/2138225404108529691) · [2](https://x.com/bobolv235824/status/2138225411964440796) |
+| 1606 | [Interior scene · Footsteps · 10 seconds](../usecases/1606.md) | [@count3to1interr](https://x.com/count3to1interr) | 2026-12-30 | [1](https://x.com/count3to1interr/status/2138194891251515656) |
+| 1609 | [Fox character · Two in frame](../usecases/1609.md) | [@Pasta_Aquila](https://x.com/Pasta_Aquila) | 2026-12-30 | [1](https://x.com/Pasta_Aquila/status/2138148368186748976) |
+| 1610 | [Holiday gifts · Shopping trip · 30 seconds](../usecases/1610.md) | [@karou2rikon](https://x.com/karou2rikon) | 2026-12-30 | [1](https://x.com/karou2rikon/status/2138147248441811134) |
+| 1613 | [Cat scene · Two in frame · 13 seconds](../usecases/1613.md) | [@Radokuro_game5](https://x.com/Radokuro_game5) | 2026-12-30 | [1](https://x.com/Radokuro_game5/status/2138128715376976244) |
+| 1615 | [Cityscape · A growing crowd](../usecases/1615.md) | [@sasaki_ai_x](https://x.com/sasaki_ai_x) | 2026-12-30 | [1](https://x.com/sasaki_ai_x/status/2138115562878496801) |
+| 1616 | [In the woods · Combat timing](../usecases/1616.md) | [@hii_roto](https://x.com/hii_roto) | 2026-12-30 | [1](https://x.com/hii_roto/status/2138097086088577486) |
+| 1623 | [Street scene · Leap and landing](../usecases/1623.md) | [@skateprompts](https://x.com/skateprompts) | 2026-12-29 | [1](https://x.com/skateprompts/status/2138027296124702873) |
+| 1626 | [Beyond Earth · Leap and landing](../usecases/1626.md) | [@stonekaiju](https://x.com/stonekaiju) | 2026-12-29 | [1](https://x.com/stonekaiju/status/2138009385238765685) |
+| 1630 | [Armored fighter · Combat timing · 21 seconds](../usecases/1630.md) | [@lilreaperjr](https://x.com/lilreaperjr) | 2026-12-29 | [1](https://x.com/lilreaperjr/status/2137990928728227933) |
+| 1644 | [Cityscape · Combat timing · 47.8 seconds](../usecases/1644.md) | [@trydolphinai](https://x.com/trydolphinai) | 2026-12-29 | [1](https://x.com/trydolphinai/status/2137897909479968829) |
+| 1645 | [Winter scene · First appearance](../usecases/1645.md) | [@1234go_rock](https://x.com/1234go_rock) | 2026-12-29 | [1](https://x.com/1234go_rock/status/2137895677602701371) |
+| 1647 | [Castle walls · A shift in angle](../usecases/1647.md) | [@DavidLi36143625](https://x.com/DavidLi36143625) | 2026-12-29 | [1](https://x.com/DavidLi36143625/status/2137893430110089238) |
+| 1658 | [Mascot · Picking up speed](../usecases/1658.md) | [@stonekaiju](https://x.com/stonekaiju) | 2026-12-29 | [1](https://x.com/stonekaiju/status/2137868385002349035) |
+| 1664 | [Mascot · Footsteps · 14.9 seconds](../usecases/1664.md) | [@WhisperBK](https://x.com/WhisperBK) | 2026-12-29 | [1](https://x.com/WhisperBK/status/2137855775259443609) · [2](https://x.com/WhisperBK/status/2137858782298542379) |
+| 1665 | [Maid costume · The first bite](../usecases/1665.md) | [@hapinyanlab](https://x.com/hapinyanlab) | 2026-12-29 | [1](https://x.com/hapinyanlab/status/2137858667898945994) |
+| 1696 | [Anime sequence · Combat timing · 24 seconds](../usecases/1696.md) | [@Wietama90](https://x.com/Wietama90) | 2026-12-18 | [1](https://x.com/Wietama90/status/2133841764683489325) · [2](https://x.com/Wietama90/status/2137771958301552850) |
+| 1698 | [Digital character · A growing crowd](../usecases/1698.md) | [@ogzrxf](https://x.com/ogzrxf) | 2026-12-29 | [1](https://x.com/ogzrxf/status/2137763539796550013) |
+| 1707 | [Digital character · Transformation · 10 seconds](../usecases/1707.md) | [@yoshi_na04](https://x.com/yoshi_na04) | 2026-12-29 | [1](https://x.com/yoshi_na04/status/2137746679583711251) |
+| 1709 | [Gameplay · Combat timing · 24 seconds](../usecases/1709.md) | [@badffavali](https://x.com/badffavali) | 2026-12-29 | [1](https://x.com/badffavali/status/2137740347547558274) |
+| 1717 | [A cat and a panda trade blows](../usecases/1717.md) | [@BlackManbn](https://x.com/BlackManbn) | 2026-12-28 | [1](https://x.com/BlackManbn/status/2137449973302145488) · [2](https://x.com/hhl_gaming/status/2137709689832132777) |
+| 1720 | [Armored fighter · Picking up speed · 20 seconds](../usecases/1720.md) | [@SSGREAPER_](https://x.com/SSGREAPER_) | 2026-12-29 | [1](https://x.com/SSGREAPER_/status/2137704820723318963) |
+| 1730 | [Anime sequence · Dance steps](../usecases/1730.md) | [@akiweb8528](https://x.com/akiweb8528) | 2026-12-28 | [1](https://x.com/akiweb8528/status/2137500307303330061) · [2](https://x.com/akiweb8528/status/2137503555858964748) |
+| 1732 | [Open water · In flight](../usecases/1732.md) | [@niramayo2096](https://x.com/niramayo2096) | 2026-12-26 | [1](https://x.com/niramayo2096/status/2136668574551093733) · [2](https://x.com/niramayo2096/status/2137401414020386976) |
+| 1733 | [Mascot · Shot transitions · 15 seconds](../usecases/1733.md) | [@niramayo2096](https://x.com/niramayo2096) | 2026-12-26 | [1](https://x.com/niramayo2096/status/2136703807220240743) · [2](https://x.com/niramayo2096/status/2137401351349162386) |
+| 1737 | [Mascot · Dance steps · 10 seconds](../usecases/1737.md) | [@TomoSlow](https://x.com/TomoSlow) | 2026-12-27 | [1](https://x.com/TomoSlow/status/2137119289148838109) · [2](https://x.com/TomoSlow/status/2137327040667980285) |
+| 1745 | [In the garden · Shot transitions · 82.6 seconds](../usecases/1745.md) | [@HasudaAshito](https://x.com/HasudaAshito) | 2026-12-27 | [1](https://x.com/HasudaAshito/status/2137261471356932503) |
+| 1751 | [Anime sequence · Combat timing · 26 seconds](../usecases/1751.md) | [@sandmrk](https://x.com/sandmrk) | 2026-12-27 | [1](https://x.com/sandmrk/status/2137153764016656474) · [2](https://x.com/sandmrk/status/2137217459971346809) |
+| 1752 | [Winter scene · Ensemble scene · 30 seconds](../usecases/1752.md) | [@harriet_moser](https://x.com/harriet_moser) | 2026-12-27 | [1](https://x.com/harriet_moser/status/2137216899419087250) |
+| 1758 | [In the garden · Two in frame · 52.5 seconds](../usecases/1758.md) | [@daiusami](https://x.com/daiusami) | 2026-12-27 | [1](https://x.com/daiusami/status/2137204779877277709) |
+| 1764 | [Armored fighter · Combat timing · 20.9 seconds](../usecases/1764.md) | [@onlyjepe](https://x.com/onlyjepe) | 2026-12-27 | [1](https://x.com/onlyjepe/status/2137199171602092535) |
+| 1767 | [Face in frame · Gaze (0:10, @OfVeteran64719)](../usecases/1767.md) | [@OfVeteran64719](https://x.com/OfVeteran64719) | 2026-12-27 | [1](https://x.com/OfVeteran64719/status/2137194704228024630) |
+| 1782 | [Castle walls · Footsteps](../usecases/1782.md) | [@ponkotsu_AI_SD](https://x.com/ponkotsu_AI_SD) | 2026-12-27 | [1](https://x.com/ponkotsu_AI_SD/status/2137167434520096817) |
+| 1789 | [Interior scene · Transformation](../usecases/1789.md) | [@zeng_wt](https://x.com/zeng_wt) | 2026-12-27 | [1](https://x.com/zeng_wt/status/2137156876072534175) |
+| 1795 | [Face in frame · Combat timing · 30 seconds](../usecases/1795.md) | [@onlyjepe](https://x.com/onlyjepe) | 2026-12-27 | [1](https://x.com/onlyjepe/status/2137150562617733619) |
+| 1798 | [Cityscape · First appearance · 15 seconds](../usecases/1798.md) | [@fushimeAI](https://x.com/fushimeAI) | 2026-12-27 | [1](https://x.com/fushimeAI/status/2137145589070807163) |
+| 1829 | [Armored fighter · Combat timing · 10 seconds](../usecases/1829.md) | [@KadeInTheShell](https://x.com/KadeInTheShell) | 2026-12-27 | [1](https://x.com/KadeInTheShell/status/2137058580087857660) |
+| 1835 | [Interior scene · Shot transitions · 38.4 seconds](../usecases/1835.md) | [@23AIart](https://x.com/23AIart) | 2026-12-27 | [1](https://x.com/23AIart/status/2137039945110028744) |
+| 1838 | [In the garden · Small gestures](../usecases/1838.md) | [@GuntasSinghIN](https://x.com/GuntasSinghIN) | 2026-12-27 | [1](https://x.com/GuntasSinghIN/status/2137030117788406138) |
+| 1840 | [Castle walls · Combat timing · 15 seconds](../usecases/1840.md) | [@death_usagi](https://x.com/death_usagi) | 2026-12-27 | [1](https://x.com/death_usagi/status/2137012303807549772) |
+| 1847 | [Creature encounter · Combat timing · 15 seconds](../usecases/1847.md) | [@Hariswebgl](https://x.com/Hariswebgl) | 2026-12-27 | [1](https://x.com/Hariswebgl/status/2136985824332034192) |
+| 1857 | [In the kitchen · Footsteps](../usecases/1857.md) | [@SamCandler89](https://x.com/SamCandler89) | 2026-12-26 | [1](https://x.com/SamCandler89/status/2136944074724897199) |
+| 1860 | [Digital character · Shot transitions · 13 seconds · @Preda2005](../usecases/1860.md) | [@Preda2005](https://x.com/Preda2005) | 2026-12-26 | [1](https://x.com/Preda2005/status/2136940807353696341) |
+| 1866 | [In the kitchen · Downward motion · 30 seconds](../usecases/1866.md) | [@itxsarmadd](https://x.com/itxsarmadd) | 2026-12-26 | [1](https://x.com/itxsarmadd/status/2136917428563296718) |
+| 1871 | [Cat scene · Transformation](../usecases/1871.md) | [@elmechaneco](https://x.com/elmechaneco) | 2026-12-26 | [1](https://x.com/elmechaneco/status/2136904364799488431) |
+| 1886 | [Line drawing · Transformation · 25 seconds](../usecases/1886.md) | [@icreatelife](https://x.com/icreatelife) | 2026-12-26 | [1](https://x.com/icreatelife/status/2136867314360598745) |
+| 1892 | [Street scene · Combat timing · 16 seconds](../usecases/1892.md) | [@FrameTheoryLab](https://x.com/FrameTheoryLab) | 2026-12-26 | [1](https://x.com/FrameTheoryLab/status/2136855228704256382) |
+| 1896 | [Armored fighter · Holding a pose · 10 seconds](../usecases/1896.md) | [@ponkotsu_AI_SD](https://x.com/ponkotsu_AI_SD) | 2026-12-26 | [1](https://x.com/ponkotsu_AI_SD/status/2136851681526915137) |
+| 1900 | [Riverside · A moving viewpoint](../usecases/1900.md) | [@NeoHideyoshi](https://x.com/NeoHideyoshi) | 2026-12-26 | [1](https://x.com/NeoHideyoshi/status/2136846531638771936) |
+| 1901 | [Anime sequence · Shot transitions · 15 seconds · @muroakira](../usecases/1901.md) | [@muroakira](https://x.com/muroakira) | 2026-12-26 | [1](https://x.com/muroakira/status/2136636413391294523) · [2](https://x.com/muroakira/status/2136845908683989394) |
+| 1904 | [After dark · In flight · 21.3 seconds](../usecases/1904.md) | [@omiya_yuko](https://x.com/omiya_yuko) | 2026-12-26 | [1](https://x.com/omiya_yuko/status/2136842693204689206) · [2](https://x.com/omiya_yuko/status/2136842791221350592) |
+| 1910 | [After dark · Shot transitions · 30 seconds](../usecases/1910.md) | [@BlackManbn](https://x.com/BlackManbn) | 2026-12-26 | [1](https://x.com/BlackManbn/status/2136825681376117098) · [2](https://x.com/BlackManbn/status/2136825685364944994) |
+| 1914 | [Toy figure · First appearance](../usecases/1914.md) | [@itxsarmadd](https://x.com/itxsarmadd) | 2026-12-26 | [1](https://x.com/itxsarmadd/status/2136821170876055746) |
+| 1925 | [Interior scene · Small gestures · 18 seconds](../usecases/1925.md) | [@pukumongold](https://x.com/pukumongold) | 2026-12-23 | [1](https://x.com/pukumongold/status/2135773275422884271) · [2](https://x.com/pukumongold/status/2136798189512695967) |
+| 1927 | [Anime sequence · Combat timing · 15 seconds](../usecases/1927.md) | [@guruten2012](https://x.com/guruten2012) | 2026-12-26 | [1](https://x.com/guruten2012/status/2136751660257218714) · [2](https://x.com/guruten2012/status/2136756309638914470) |
+| 1929 | [Anime sequence · Dance steps · 20 seconds](../usecases/1929.md) | [@akiweb8528](https://x.com/akiweb8528) | 2026-12-25 | [1](https://x.com/akiweb8528/status/2136427285481935035) · [2](https://x.com/akiweb8528/status/2136431231609053558) |
+| 1933 | [A pencil brings a boy to life](../usecases/1933.md) | [@cfenghub](https://x.com/cfenghub) | 2026-12-25 | [1](https://x.com/cfenghub/status/2136261139939852443) · [2](https://x.com/cfenghub/status/2136296657147121862) · [3](https://x.com/cfenghub/status/2136261140774617090) |
+| 1934 | [Toy figure · Spoken lines](../usecases/1934.md) | [@hinahina2nd_ai](https://x.com/hinahina2nd_ai) | 2026-12-24 | [1](https://x.com/hinahina2nd_ai/status/2136220380205666548) |
+| 1935 | [On stage · Combat timing](../usecases/1935.md) | [@aireminiscent](https://x.com/aireminiscent) | 2026-12-24 | [1](https://x.com/aireminiscent/status/2136196714671510005) |
+| 1936 | [The Keepers of Odds and Ends in short scenes](../usecases/1936.md) | [@henrydaubrez](https://x.com/henrydaubrez) | 2026-12-16 | [1](https://x.com/henrydaubrez/status/2133324104480829791) · [2](https://x.com/MachineCinemaAI/status/2136137646783041782) · [3](https://x.com/MachineCinemaAI/status/2136137645616926828) |
+| 1944 | [Mascot · Shot transitions · 16 seconds](../usecases/1944.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-23 | [1](https://x.com/wagachanmini/status/2135679785024254016) |
+| 1947 | [Digital character · Shot transitions · 15 seconds · @KonatsuAIFilm](../usecases/1947.md) | [@KonatsuAIFilm](https://x.com/KonatsuAIFilm) | 2026-12-23 | [1](https://x.com/KonatsuAIFilm/status/2135648854095880688) |
+| 1948 | [Around the table · Two in frame · 16 seconds](../usecases/1948.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-23 | [1](https://x.com/wagachanmini/status/2135625544477851769) |
+| 1950 | [Holiday gifts · Dance steps](../usecases/1950.md) | [@BirdHouseSignal](https://x.com/BirdHouseSignal) | 2026-12-23 | [1](https://x.com/BirdHouseSignal/status/2135609535545094649) |
+| 1953 | [Mascot · The first bite · 15 seconds · @Gi5Oyr](../usecases/1953.md) | [@Gi5Oyr](https://x.com/Gi5Oyr) | 2026-12-23 | [1](https://x.com/Gi5Oyr/status/2135567355166208415) |
+| 1957 | [Wukong and Erlang in one take](../usecases/1957.md) | [@BtcK241918](https://x.com/BtcK241918) | 2026-12-22 | [1](https://x.com/BtcK241918/status/2135433195378397355) · [2](https://x.com/BtcK241918/status/2135434030170706258) · [3](https://x.com/BtcK241918/status/2135433536450809928) |
+| 1961 | [Mascot · Holding a pose · 10 seconds · @momoyuki_muse](../usecases/1961.md) | [@momoyuki_muse](https://x.com/momoyuki_muse) | 2026-12-22 | [1](https://x.com/momoyuki_muse/status/2135383617841033328) |
+| 1962 | [Armored fighter · Ensemble scene](../usecases/1962.md) | [@Pasta_Aquila](https://x.com/Pasta_Aquila) | 2026-12-22 | [1](https://x.com/Pasta_Aquila/status/2135375909561737381) |
+| 1963 | [Anime sequence · Combat timing · 15.8 seconds](../usecases/1963.md) | [@TMSmart2022](https://x.com/TMSmart2022) | 2026-12-22 | [1](https://x.com/TMSmart2022/status/2135373299001815059) |
+| 1967 | [Cat scene · Footsteps · 30 seconds](../usecases/1967.md) | [@grokrookie](https://x.com/grokrookie) | 2026-12-22 | [1](https://x.com/grokrookie/status/2135330102011732195) |
+| 1971 | [Interior scene · Footsteps · 20 seconds](../usecases/1971.md) | [@arafichan](https://x.com/arafichan) | 2026-12-22 | [1](https://x.com/arafichan/status/2135317336731312456) |
+| 1972 | [Armored fighter · Shot transitions · 30 seconds](../usecases/1972.md) | [@ninsuke_03](https://x.com/ninsuke_03) | 2026-12-22 | [1](https://x.com/ninsuke_03/status/2135314599985783243) |
+| 1976 | [Line drawing · Small gestures · 27.4 seconds](../usecases/1976.md) | [@haiboku2019](https://x.com/haiboku2019) | 2026-12-22 | [1](https://x.com/haiboku2019/status/2135280276607758750) |
+| 1978 | [Mascot · On the verge of tears](../usecases/1978.md) | [@muse_to_nichijo](https://x.com/muse_to_nichijo) | 2026-12-22 | [1](https://x.com/muse_to_nichijo/status/2135252064179720513) |
+| 1979 | [Interior scene · Shot transitions · 30 seconds · @akemiwork](../usecases/1979.md) | [@akemiwork](https://x.com/akemiwork) | 2026-12-22 | [1](https://x.com/akemiwork/status/2135239497617219971) |
+| 1988 | [Digital character · Shot transitions · 13 seconds · @onomatoai](../usecases/1988.md) | [@onomatoai](https://x.com/onomatoai) | 2026-12-22 | [1](https://x.com/onomatoai/status/2135190039353307139) |
+| 1989 | [At work · Shot transitions · 25 seconds](../usecases/1989.md) | [@vliver0sane](https://x.com/vliver0sane) | 2026-12-22 | [1](https://x.com/vliver0sane/status/2135188840226927016) |
+| 1991 | [Fashion look · A shift in angle · 10 seconds](../usecases/1991.md) | [@kurotoppo](https://x.com/kurotoppo) | 2026-12-21 | [1](https://x.com/kurotoppo/status/2135115982079410624) |
+| 1999 | [Face in frame · Gaze (0:12)](../usecases/1999.md) | [@kyokou_ch](https://x.com/kyokou_ch) | 2026-12-21 | [1](https://x.com/kyokou_ch/status/2135017856400232699) |
+| 2002 | [Winter scene · Two in frame · 30 seconds](../usecases/2002.md) | [@sailorv321](https://x.com/sailorv321) | 2026-12-21 | [1](https://x.com/sailorv321/status/2135004327924433289) |
+| 2003 | [Anime sequence · Dance steps · 41 seconds](../usecases/2003.md) | [@ehimerio](https://x.com/ehimerio) | 2026-12-21 | [1](https://x.com/ehimerio/status/2134997578358149571) |
+| 2005 | [Basketball court · Leap and landing · 30 seconds](../usecases/2005.md) | [@dVGBP2SIqE55447](https://x.com/dVGBP2SIqE55447) | 2026-12-21 | [1](https://x.com/dVGBP2SIqE55447/status/2134990502768648686) |
+| 2006 | [Anime sequence · Picking up speed · 10.5 seconds](../usecases/2006.md) | [@neko38tokage](https://x.com/neko38tokage) | 2026-12-21 | [1](https://x.com/neko38tokage/status/2134989436689731948) |
+| 2012 | [Overhead · In flight · 10 seconds](../usecases/2012.md) | [@botcyan_beikabu](https://x.com/botcyan_beikabu) | 2026-12-21 | [1](https://x.com/botcyan_beikabu/status/2134960680113741971) |
+| 2014 | [Anime sequence · First appearance · 6 seconds](../usecases/2014.md) | [@NSJ77755246](https://x.com/NSJ77755246) | 2026-12-21 | [1](https://x.com/NSJ77755246/status/2134950455671456075) |
+| 2015 | [Holiday gifts · First appearance · 15 seconds](../usecases/2015.md) | [@kisaragi_sakura](https://x.com/kisaragi_sakura) | 2026-12-21 | [1](https://x.com/kisaragi_sakura/status/2134937535960817904) |
+| 2020 | [In the woods · Pursuit · 15 seconds](../usecases/2020.md) | [@HoneyBiu](https://x.com/HoneyBiu) | 2026-12-21 | [1](https://x.com/HoneyBiu/status/2134857446900355107) |
+| 2023 | [On stage · Dance steps · 30 seconds · @Okomedaisyuki](../usecases/2023.md) | [@Okomedaisyuki](https://x.com/Okomedaisyuki) | 2026-12-21 | [1](https://x.com/Okomedaisyuki/status/2134820540615708909) |
+| 2024 | [Holiday gifts · Dance steps · 30 seconds](../usecases/2024.md) | [@Okomedaisyuki](https://x.com/Okomedaisyuki) | 2026-12-21 | [1](https://x.com/Okomedaisyuki/status/2134817681790710228) |
+| 2026 | [Water surface · Shot transitions · 15 seconds](../usecases/2026.md) | [@niramayo2096](https://x.com/niramayo2096) | 2026-12-20 | [1](https://x.com/niramayo2096/status/2134772581551034440) |
+| 2027 | [Anime sequence · Picking up speed · 15 seconds](../usecases/2027.md) | [@aiimaginarium](https://x.com/aiimaginarium) | 2026-12-20 | [1](https://x.com/aiimaginarium/status/2134759495498924139) |
+| 2028 | [Mechanical character · Combat timing · 15 seconds](../usecases/2028.md) | [@kuronyan969696](https://x.com/kuronyan969696) | 2026-12-20 | [1](https://x.com/kuronyan969696/status/2134718844434596031) |
+| 2030 | [Anime sequence · Small gestures](../usecases/2030.md) | [@de_nier_ai](https://x.com/de_nier_ai) | 2026-12-20 | [1](https://x.com/de_nier_ai/status/2134652030757351464) |
+| 2031 | [Line drawing · Shot transitions](../usecases/2031.md) | [@ninsuke_03](https://x.com/ninsuke_03) | 2026-12-20 | [1](https://x.com/ninsuke_03/status/2134651551054709206) |
+| 2037 | [After dark · A shift in angle · 15 seconds](../usecases/2037.md) | [@nebulucia](https://x.com/nebulucia) | 2026-12-20 | [1](https://x.com/nebulucia/status/2134624281820856509) |
+| 2038 | [Fashion look · Holding a pose · 20 seconds](../usecases/2038.md) | [@shiori_ai_diary](https://x.com/shiori_ai_diary) | 2026-12-20 | [1](https://x.com/shiori_ai_diary/status/2134619850358026482) |
+| 2041 | [Mascot · Dance steps · 20 seconds](../usecases/2041.md) | [@mominoki0824](https://x.com/mominoki0824) | 2026-12-20 | [1](https://x.com/mominoki0824/status/2134602670555922713) |
+| 2044 | [Cityscape · Leap and landing](../usecases/2044.md) | [@neetman3](https://x.com/neetman3) | 2026-12-20 | [1](https://x.com/neetman3/status/2134590093830889882) |
+| 2045 | [Fantasy world · First appearance](../usecases/2045.md) | [@29meat_ai](https://x.com/29meat_ai) | 2026-12-20 | [1](https://x.com/29meat_ai/status/2134585981902959024) |
+| 2049 | [Creature encounter · Combat timing · 20 seconds](../usecases/2049.md) | [@kodama_aiojisan](https://x.com/kodama_aiojisan) | 2026-12-20 | [1](https://x.com/kodama_aiojisan/status/2134558168659193868) · [2](https://x.com/kodama_aiojisan/status/2134558170324390359) |
+| 2050 | [Fantasy world · Footsteps](../usecases/2050.md) | [@queen__spider](https://x.com/queen__spider) | 2026-12-20 | [1](https://x.com/queen__spider/status/2134543963956912266) |
+| 2052 | [Cityscape · Footsteps · 30 seconds](../usecases/2052.md) | [@kabeaiillust](https://x.com/kabeaiillust) | 2026-12-20 | [1](https://x.com/kabeaiillust/status/2134530321580249113) |
+| 2053 | [On the road · Shot transitions · 38.8 seconds](../usecases/2053.md) | [@Hakosan_Vtuber](https://x.com/Hakosan_Vtuber) | 2026-12-20 | [1](https://x.com/Hakosan_Vtuber/status/2134529229228216673) |
+| 2054 | [Face in frame · Speaking (0:15)](../usecases/2054.md) | [@shiori_ai_diary](https://x.com/shiori_ai_diary) | 2026-12-20 | [1](https://x.com/shiori_ai_diary/status/2134510569122369646) |
+| 2059 | [Anime sequence · Holding a pose · 10 seconds](../usecases/2059.md) | [@de_nier_ai](https://x.com/de_nier_ai) | 2026-12-20 | [1](https://x.com/de_nier_ai/status/2134497824956117327) |
+| 2060 | [Maid costume · Small gestures](../usecases/2060.md) | [@TAKAUNIDAS](https://x.com/TAKAUNIDAS) | 2026-12-20 | [1](https://x.com/TAKAUNIDAS/status/2134497726536761692) |
+| 2062 | [Armored fighter · Combat timing · 15 seconds · @kougami74](../usecases/2062.md) | [@kougami74](https://x.com/kougami74) | 2026-12-20 | [1](https://x.com/kougami74/status/2134488658346647673) |
+| 2066 | [Gameplay · Combat timing · 15 seconds](../usecases/2066.md) | [@magixal4](https://x.com/magixal4) | 2026-12-20 | [1](https://x.com/magixal4/status/2134458008683851999) |
+| 2071 | [Mechanical character · Combat timing · 41 seconds](../usecases/2071.md) | [@kodama_aiojisan](https://x.com/kodama_aiojisan) | 2026-12-19 | [1](https://x.com/kodama_aiojisan/status/2134434352675135947) |
+| 2072 | [Shrine visit · First appearance](../usecases/2072.md) | [@niramayo2096](https://x.com/niramayo2096) | 2026-12-19 | [1](https://x.com/niramayo2096/status/2134432339531051504) |
+| 2075 | [Planet Earth · A moving viewpoint](../usecases/2075.md) | [@bywind_art](https://x.com/bywind_art) | 2026-12-19 | [1](https://x.com/bywind_art/status/2134391872743182605) |
+| 2079 | [Dragon scene · In flight · 39.2 seconds](../usecases/2079.md) | [@bobolv235824](https://x.com/bobolv235824) | 2026-12-19 | [1](https://x.com/bobolv235824/status/2134335289040765195) |
+| 2081 | [Anime sequence · Transformation · 20 seconds](../usecases/2081.md) | [@sengokusuro777](https://x.com/sengokusuro777) | 2026-12-19 | [1](https://x.com/sengokusuro777/status/2134309289632350279) |
+| 2082 | [Palace grounds · A moving viewpoint · 15 seconds](../usecases/2082.md) | [@maya_estiva](https://x.com/maya_estiva) | 2026-12-19 | [1](https://x.com/maya_estiva/status/2134299099709264189) |
+| 2090 | [Food close-up · Shot transitions · 15 seconds](../usecases/2090.md) | [@ai_shacho_ceo](https://x.com/ai_shacho_ceo) | 2026-12-19 | [1](https://x.com/ai_shacho_ceo/status/2134254683766354380) · [2](https://x.com/ai_shacho_ceo/status/2134254686710468789) |
+| 2091 | [Music scene · In motion · 12 seconds · @henkaskii](../usecases/2091.md) | [@henkaskii](https://x.com/henkaskii) | 2026-12-19 | [1](https://x.com/henkaskii/status/2134253921187369126) |
+| 2094 | [Winter scene · Combat timing · 21.3 seconds](../usecases/2094.md) | [@osu7u](https://x.com/osu7u) | 2026-12-19 | [1](https://x.com/osu7u/status/2134230798459159003) |
+| 2098 | [Mascot · Bursts of light](../usecases/2098.md) | [@wagachanmini](https://x.com/wagachanmini) | 2026-12-19 | [1](https://x.com/wagachanmini/status/2134209139148722571) |
+| 2100 | [Beyond Earth · Combat timing](../usecases/2100.md) | [@Ukiyo_il](https://x.com/Ukiyo_il) | 2026-12-19 | [1](https://x.com/Ukiyo_il/status/2134197040380846349) |
+| 2105 | [Maid costume · Dance steps · 15 seconds](../usecases/2105.md) | [@circlekinakoboo](https://x.com/circlekinakoboo) | 2026-12-19 | [1](https://x.com/circlekinakoboo/status/2134183198389150096) |
+| 2106 | [Anime sequence · Combat timing · 15 seconds · @Kookey_69](../usecases/2106.md) | [@Kookey_69](https://x.com/Kookey_69) | 2026-12-19 | [1](https://x.com/Kookey_69/status/2134183037415964874) |
+| 2108 | [Mascot · Combat timing · 15 seconds](../usecases/2108.md) | [@29meat_ai](https://x.com/29meat_ai) | 2026-12-19 | [1](https://x.com/29meat_ai/status/2134168098660127145) |
+| 2111 | [A cake delivery in motion](../usecases/2111.md) | [@naisyonoanime](https://x.com/naisyonoanime) | 2026-12-19 | [1](https://x.com/naisyonoanime/status/2134152547359482297) |
 
 ## 🎮 Game production
 
@@ -980,6 +1505,38 @@
 | 1266 | [Castle walls · Shot transitions](../usecases/1266.md) | [@FableForge_AI](https://x.com/FableForge_AI) | 2026-12-26 | [1](https://x.com/FableForge_AI/status/2136839470838100377) |
 | 1312 | [Armored fighter · Holding a pose](../usecases/1312.md) | [@KROKENHEIM](https://x.com/KROKENHEIM) | 2026-12-26 | [1](https://x.com/KROKENHEIM/status/2136684531042365817) |
 | 1315 | [Creature encounter · Combat timing](../usecases/1315.md) | [@Sweety06Ai](https://x.com/Sweety06Ai) | 2026-12-26 | [1](https://x.com/Sweety06Ai/status/2136674457863459055) |
+| 1321 | [Face in frame · Holding a pose · 12 seconds](../usecases/1321.md) | [@Radokuro_game5](https://x.com/Radokuro_game5) | 2026-12-26 | [1](https://x.com/Radokuro_game5/status/2136631948131102762) |
+| 1335 | [Creature encounter · Transformation](../usecases/1335.md) | [@Richy_Rich_74](https://x.com/Richy_Rich_74) | 2026-12-25 | [1](https://x.com/Richy_Rich_74/status/2136471648509346226) |
+| 1354 | [Face in frame · Turning (0:12)](../usecases/1354.md) | [@Radokuro_game5](https://x.com/Radokuro_game5) | 2026-12-25 | [1](https://x.com/Radokuro_game5/status/2136425694825771131) |
+| 1361 | [Castle walls · Combat timing · 20 seconds](../usecases/1361.md) | [@alahmedse](https://x.com/alahmedse) | 2026-12-25 | [1](https://x.com/alahmedse/status/2136364727110693016) |
+| 1387 | [Creature encounter · Combat timing · 30 seconds](../usecases/1387.md) | [@QuietEmbermind](https://x.com/QuietEmbermind) | 2026-12-25 | [1](https://x.com/QuietEmbermind/status/2136252583555817787) |
+| 1401 | [Digital character · A shift in angle](../usecases/1401.md) | [@Radokuro_game5](https://x.com/Radokuro_game5) | 2026-12-24 | [1](https://x.com/Radokuro_game5/status/2136118881634910251) |
+| 1409 | [Armored fighter · Combat timing · 38.2 seconds](../usecases/1409.md) | [@yooyoyoy](https://x.com/yooyoyoy) | 2026-12-24 | [1](https://x.com/yooyoyoy/status/2136072991612273050) |
+| 1452 | [Dragon scene · Combat timing · 28.3 seconds](../usecases/1452.md) | [@bywind_art](https://x.com/bywind_art) | 2026-12-23 | [1](https://x.com/bywind_art/status/2135732789110624274) |
+| 1453 | [Dragon scene · In flight](../usecases/1453.md) | [@bywind_art](https://x.com/bywind_art) | 2026-12-23 | [1](https://x.com/bywind_art/status/2135731001384960165) |
+| 1472 | [Gameplay · Step by step · 60 seconds](../usecases/1472.md) | [@luccacerf](https://x.com/luccacerf) | 2027-01-01 | [1](https://x.com/luccacerf/status/2139065841870422291) |
+| 1487 | [Armored fighter · A shift in angle](../usecases/1487.md) | [@EdithDel_Carmen](https://x.com/EdithDel_Carmen) | 2026-12-31 | [1](https://x.com/EdithDel_Carmen/status/2138434102739308963) |
+| 1507 | [Behind the wheel · Pursuit](../usecases/1507.md) | [@MarcAstr0](https://x.com/MarcAstr0) | 2026-12-30 | [1](https://x.com/MarcAstr0/status/2138381640519102904) · [2](https://x.com/MarcAstr0/status/2138381651705303140) |
+| 1508 | [Gameplay · Combat timing · 29.1 seconds](../usecases/1508.md) | [@mikewty](https://x.com/mikewty) | 2026-12-30 | [1](https://x.com/mikewty/status/2138381554326065447) |
+| 1614 | [Maid costume · Combat timing · 15 seconds](../usecases/1614.md) | [@sakuya398ai](https://x.com/sakuya398ai) | 2026-12-30 | [1](https://x.com/sakuya398ai/status/2138122976398831964) |
+| 1705 | [Race day · Pursuit · 10 seconds](../usecases/1705.md) | [@ChateuPope](https://x.com/ChateuPope) | 2026-12-29 | [1](https://x.com/ChateuPope/status/2137756275605909704) |
+| 1741 | [Creature encounter · Footsteps](../usecases/1741.md) | [@konoisseur](https://x.com/konoisseur) | 2026-12-27 | [1](https://x.com/konoisseur/status/2137305464165790196) |
+| 1744 | [Gameplay · Side by side · 60.3 seconds](../usecases/1744.md) | [@condzxyz](https://x.com/condzxyz) | 2026-12-27 | [1](https://x.com/condzxyz/status/2137198845012406369) · [2](https://x.com/condzxyz/status/2137263696736919935) |
+| 1749 | [Gameplay · Shot transitions](../usecases/1749.md) | [@MortezaJel98825](https://x.com/MortezaJel98825) | 2026-12-27 | [1](https://x.com/MortezaJel98825/status/2137224640921473339) |
+| 1773 | [Cityscape · A moving viewpoint · 29.9 seconds](../usecases/1773.md) | [@EarthasinHeav3n](https://x.com/EarthasinHeav3n) | 2026-12-27 | [1](https://x.com/EarthasinHeav3n/status/2137186992366788929) |
+| 1800 | [Cityscape · Pursuit](../usecases/1800.md) | [@zayan_ai](https://x.com/zayan_ai) | 2026-12-27 | [1](https://x.com/zayan_ai/status/2137141081276100859) |
+| 1841 | [Digital character · Picking up speed](../usecases/1841.md) | [@condzxyz](https://x.com/condzxyz) | 2026-12-27 | [1](https://x.com/condzxyz/status/2137010493361455427) |
+| 1864 | [Cityscape · Picking up speed · 9.6 seconds](../usecases/1864.md) | [@mikewty](https://x.com/mikewty) | 2026-12-26 | [1](https://x.com/mikewty/status/2136926335750771118) |
+| 1874 | [Back alley · Combat timing · 169.8 seconds](../usecases/1874.md) | [@BebesBotanica](https://x.com/BebesBotanica) | 2026-12-26 | [1](https://x.com/BebesBotanica/status/2136894510294835608) |
+| 1894 | [Gameplay · Combat timing · 60.1 seconds](../usecases/1894.md) | [@lxd87257936](https://x.com/lxd87257936) | 2026-12-26 | [1](https://x.com/lxd87257936/status/2136854122066526385) |
+| 1899 | [Creature encounter · Step by step](../usecases/1899.md) | [@laurgrowth](https://x.com/laurgrowth) | 2026-12-26 | [1](https://x.com/laurgrowth/status/2136847498929139868) |
+| 1921 | [In the woods · A moving viewpoint · 5 seconds](../usecases/1921.md) | [@ademolabegone](https://x.com/ademolabegone) | 2026-12-26 | [1](https://x.com/ademolabegone/status/2136809130186752164) |
+| 1952 | [Armored fighter · Combat timing · 30 seconds](../usecases/1952.md) | [@ninsuke_03](https://x.com/ninsuke_03) | 2026-12-23 | [1](https://x.com/ninsuke_03/status/2135575693799154039) |
+| 1958 | [Creature encounter · A change of gaze](../usecases/1958.md) | [@Blacktigger0071](https://x.com/Blacktigger0071) | 2026-12-22 | [1](https://x.com/Blacktigger0071/status/2135424160436302073) |
+| 1960 | [Mechanical character · Combat timing · 30 seconds](../usecases/1960.md) | [@Shining_kazutaZ](https://x.com/Shining_kazutaZ) | 2026-12-22 | [1](https://x.com/Shining_kazutaZ/status/2135392365422723099) |
+| 1975 | [Gameplay · Combat timing · 20 seconds](../usecases/1975.md) | [@mseymari_](https://x.com/mseymari_) | 2026-12-22 | [1](https://x.com/mseymari_/status/2135294893824082092) |
+| 1996 | [Mechanical character · Combat timing · 30 seconds · @Shining_kazutaZ](../usecases/1996.md) | [@Shining_kazutaZ](https://x.com/Shining_kazutaZ) | 2026-12-21 | [1](https://x.com/Shining_kazutaZ/status/2135038798287560977) |
+| 1997 | [Model kits in combat](../usecases/1997.md) | [@Shining_kazutaZ](https://x.com/Shining_kazutaZ) | 2026-12-21 | [1](https://x.com/Shining_kazutaZ/status/2135036751311999268) |
 
 ## 🎵 Music videos
 
@@ -1052,6 +1609,72 @@
 | 1288 | [Anime sequence · Two in frame · 15 seconds](../usecases/1288.md) | [@jidouka_lab_log](https://x.com/jidouka_lab_log) | 2026-12-26 | [1](https://x.com/jidouka_lab_log/status/2136799642566504855) · [2](https://x.com/jidouka_lab_log/status/2136799646098117022) · [3](https://x.com/jidouka_lab_log/status/2136799649885495372) · [4](https://x.com/jidouka_lab_log/status/2136799653295448527) · [5](https://x.com/jidouka_lab_log/status/2136799675047190888) · [6](https://x.com/jidouka_lab_log/status/2136799692663177601) · [7](https://x.com/jidouka_lab_log/status/2136799699952926824) · [8](https://x.com/jidouka_lab_log/status/2136799706613534809) · [9](https://x.com/jidouka_lab_log/status/2136799710052811028) · [10](https://x.com/jidouka_lab_log/status/2136799713391460408) · [11](https://x.com/jidouka_lab_log/status/2136799716868497545) · [12](https://x.com/jidouka_lab_log/status/2136799720370819561) · [13](https://x.com/jidouka_lab_log/status/2136799723839459384) · [14](https://x.com/jidouka_lab_log/status/2136799727194890605) · [15](https://x.com/jidouka_lab_log/status/2136799731431227597) · [16](https://x.com/jidouka_lab_log/status/2136799734891516261) · [17](https://x.com/jidouka_lab_log/status/2136799738473419192) · [18](https://x.com/jidouka_lab_log/status/2136799743959498884) · [19](https://x.com/jidouka_lab_log/status/2136799749038813338) · [20](https://x.com/jidouka_lab_log/status/2136799752427905114) · [21](https://x.com/jidouka_lab_log/status/2136799755791716848) · [22](https://x.com/jidouka_lab_log/status/2136799764805263463) · [23](https://x.com/jidouka_lab_log/status/2136799768278151206) · [24](https://x.com/jidouka_lab_log/status/2136799771776217303) · [25](https://x.com/jidouka_lab_log/status/2136799775332942248) · [26](https://x.com/jidouka_lab_log/status/2136802181798125707) · [27](https://x.com/jidouka_lab_log/status/2136802185250005207) · [28](https://x.com/jidouka_lab_log/status/2136802188810969363) · [29](https://x.com/jidouka_lab_log/status/2136802192174858665) · [30](https://x.com/jidouka_lab_log/status/2136802220620526064) · [31](https://x.com/jidouka_lab_log/status/2136802262941151376) |
 | 1305 | [Live band · At the microphone](../usecases/1305.md) | [@ryanjsimpson](https://x.com/ryanjsimpson) | 2026-12-26 | [1](https://x.com/ryanjsimpson/status/2136700193391378521) |
 | 1319 | [At work · Vocal performance](../usecases/1319.md) | [@hoshikirei_ai](https://x.com/hoshikirei_ai) | 2026-12-26 | [1](https://x.com/hoshikirei_ai/status/2136650152136122655) |
+| 1324 | [Interior scene · Vocal performance · 15 seconds](../usecases/1324.md) | [@michoco96o8](https://x.com/michoco96o8) | 2026-12-26 | [1](https://x.com/michoco96o8/status/2136616655967133820) |
+| 1326 | [Anime sequence · Shot transitions · 15 seconds](../usecases/1326.md) | [@guruten2012](https://x.com/guruten2012) | 2026-12-25 | [1](https://x.com/guruten2012/status/2136572306340360532) |
+| 1327 | [Radio studio · At the microphone](../usecases/1327.md) | [@PixeliaPictures](https://x.com/PixeliaPictures) | 2026-12-25 | [1](https://x.com/PixeliaPictures/status/2136558473995301230) |
+| 1336 | [Maid costume · Dance steps · 26.9 seconds](../usecases/1336.md) | [@Neon_http](https://x.com/Neon_http) | 2026-12-25 | [1](https://x.com/Neon_http/status/2136467525181596121) |
+| 1345 | [Mascot · Vocal performance · 25 seconds](../usecases/1345.md) | [@tsubota0604](https://x.com/tsubota0604) | 2026-12-25 | [1](https://x.com/tsubota0604/status/2136437040451588252) |
+| 1347 | [Winter scene · Shot transitions](../usecases/1347.md) | [@akiweb8528](https://x.com/akiweb8528) | 2026-12-25 | [1](https://x.com/akiweb8528/status/2136434758951526775) |
+| 1384 | [Kimono · Transformation](../usecases/1384.md) | [@jizomae](https://x.com/jizomae) | 2026-12-25 | [1](https://x.com/jizomae/status/2136258008044761433) |
+| 1391 | [Mascot · Vocal performance · 15 seconds](../usecases/1391.md) | [@MecleMetic](https://x.com/MecleMetic) | 2026-12-24 | [1](https://x.com/MecleMetic/status/2136221401963180367) |
+| 1394 | [Guitar · In motion](../usecases/1394.md) | [@minne916](https://x.com/minne916) | 2026-12-24 | [1](https://x.com/minne916/status/2136153392183730594) |
+| 1395 | [Guitar · A shift in angle](../usecases/1395.md) | [@minne916](https://x.com/minne916) | 2026-12-24 | [1](https://x.com/minne916/status/2136152975752278425) |
+| 1435 | [Mascot · In motion · 15 seconds](../usecases/1435.md) | [@bikkurisitafish](https://x.com/bikkurisitafish) | 2026-12-24 | [1](https://x.com/bikkurisitafish/status/2135941060715258051) |
+| 1437 | [Dressed in red · Dance steps · 15 seconds](../usecases/1437.md) | [@mioroshibijyo](https://x.com/mioroshibijyo) | 2026-12-24 | [1](https://x.com/mioroshibijyo/status/2135925681720819759) |
+| 1441 | [Digital character · Shot transitions · 13 seconds](../usecases/1441.md) | [@onomatoai](https://x.com/onomatoai) | 2026-12-24 | [1](https://x.com/onomatoai/status/2135893215438114868) |
+| 1459 | [Digital character · Shot transitions · 204.3 seconds](../usecases/1459.md) | [@tokimeki3mg](https://x.com/tokimeki3mg) | 2026-12-23 | [1](https://x.com/tokimeki3mg/status/2135689665600713207) |
+| 1474 | [Guitar · Shot transitions](../usecases/1474.md) | [@420milehighgolf](https://x.com/420milehighgolf) | 2027-01-01 | [1](https://x.com/420milehighgolf/status/2139041108797616389) |
+| 1476 | [Open water · Shot transitions](../usecases/1476.md) | [@ovejuna7](https://x.com/ovejuna7) | 2027-01-01 | [1](https://x.com/ovejuna7/status/2139025620034023680) · [2](https://x.com/ovejuna7/status/2139025996846444846) |
+| 1511 | [Music scene · Vocal performance](../usecases/1511.md) | [@SaqerG](https://x.com/SaqerG) | 2026-12-30 | [1](https://x.com/SaqerG/status/2138379215737409987) |
+| 1580 | [Winter scene · Vocal performance · 55.8 seconds](../usecases/1580.md) | [@Neon_http](https://x.com/Neon_http) | 2026-12-30 | [1](https://x.com/Neon_http/status/2138257254927458706) |
+| 1582 | [Six beats from daylight to stars](../usecases/1582.md) | [@sanjij8j](https://x.com/sanjij8j) | 2026-12-30 | [1](https://x.com/sanjij8j/status/2138255778159153220) |
+| 1584 | [Interior scene · Shot transitions · 13 seconds](../usecases/1584.md) | [@siropo_ai](https://x.com/siropo_ai) | 2026-12-30 | [1](https://x.com/siropo_ai/status/2138246481136300459) |
+| 1599 | [Dressed in red · Shot transitions](../usecases/1599.md) | [@jidouka_lab_log](https://x.com/jidouka_lab_log) | 2026-12-30 | [1](https://x.com/jidouka_lab_log/status/2138232345325129784) · [2](https://x.com/jidouka_lab_log/status/2137869731248116082) · [3](https://x.com/jidouka_lab_log/status/2137145414868742639) |
+| 1612 | [Street scene · Footsteps · 319.4 seconds](../usecases/1612.md) | [@TomoSlow](https://x.com/TomoSlow) | 2026-12-30 | [1](https://x.com/TomoSlow/status/2138137124343874037) |
+| 1648 | [Fashion look · Dance steps · 11 seconds · @soldyai](../usecases/1648.md) | [@soldyai](https://x.com/soldyai) | 2026-12-29 | [1](https://x.com/soldyai/status/2137892935056449900) |
+| 1659 | [Mechanical character · Shot transitions](../usecases/1659.md) | [@Fliwa](https://x.com/Fliwa) | 2026-12-29 | [1](https://x.com/Fliwa/status/2137867768699445639) |
+| 1677 | [Live band · At the microphone · 161.8 seconds](../usecases/1677.md) | [@techhalla](https://x.com/techhalla) | 2026-12-29 | [1](https://x.com/techhalla/status/2137700515391901888) · [2](https://x.com/techhalla/status/2137827671765553607) · [3](https://x.com/techhalla/status/2137702212143063542) |
+| 1679 | [Live band · Ensemble scene](../usecases/1679.md) | [@poruru_ai](https://x.com/poruru_ai) | 2026-12-29 | [1](https://x.com/poruru_ai/status/2137822561287467111) |
+| 1697 | [Around the table · Ensemble scene · 216.5 seconds](../usecases/1697.md) | [@lopez_gillopez](https://x.com/lopez_gillopez) | 2026-12-22 | [1](https://x.com/lopez_gillopez/status/2135488110532125133) · [2](https://x.com/lopez_gillopez/status/2137766261522071873) |
+| 1699 | [A song at the bottom of an aquarium](../usecases/1699.md) | [@23AIart](https://x.com/23AIart) | 2026-12-28 | [1](https://x.com/23AIart/status/2137505414283710919) · [2](https://x.com/23AIart/status/2137761507912105984) |
+| 1735 | [Cityscape · Vocal performance](../usecases/1735.md) | [@psyaiimage](https://x.com/psyaiimage) | 2026-12-28 | [1](https://x.com/psyaiimage/status/2137353705271992660) |
+| 1738 | [On the phone · Shot transitions · 166.5 seconds](../usecases/1738.md) | [@FABYMETAL4](https://x.com/FABYMETAL4) | 2026-12-27 | [1](https://x.com/FABYMETAL4/status/2137323893232668749) · [2](https://x.com/FABYMETAL4/status/2137323894256091464) |
+| 1746 | [Daydream behind the wheel](../usecases/1746.md) | [@RichSilver](https://x.com/RichSilver) | 2026-12-27 | [1](https://x.com/RichSilver/status/2137245570704031795) · [2](https://x.com/RichSilver/status/2137248439956099523) |
+| 1780 | [Live band · In motion](../usecases/1780.md) | [@Boro_gpt](https://x.com/Boro_gpt) | 2026-12-27 | [1](https://x.com/Boro_gpt/status/2137171413845123418) |
+| 1792 | [On stage · At the microphone](../usecases/1792.md) | [@Boro_gpt](https://x.com/Boro_gpt) | 2026-12-27 | [1](https://x.com/Boro_gpt/status/2137155869825474602) |
+| 1802 | [Cat scene · At the microphone](../usecases/1802.md) | [@hapinyanlab](https://x.com/hapinyanlab) | 2026-12-27 | [1](https://x.com/hapinyanlab/status/2137133891630809502) · [2](https://x.com/hapinyanlab/status/2137133892184482296) |
+| 1820 | [Behind the wheel · Shot transitions · 211.8 seconds](../usecases/1820.md) | [@akunoboss](https://x.com/akunoboss) | 2026-12-27 | [1](https://x.com/akunoboss/status/2137082136318611862) |
+| 1839 | [Fashion look · Shot transitions · 15 seconds · @Preda2005](../usecases/1839.md) | [@Preda2005](https://x.com/Preda2005) | 2026-12-27 | [1](https://x.com/Preda2005/status/2137020896825196619) · [2](https://x.com/Preda2005/status/2137020898079371718) |
+| 1845 | [Dressed in red · Shot transitions · 15 seconds](../usecases/1845.md) | [@AyccAI](https://x.com/AyccAI) | 2026-12-27 | [1](https://x.com/AyccAI/status/2137004272437051750) · [2](https://x.com/AyccAI/status/2137004661014155317) |
+| 1878 | [Anime sequence · Shot transitions · 255.4 seconds](../usecases/1878.md) | [@DJ_SHO974](https://x.com/DJ_SHO974) | 2026-12-26 | [1](https://x.com/DJ_SHO974/status/2136887091283779798) |
+| 1890 | [After dark · Shot transitions · 15 seconds](../usecases/1890.md) | [@Gojio_Gojio](https://x.com/Gojio_Gojio) | 2026-12-26 | [1](https://x.com/Gojio_Gojio/status/2136857326846087284) |
+| 1928 | [Mascot · Vocal performance · 10 seconds](../usecases/1928.md) | [@doodoo_googoo](https://x.com/doodoo_googoo) | 2026-12-26 | [1](https://x.com/doodoo_googoo/status/2136624969731953012) · [2](https://x.com/doodoo_googoo/status/2136625226666639518) |
+| 1938 | [Digital character · Shot transitions · 20 seconds](../usecases/1938.md) | [@pentaku_p](https://x.com/pentaku_p) | 2026-12-24 | [1](https://x.com/pentaku_p/status/2135969468035875045) · [2](https://x.com/pentaku_p/status/2135985737208414391) |
+| 1939 | [Interior scene · Dance steps · 8.7 seconds](../usecases/1939.md) | [@bobolv235824](https://x.com/bobolv235824) | 2026-12-23 | [1](https://x.com/bobolv235824/status/2135758064498421926) · [2](https://x.com/bobolv235824/status/2135920231835123792) · [3](https://x.com/bobolv235824/status/2135758071645544495) |
+| 1943 | [Mascot · Vocal performance · 15 seconds · @Sunny_Moon_Sky](../usecases/1943.md) | [@Sunny_Moon_Sky](https://x.com/Sunny_Moon_Sky) | 2026-12-23 | [1](https://x.com/Sunny_Moon_Sky/status/2135681363533824004) |
+| 1945 | [Anime sequence · Shot transitions · 15 seconds · @baeseuking98461](../usecases/1945.md) | [@baeseuking98461](https://x.com/baeseuking98461) | 2026-12-23 | [1](https://x.com/baeseuking98461/status/2135676347569803628) |
+| 1946 | [Mascot · Vocal performance · 15 seconds · @nanat_anna](../usecases/1946.md) | [@nanat_anna](https://x.com/nanat_anna) | 2026-12-23 | [1](https://x.com/nanat_anna/status/2135650177998614760) |
+| 1956 | [On stage · Dance steps · 30 seconds](../usecases/1956.md) | [@MADCREATE_AI](https://x.com/MADCREATE_AI) | 2026-12-22 | [1](https://x.com/MADCREATE_AI/status/2135435203007132103) |
+| 1968 | [Holiday gifts · Vocal performance](../usecases/1968.md) | [@20unan21](https://x.com/20unan21) | 2026-12-22 | [1](https://x.com/20unan21/status/2135323110744453353) |
+| 1980 | [Anime sequence · First appearance · 5 seconds](../usecases/1980.md) | [@Hu8fUrBJ1pGCSPr](https://x.com/Hu8fUrBJ1pGCSPr) | 2026-12-22 | [1](https://x.com/Hu8fUrBJ1pGCSPr/status/2135225782373069101) |
+| 1983 | [Anime sequence · Shot transitions · 48.9 seconds](../usecases/1983.md) | [@harukana_ai](https://x.com/harukana_ai) | 2026-12-22 | [1](https://x.com/harukana_ai/status/2135201910475112731) |
+| 1985 | [Music scene · Shot transitions · 134.9 seconds](../usecases/1985.md) | [@eijo_AIart](https://x.com/eijo_AIart) | 2026-12-22 | [1](https://x.com/eijo_AIart/status/2135197914691719417) |
+| 1990 | [Music scene · In motion](../usecases/1990.md) | [@tito55creations](https://x.com/tito55creations) | 2026-12-21 | [1](https://x.com/tito55creations/status/2135118866166767780) |
+| 1998 | [Music scene · In motion · 12 seconds](../usecases/1998.md) | [@kyokou_ch](https://x.com/kyokou_ch) | 2026-12-21 | [1](https://x.com/kyokou_ch/status/2135018384576385409) |
+| 2000 | [Street scene · At the microphone · 30 seconds](../usecases/2000.md) | [@minmin_4410](https://x.com/minmin_4410) | 2026-12-21 | [1](https://x.com/minmin_4410/status/2135007490073141716) |
+| 2021 | [Music scene · Shot transitions · 15 seconds](../usecases/2021.md) | [@gegen_mk2](https://x.com/gegen_mk2) | 2026-12-21 | [1](https://x.com/gegen_mk2/status/2134836084685365306) · [2](https://x.com/gegen_mk2/status/2134836087873057201) · [3](https://x.com/gegen_mk2/status/2134836090469327087) |
+| 2022 | [Mascot · Dance steps · 185 seconds](../usecases/2022.md) | [@TomoSlow](https://x.com/TomoSlow) | 2026-12-21 | [1](https://x.com/TomoSlow/status/2134830368704659750) |
+| 2039 | [Anime sequence · Shot transitions · 162 seconds](../usecases/2039.md) | [@2024Ren](https://x.com/2024Ren) | 2026-12-20 | [1](https://x.com/2024Ren/status/2134550411273240930) · [2](https://x.com/c0tanpoTesh1ta/status/2134612644825010421) |
+| 2040 | [Anime sequence · Shot transitions · 60 seconds](../usecases/2040.md) | [@sanmiroll](https://x.com/sanmiroll) | 2026-12-20 | [1](https://x.com/sanmiroll/status/2134604228874387740) |
+| 2058 | [Music scene · Shot transitions · 213.8 seconds](../usecases/2058.md) | [@nayuengin](https://x.com/nayuengin) | 2026-12-20 | [1](https://x.com/nayuengin/status/2134499031141482833) |
+| 2065 | [Music scene · Vocal performance · 28 seconds](../usecases/2065.md) | [@BookyLabkkb](https://x.com/BookyLabkkb) | 2026-12-20 | [1](https://x.com/BookyLabkkb/status/2134483278178730259) |
+| 2067 | [On stage · Vocal performance](../usecases/2067.md) | [@sakuya398ai](https://x.com/sakuya398ai) | 2026-12-20 | [1](https://x.com/sakuya398ai/status/2134453003788992853) |
+| 2070 | [Mascot · Vocal performance · 15 seconds · @michoco96o8](../usecases/2070.md) | [@michoco96o8](https://x.com/michoco96o8) | 2026-12-19 | [1](https://x.com/michoco96o8/status/2134435923412799681) |
+| 2077 | [Live band · Dance steps](../usecases/2077.md) | [@yuzukisan_voice](https://x.com/yuzukisan_voice) | 2026-12-19 | [1](https://x.com/yuzukisan_voice/status/2134336147929321826) |
+| 2085 | [Anime sequence · Vocal performance · 60 seconds](../usecases/2085.md) | [@VTuber_Mashita](https://x.com/VTuber_Mashita) | 2026-12-19 | [1](https://x.com/VTuber_Mashita/status/2134278357768712237) |
+| 2093 | [Anime sequence · Shot transitions · 15 seconds · @makoto2021a](../usecases/2093.md) | [@makoto2021a](https://x.com/makoto2021a) | 2026-12-19 | [1](https://x.com/makoto2021a/status/2134239944550092964) |
+| 2107 | [Anime sequence · Vocal performance · 15 seconds](../usecases/2107.md) | [@kuroneko3ai](https://x.com/kuroneko3ai) | 2026-12-19 | [1](https://x.com/kuroneko3ai/status/2134174392707903505) |
+| 2109 | [A dance across a bright stage](../usecases/2109.md) | [@vexsrol](https://x.com/vexsrol) | 2026-12-19 | [1](https://x.com/vexsrol/status/2134153703376732657) |
 
 ## 🎙️ Interviews and news
 
@@ -1077,6 +1700,13 @@
 | 285 | [An interruption during a street report](../usecases/285.md) | [@munoz_benj86450](https://x.com/munoz_benj86450) | 2026-12-18 | [1](https://x.com/munoz_benj86450/status/2133904755873235326) · [2](https://x.com/pike_capit3704/status/2133949171715412292) |
 | 762 | [A news interview about a human computer](../usecases/762.md) | [@SyntaxDiffusion](https://x.com/SyntaxDiffusion) | 2026-12-17 | [1](https://x.com/SyntaxDiffusion/status/2133455616387768416) |
 | 914 | [Street scene · At the microphone](../usecases/914.md) | [@ArmandasPuckus](https://x.com/ArmandasPuckus) | 2027-01-01 | [1](https://x.com/ArmandasPuckus/status/2139051447849214356) |
+| 1532 | [Street scene · At the microphone · 61.8 seconds](../usecases/1532.md) | [@Aykutuces](https://x.com/Aykutuces) | 2026-12-30 | [1](https://x.com/Aykutuces/status/2138341354136588790) |
+| 1669 | [Fashion look · Spoken lines](../usecases/1669.md) | [@LukeAspley](https://x.com/LukeAspley) | 2026-12-29 | [1](https://x.com/LukeAspley/status/2137851173205864900) |
+| 1671 | [Face in frame · Spoken lines · 53.7 seconds](../usecases/1671.md) | [@asmaldigital](https://x.com/asmaldigital) | 2026-12-29 | [1](https://x.com/asmaldigital/status/2137850494890422543) |
+| 1706 | [Street scene · At the microphone · 20 seconds](../usecases/1706.md) | [@khangnguyen_ai](https://x.com/khangnguyen_ai) | 2026-12-29 | [1](https://x.com/khangnguyen_ai/status/2137756234162061765) |
+| 1905 | [On stage · Spoken lines](../usecases/1905.md) | [@itxsarmadd](https://x.com/itxsarmadd) | 2026-12-26 | [1](https://x.com/itxsarmadd/status/2136839929569382551) |
+| 1955 | [At work · Spoken lines · 30.8 seconds](../usecases/1955.md) | [@FalconG_J](https://x.com/FalconG_J) | 2026-12-23 | [1](https://x.com/FalconG_J/status/2135540220397498407) |
+| 1969 | [A fortune teller speaks in Kansai dialect](../usecases/1969.md) | [@osu7u](https://x.com/osu7u) | 2026-12-22 | [1](https://x.com/osu7u/status/2135322933304369154) |
 
 ## 📚 Tutorials and explainers
 
@@ -1116,6 +1746,71 @@
 | 1160 | [Gameplay · Step by step](../usecases/1160.md) | [@luccacerf](https://x.com/luccacerf) | 2026-12-27 | [1](https://x.com/luccacerf/status/2137327813690601757) · [2](https://x.com/luccacerf/status/2137557324768084444) · [3](https://x.com/luccacerf/status/2137557389318508857) · [4](https://x.com/luccacerf/status/2137557441428561937) · [5](https://x.com/luccacerf/status/2137557498076827726) · [6](https://x.com/luccacerf/status/2137557542603481447) · [7](https://x.com/luccacerf/status/2137557594218627125) |
 | 1182 | [In the kitchen · Selfie framing](../usecases/1182.md) | [@AIwithXanthe](https://x.com/AIwithXanthe) | 2026-12-27 | [1](https://x.com/AIwithXanthe/status/2137259275403870359) |
 | 1233 | [Anime sequence · Side by side](../usecases/1233.md) | [@iskunzhenbai](https://x.com/iskunzhenbai) | 2026-12-27 | [1](https://x.com/iskunzhenbai/status/2137056201087295882) · [2](https://x.com/lwssfxhj/status/2137144422571852113) |
+| 1337 | [Line drawing · Small gestures](../usecases/1337.md) | [@airdrop_nanhan](https://x.com/airdrop_nanhan) | 2026-12-25 | [1](https://x.com/airdrop_nanhan/status/2136465570623316229) |
+| 1341 | [Around the table · Spoken lines · 22.2 seconds](../usecases/1341.md) | [@thexelta](https://x.com/thexelta) | 2026-12-25 | [1](https://x.com/thexelta/status/2136451962879275334) |
+| 1352 | [Cityscape · Shot transitions · 30.1 seconds](../usecases/1352.md) | [@nek0n0tem0](https://x.com/nek0n0tem0) | 2026-12-25 | [1](https://x.com/nek0n0tem0/status/2136431629782650885) |
+| 1359 | [Cityscape · Picking up speed · 30 seconds](../usecases/1359.md) | [@Jackson47996575](https://x.com/Jackson47996575) | 2026-12-25 | [1](https://x.com/Jackson47996575/status/2136385757229301795) |
+| 1405 | [Anime sequence · Shot transitions · 90 seconds](../usecases/1405.md) | [@untitled_st](https://x.com/untitled_st) | 2026-12-24 | [1](https://x.com/untitled_st/status/2136086328177795577) |
+| 1413 | [In the kitchen · Step by step](../usecases/1413.md) | [@ai_ojichan](https://x.com/ai_ojichan) | 2026-12-24 | [1](https://x.com/ai_ojichan/status/2136055195922514157) · [2](https://x.com/ai_ojichan/status/2136055199815106980) |
+| 1454 | [On the phone · Step by step · 19.6 seconds](../usecases/1454.md) | [@kanon0611pink](https://x.com/kanon0611pink) | 2026-12-23 | [1](https://x.com/kanon0611pink/status/2135722598881444096) |
+| 1469 | [Workout · Side by side · 13 seconds](../usecases/1469.md) | [@Tobygrowth](https://x.com/Tobygrowth) | 2027-01-01 | [1](https://x.com/Tobygrowth/status/2139079620695818528) |
+| 1471 | [The operator behind a handheld shot](../usecases/1471.md) | [@VictorInFocus](https://x.com/VictorInFocus) | 2026-12-31 | [1](https://x.com/VictorInFocus/status/2138666496989475127) · [2](https://x.com/VictorInFocus/status/2139066451705180196) |
+| 1483 | [On the phone · Step by step · 46.3 seconds](../usecases/1483.md) | [@taka_ai777](https://x.com/taka_ai777) | 2026-12-31 | [1](https://x.com/taka_ai777/status/2138742005945807048) |
+| 1486 | [Face in frame · Side by side · 29.1 seconds](../usecases/1486.md) | [@HeyGenComputer](https://x.com/HeyGenComputer) | 2026-12-30 | [1](https://x.com/HeyGenComputer/status/2138140505435460050) · [2](https://x.com/R99HD/status/2138512323937448192) |
+| 1495 | [Behind the wheel · Step by step](../usecases/1495.md) | [@noncoderr](https://x.com/noncoderr) | 2026-12-30 | [1](https://x.com/noncoderr/status/2138420157550645638) |
+| 1496 | [Street scene · Footsteps · 10 seconds · @specterscales](../usecases/1496.md) | [@specterscales](https://x.com/specterscales) | 2026-12-30 | [1](https://x.com/specterscales/status/2138416541792129132) |
+| 1499 | [Cityscape · A moving viewpoint · 15.6 seconds](../usecases/1499.md) | [@madinaumbetova_](https://x.com/madinaumbetova_) | 2026-12-30 | [1](https://x.com/madinaumbetova_/status/2138404501946028469) · [2](https://x.com/madinaumbetova_/status/2138404479779131856) |
+| 1500 | [Street scene · Dance steps](../usecases/1500.md) | [@traqscales](https://x.com/traqscales) | 2026-12-30 | [1](https://x.com/traqscales/status/2138399526138372530) |
+| 1534 | [Cityscape · In flight](../usecases/1534.md) | [@elvar_official](https://x.com/elvar_official) | 2026-12-30 | [1](https://x.com/elvar_official/status/2138335117105872955) |
+| 1537 | [Interior scene · Step by step](../usecases/1537.md) | [@DehumanoaDeus](https://x.com/DehumanoaDeus) | 2026-12-30 | [1](https://x.com/DehumanoaDeus/status/2138327220896600338) |
+| 1538 | [Gameplay · Step by step · 34.2 seconds](../usecases/1538.md) | [@AlexVestern](https://x.com/AlexVestern) | 2026-12-30 | [1](https://x.com/AlexVestern/status/2138323192041418916) |
+| 1540 | [A drink in hand · Step by step](../usecases/1540.md) | [@iZeykoai](https://x.com/iZeykoai) | 2026-12-30 | [1](https://x.com/iZeykoai/status/2138321257141612899) |
+| 1547 | [Gameplay · Step by step · 21.7 seconds](../usecases/1547.md) | [@NovaIAHQ](https://x.com/NovaIAHQ) | 2026-12-30 | [1](https://x.com/NovaIAHQ/status/2138312132634530247) |
+| 1550 | [Interior scene · Dance steps · 12 seconds](../usecases/1550.md) | [@heyitskevinai](https://x.com/heyitskevinai) | 2026-12-30 | [1](https://x.com/heyitskevinai/status/2138306389013606740) |
+| 1555 | [One product, two prompt lengths](../usecases/1555.md) | [@RonRauwerda](https://x.com/RonRauwerda) | 2026-12-28 | [1](https://x.com/RonRauwerda/status/2137609571619463590) · [2](https://x.com/Spunkworks/status/2138296381718856154) · [3](https://x.com/RonRauwerda/status/2137609595799658671) |
+| 1566 | [From a mannequin to a gym scene](../usecases/1566.md) | [@simonecanciello](https://x.com/simonecanciello) | 2026-12-28 | [1](https://x.com/simonecanciello/status/2137621295986618514) · [2](https://x.com/simonecanciello/status/2138280051657343444) |
+| 1570 | [Around the table · Step by step](../usecases/1570.md) | [@mikefutia](https://x.com/mikefutia) | 2026-12-30 | [1](https://x.com/mikefutia/status/2138085250697728511) · [2](https://x.com/Marcelohol2k/status/2138272202331963848) |
+| 1578 | [Anime sequence · Building the scene](../usecases/1578.md) | [@techhalla](https://x.com/techhalla) | 2026-12-30 | [1](https://x.com/techhalla/status/2138259107337412801) |
+| 1581 | [Workout · Dance steps](../usecases/1581.md) | [@jasonugc](https://x.com/jasonugc) | 2026-12-30 | [1](https://x.com/jasonugc/status/2138256893810446628) |
+| 1588 | [Interior scene · Side by side · 9.9 seconds](../usecases/1588.md) | [@yummie_by](https://x.com/yummie_by) | 2026-12-30 | [1](https://x.com/yummie_by/status/2138242725657141571) |
+| 1595 | [Workout · Side by side · 10 seconds](../usecases/1595.md) | [@Tobygrowth](https://x.com/Tobygrowth) | 2026-12-30 | [1](https://x.com/Tobygrowth/status/2138236675343970709) |
+| 1597 | [Digital character · Small gestures](../usecases/1597.md) | [@kumo0x](https://x.com/kumo0x) | 2026-12-30 | [1](https://x.com/kumo0x/status/2138235352766681090) |
+| 1608 | [On the phone · First appearance](../usecases/1608.md) | [@jisyueiganet](https://x.com/jisyueiganet) | 2026-12-30 | [1](https://x.com/jisyueiganet/status/2138162288255438866) |
+| 1640 | [Keeping a face consistent across clips](../usecases/1640.md) | [@Praisemetax](https://x.com/Praisemetax) | 2026-12-29 | [1](https://x.com/Praisemetax/status/2137803705571291377) · [2](https://x.com/Praisemetax/status/2137915299202539823) · [3](https://x.com/Praisemetax/status/2137820445177250109) |
+| 1649 | [Fashion look · Building the scene](../usecases/1649.md) | [@soldyai](https://x.com/soldyai) | 2026-12-29 | [1](https://x.com/soldyai/status/2137892387179675891) |
+| 1653 | [Street scene · Dance steps · 12.2 seconds](../usecases/1653.md) | [@kumo0x](https://x.com/kumo0x) | 2026-12-29 | [1](https://x.com/kumo0x/status/2137882671019663614) |
+| 1660 | [On the phone · Step by step · 60 seconds](../usecases/1660.md) | [@OriSilver](https://x.com/OriSilver) | 2026-12-29 | [1](https://x.com/OriSilver/status/2137866235710681464) |
+| 1678 | [Training session · Holding a pose · 12.6 seconds](../usecases/1678.md) | [@mr_alexlogan](https://x.com/mr_alexlogan) | 2026-12-29 | [1](https://x.com/mr_alexlogan/status/2137824150299562490) |
+| 1682 | [On the phone · Step by step · 161.8 seconds](../usecases/1682.md) | [@yesfazalx](https://x.com/yesfazalx) | 2026-12-29 | [1](https://x.com/yesfazalx/status/2137810910483825133) |
+| 1688 | [Pose and wardrobe references](../usecases/1688.md) | [@rambolin1020](https://x.com/rambolin1020) | 2026-12-29 | [1](https://x.com/rambolin1020/status/2137792686463799670) · [2](https://x.com/rambolin1020/status/2137793107328717178) · [3](https://x.com/rambolin1020/status/2137792935613886777) · [4](https://x.com/rambolin1020/status/2137793055172567339) · [5](https://x.com/rambolin1020/status/2137793195853631541) |
+| 1722 | [Food close-up · Step by step · 881.7 seconds](../usecases/1722.md) | [@SardorTogaev](https://x.com/SardorTogaev) | 2026-12-29 | [1](https://x.com/SardorTogaev/status/2137700604919078948) |
+| 1753 | [Food close-up · Building the scene](../usecases/1753.md) | [@keemfinity](https://x.com/keemfinity) | 2026-12-27 | [1](https://x.com/keemfinity/status/2137215089027547278) |
+| 1776 | [On the phone · Step by step · 18 seconds](../usecases/1776.md) | [@HenryCrochemore](https://x.com/HenryCrochemore) | 2026-12-27 | [1](https://x.com/HenryCrochemore/status/2137175415588565410) |
+| 1783 | [Face in frame · Combat timing](../usecases/1783.md) | [@Dunduncoming](https://x.com/Dunduncoming) | 2026-12-27 | [1](https://x.com/Dunduncoming/status/2137164095384437238) |
+| 1794 | [Cat scene · Dance steps · 2.6 seconds](../usecases/1794.md) | [@zhaozhaozhao914](https://x.com/zhaozhaozhao914) | 2026-12-27 | [1](https://x.com/zhaozhaozhao914/status/2137151267592167731) |
+| 1796 | [Face in frame · Spoken lines · 70.5 seconds](../usecases/1796.md) | [@Ewereraphael](https://x.com/Ewereraphael) | 2026-12-27 | [1](https://x.com/Ewereraphael/status/2137150347613499899) |
+| 1799 | [Digital character · A shift in angle · 12 seconds](../usecases/1799.md) | [@sakisuta_](https://x.com/sakisuta_) | 2026-12-27 | [1](https://x.com/sakisuta_/status/2137142855647076741) |
+| 1803 | [Interior scene · Two in frame · 30 seconds](../usecases/1803.md) | [@yuka_ai_tech](https://x.com/yuka_ai_tech) | 2026-12-27 | [1](https://x.com/yuka_ai_tech/status/2137128747254030378) |
+| 1805 | [Winter scene · A moving viewpoint](../usecases/1805.md) | [@DDJCXX](https://x.com/DDJCXX) | 2026-12-27 | [1](https://x.com/DDJCXX/status/2137126352885289359) |
+| 1810 | [Face in frame · Side by side · 7 seconds](../usecases/1810.md) | [@GeekCatX](https://x.com/GeekCatX) | 2026-12-20 | [1](https://x.com/GeekCatX/status/2134607571394896065) · [2](https://x.com/Jinchuanshuo/status/2137098658411892899) |
+| 1813 | [Anime sequence · Holding a pose](../usecases/1813.md) | [@saba_To_poro](https://x.com/saba_To_poro) | 2026-12-21 | [1](https://x.com/saba_To_poro/status/2134972034044318118) · [2](https://x.com/saba_To_poro/status/2137090479925993937) |
+| 1818 | [Digital character · Side by side · 12 seconds](../usecases/1818.md) | [@sakatayasha](https://x.com/sakatayasha) | 2026-12-27 | [1](https://x.com/sakatayasha/status/2137085087258689834) |
+| 1819 | [Mascot · Building the scene · 24.8 seconds](../usecases/1819.md) | [@buildwithmikee](https://x.com/buildwithmikee) | 2026-12-27 | [1](https://x.com/buildwithmikee/status/2137083162224148599) |
+| 1842 | [A character sheet before animation](../usecases/1842.md) | [@haru_ai_numa](https://x.com/haru_ai_numa) | 2026-12-27 | [1](https://x.com/haru_ai_numa/status/2137010118067986492) |
+| 1848 | [A drink in hand · Transformation](../usecases/1848.md) | [@beatapiHQ](https://x.com/beatapiHQ) | 2026-12-27 | [1](https://x.com/beatapiHQ/status/2136977233814458526) |
+| 1862 | [Behind the wheel · Selfie framing · 8 seconds](../usecases/1862.md) | [@anabel_biel](https://x.com/anabel_biel) | 2026-12-26 | [1](https://x.com/anabel_biel/status/2136932509246238800) |
+| 1868 | [Gameplay · Side by side · 24 seconds](../usecases/1868.md) | [@IvanMurzak](https://x.com/IvanMurzak) | 2026-12-26 | [1](https://x.com/IvanMurzak/status/2136915226025136159) |
+| 1930 | [By the sea · Side by side](../usecases/1930.md) | [@keeno188](https://x.com/keeno188) | 2026-12-25 | [1](https://x.com/keeno188/status/2136377265592148368) · [2](https://x.com/keeno188/status/2136380506128396540) |
+| 1931 | [A character steps out of a profile](../usecases/1931.md) | [@mirai_ai2050](https://x.com/mirai_ai2050) | 2026-12-24 | [1](https://x.com/mirai_ai2050/status/2136103263565214021) · [2](https://x.com/DeepForest_Inc/status/2136339962413162874) · [3](https://x.com/mirai_ai2050/status/2136103352308056426) |
+| 1954 | [Cityscape · Step by step](../usecases/1954.md) | [@FalconG_J](https://x.com/FalconG_J) | 2026-12-23 | [1](https://x.com/FalconG_J/status/2135541987575255487) |
+| 1966 | [At work · In motion](../usecases/1966.md) | [@InoyukiAmukuzak](https://x.com/InoyukiAmukuzak) | 2026-12-22 | [1](https://x.com/InoyukiAmukuzak/status/2135336330238591069) |
+| 1993 | [Cityscape · Pursuit · 19 seconds](../usecases/1993.md) | [@fullvaluedan](https://x.com/fullvaluedan) | 2026-12-21 | [1](https://x.com/fullvaluedan/status/2135054628777541720) |
+| 2009 | [On the phone · Step by step · 10 seconds](../usecases/2009.md) | [@fullvaluedan](https://x.com/fullvaluedan) | 2026-12-21 | [1](https://x.com/fullvaluedan/status/2134966286090129422) |
+| 2018 | [Mountain view · Side by side](../usecases/2018.md) | [@aisavvy1](https://x.com/aisavvy1) | 2026-12-21 | [1](https://x.com/aisavvy1/status/2134925156862865597) |
+| 2064 | [Mascot · Step by step · 60 seconds](../usecases/2064.md) | [@qdsha9](https://x.com/qdsha9) | 2026-12-20 | [1](https://x.com/qdsha9/status/2134485183818809461) |
+| 2069 | [Anime sequence · Holding a pose · 15 seconds](../usecases/2069.md) | [@moto_ai_ShiSui](https://x.com/moto_ai_ShiSui) | 2026-12-20 | [1](https://x.com/moto_ai_ShiSui/status/2134443728198852698) · [2](https://x.com/moto_ai_ShiSui/status/2134443773405040767) |
+| 2113 | [Lip sync from a portrait](../usecases/2113.md) | [@ojigineko_tips](https://x.com/ojigineko_tips) | 2026-12-19 | [1](https://x.com/ojigineko_tips/status/2134121618905682226) · [2](https://x.com/ojigineko_tips/status/2134142140271771962) |
+| 2114 | [Three tools for planning a short](../usecases/2114.md) | [@0xjackkk](https://x.com/0xjackkk) | 2026-12-19 | [1](https://x.com/0xjackkk/status/2134141986055864339) |
 
 ## 🏛️ Documentaries and historical reenactments
 
@@ -1155,6 +1850,21 @@
 | 1203 | [Planet Earth · Shot transitions · 60 seconds](../usecases/1203.md) | [@LaurenTelsaz](https://x.com/LaurenTelsaz) | 2026-12-27 | [1](https://x.com/LaurenTelsaz/status/2137202582628049286) |
 | 1236 | [Football · The strike](../usecases/1236.md) | [@Aqib__786Ai](https://x.com/Aqib__786Ai) | 2026-12-27 | [1](https://x.com/Aqib__786Ai/status/2137048097989722169) |
 | 1297 | [Castle walls · In flight](../usecases/1297.md) | [@muku_sns](https://x.com/muku_sns) | 2026-12-26 | [1](https://x.com/muku_sns/status/2136753202846650673) |
+| 1328 | [In the woods · Pursuit · 20 seconds](../usecases/1328.md) | [@trathpai](https://x.com/trathpai) | 2026-12-25 | [1](https://x.com/trathpai/status/2136550088340058381) |
+| 1367 | [Palace grounds · In flight](../usecases/1367.md) | [@johnson428](https://x.com/johnson428) | 2026-12-25 | [1](https://x.com/johnson428/status/2136352880575824154) |
+| 1521 | [Iron Dust in the desert](../usecases/1521.md) | [@diecorpo](https://x.com/diecorpo) | 2026-12-30 | [1](https://x.com/diecorpo/status/2138357879090430018) · [2](https://x.com/diecorpo/status/2138358977218200057) |
+| 1535 | [Open water · A moving viewpoint](../usecases/1535.md) | [@DanielAtik](https://x.com/DanielAtik) | 2026-12-30 | [1](https://x.com/DanielAtik/status/2138333331951370403) · [2](https://x.com/DanielAtik/status/2137684868993605919) · [3](https://x.com/DanielAtik/status/2137169220093850048) |
+| 1571 | [Around the table · A moving viewpoint · 8 seconds](../usecases/1571.md) | [@Tungskenichi](https://x.com/Tungskenichi) | 2026-12-30 | [1](https://x.com/Tungskenichi/status/2138271424930599097) |
+| 1575 | [Beyond Earth · A moving viewpoint](../usecases/1575.md) | [@count3to1interr](https://x.com/count3to1interr) | 2026-12-30 | [1](https://x.com/count3to1interr/status/2138264435303338394) |
+| 1577 | [In the woods · Shot transitions · 10 seconds](../usecases/1577.md) | [@quietpartsx](https://x.com/quietpartsx) | 2026-12-30 | [1](https://x.com/quietpartsx/status/2138259583722528779) |
+| 1589 | [Cityscape · Shot transitions · 71.4 seconds](../usecases/1589.md) | [@AlFaris_ai](https://x.com/AlFaris_ai) | 2026-12-30 | [1](https://x.com/AlFaris_ai/status/2138242083001659530) |
+| 1716 | [Open water · A moving viewpoint · 10 seconds](../usecases/1716.md) | [@quietpartsx](https://x.com/quietpartsx) | 2026-12-29 | [1](https://x.com/quietpartsx/status/2137709743884099941) |
+| 1787 | [Railway scene · A moving viewpoint · 12 seconds](../usecases/1787.md) | [@SzymonRybus](https://x.com/SzymonRybus) | 2026-12-27 | [1](https://x.com/SzymonRybus/status/2137159560817205579) · [2](https://x.com/SzymonRybus/status/2137159809711378612) |
+| 1844 | [On the water · Leap and landing · 5 seconds](../usecases/1844.md) | [@video_router](https://x.com/video_router) | 2026-12-27 | [1](https://x.com/video_router/status/2137005254931538224) |
+| 1906 | [In the woods · Combat timing · 244.2 seconds](../usecases/1906.md) | [@the_photino](https://x.com/the_photino) | 2026-12-26 | [1](https://x.com/the_photino/status/2136824807840985394) · [2](https://x.com/the_photino/status/2136838633818575080) |
+| 1959 | [Mountain view · In flight · 28.7 seconds](../usecases/1959.md) | [@dgenvisual](https://x.com/dgenvisual) | 2026-12-22 | [1](https://x.com/dgenvisual/status/2135401744620232945) |
+| 1977 | [By the sea · Two in frame](../usecases/1977.md) | [@ryanjsimpson](https://x.com/ryanjsimpson) | 2026-12-22 | [1](https://x.com/ryanjsimpson/status/2135253057969811561) |
+| 2057 | [Cycling past cherry blossoms](../usecases/2057.md) | [@Shinichi_NEB](https://x.com/Shinichi_NEB) | 2026-12-20 | [1](https://x.com/Shinichi_NEB/status/2134499078331662604) |
 
 ## 🧪 Creative experiments
 
@@ -1383,3 +2093,88 @@
 | 1244 | [Interior scene · Holding a pose](../usecases/1244.md) | [@count3to1interr](https://x.com/count3to1interr) | 2026-12-27 | [1](https://x.com/count3to1interr/status/2137007196575776950) |
 | 1265 | [Armored fighter · Transformation · 20 seconds](../usecases/1265.md) | [@jaschua](https://x.com/jaschua) | 2026-12-26 | [1](https://x.com/jaschua/status/2136852705247461668) |
 | 1291 | [Open water · Side by side](../usecases/1291.md) | [@HeyOpenAI](https://x.com/HeyOpenAI) | 2026-12-26 | [1](https://x.com/HeyOpenAI/status/2136789542422421734) |
+| 1322 | [Digital character · Side by side](../usecases/1322.md) | [@AshizawaKamome](https://x.com/AshizawaKamome) | 2026-12-26 | [1](https://x.com/AshizawaKamome/status/2136623406728810661) · [2](https://x.com/AshizawaKamome/status/2136617545423851869) |
+| 1329 | [Street scene · Side by side · 16.6 seconds](../usecases/1329.md) | [@AIReelofficial](https://x.com/AIReelofficial) | 2026-12-25 | [1](https://x.com/AIReelofficial/status/2136541237758898599) |
+| 1348 | [A drink in hand · Side by side](../usecases/1348.md) | [@chatx_ai](https://x.com/chatx_ai) | 2026-12-25 | [1](https://x.com/chatx_ai/status/2136434732057403472) |
+| 1360 | [Anime sequence · Side by side · 30 seconds](../usecases/1360.md) | [@bobolv235824](https://x.com/bobolv235824) | 2026-12-25 | [1](https://x.com/bobolv235824/status/2136369332838113673) |
+| 1365 | [Music scene · Shot transitions · 47.2 seconds](../usecases/1365.md) | [@Mindvideo_AI](https://x.com/Mindvideo_AI) | 2026-12-25 | [1](https://x.com/Mindvideo_AI/status/2136353419992723801) |
+| 1366 | [The goat · Transformation](../usecases/1366.md) | [@alexander_vfx](https://x.com/alexander_vfx) | 2026-12-25 | [1](https://x.com/alexander_vfx/status/2136353341441781955) |
+| 1406 | [Digital character · Side by side · 10 seconds](../usecases/1406.md) | [@AshizawaKamome](https://x.com/AshizawaKamome) | 2026-12-24 | [1](https://x.com/AshizawaKamome/status/2136085023136821722) |
+| 1410 | [In the garden · First appearance](../usecases/1410.md) | [@count3to1interr](https://x.com/count3to1interr) | 2026-12-24 | [1](https://x.com/count3to1interr/status/2136068399876989423) |
+| 1429 | [Creature encounter · Side by side · 22.5 seconds](../usecases/1429.md) | [@Tagshopai](https://x.com/Tagshopai) | 2026-12-24 | [1](https://x.com/Tagshopai/status/2135979526027174163) |
+| 1446 | [Toy figure · Two in frame](../usecases/1446.md) | [@kodama_aiojisan](https://x.com/kodama_aiojisan) | 2026-12-23 | [1](https://x.com/kodama_aiojisan/status/2135851440585277582) |
+| 1466 | [Fashion look · Footsteps](../usecases/1466.md) | [@chigua8888ai](https://x.com/chigua8888ai) | 2027-01-01 | [1](https://x.com/chigua8888ai/status/2139103557542617102) · [2](https://x.com/chigua8888ai/status/2139104488946589900) |
+| 1479 | [Beyond Earth · Shot transitions · 25 seconds](../usecases/1479.md) | [@LumensyPro](https://x.com/LumensyPro) | 2027-01-01 | [1](https://x.com/LumensyPro/status/2138969749698793677) |
+| 1481 | [Fireworks · Side by side](../usecases/1481.md) | [@Livepeer](https://x.com/Livepeer) | 2026-12-31 | [1](https://x.com/Livepeer/status/2138757292619071804) |
+| 1488 | [Beyond Earth · Shot transitions · 12.9 seconds](../usecases/1488.md) | [@KostyaAI](https://x.com/KostyaAI) | 2026-12-31 | [1](https://x.com/KostyaAI/status/2138433296363311221) · [2](https://x.com/KostyaAI/status/2138433299479494695) |
+| 1501 | [Gameplay · Side by side · 41.9 seconds](../usecases/1501.md) | [@FlashBoardsAI](https://x.com/FlashBoardsAI) | 2026-12-30 | [1](https://x.com/FlashBoardsAI/status/2138397540122873931) |
+| 1502 | [Around the table · Transformation](../usecases/1502.md) | [@withcreo](https://x.com/withcreo) | 2026-12-30 | [1](https://x.com/withcreo/status/2138394860977844483) |
+| 1515 | [Race day · Shot transitions](../usecases/1515.md) | [@ImagineArt_X](https://x.com/ImagineArt_X) | 2026-12-30 | [1](https://x.com/ImagineArt_X/status/2138365938567463348) |
+| 1516 | [The cake · Side by side](../usecases/1516.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-30 | [1](https://x.com/ItsAIAndy/status/2138364795736780968) |
+| 1517 | [Railway scene · A moving viewpoint](../usecases/1517.md) | [@izitokapi](https://x.com/izitokapi) | 2026-12-30 | [1](https://x.com/izitokapi/status/2138364505843523801) |
+| 1541 | [Creature encounter · Side by side · 15 seconds](../usecases/1541.md) | [@newmediapioneer](https://x.com/newmediapioneer) | 2026-12-30 | [1](https://x.com/newmediapioneer/status/2138320098809307538) |
+| 1545 | [Face in frame · Side by side · 150.6 seconds](../usecases/1545.md) | [@JSFILMZ0412](https://x.com/JSFILMZ0412) | 2026-12-30 | [1](https://x.com/JSFILMZ0412/status/2138313281362112916) |
+| 1549 | [At the door · Side by side](../usecases/1549.md) | [@bruno_apps](https://x.com/bruno_apps) | 2026-12-30 | [1](https://x.com/bruno_apps/status/2138309889197814166) |
+| 1552 | [Face in frame · Side by side · 4.9 seconds](../usecases/1552.md) | [@Sndwichapp](https://x.com/Sndwichapp) | 2026-12-30 | [1](https://x.com/Sndwichapp/status/2138299117839229405) |
+| 1565 | [Interior scene · Side by side](../usecases/1565.md) | [@Jonathan__Karmi](https://x.com/Jonathan__Karmi) | 2026-12-30 | [1](https://x.com/Jonathan__Karmi/status/2138281243661701341) |
+| 1568 | [Creature encounter · Combat timing · 48 seconds](../usecases/1568.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-30 | [1](https://x.com/ItsAIAndy/status/2138274511527072207) |
+| 1579 | [Railway scene · A moving viewpoint · 30 seconds](../usecases/1579.md) | [@vkuoo](https://x.com/vkuoo) | 2026-12-30 | [1](https://x.com/vkuoo/status/2138258472571736503) |
+| 1585 | [Around the table · A moving viewpoint · 24 seconds](../usecases/1585.md) | [@soldyai](https://x.com/soldyai) | 2026-12-30 | [1](https://x.com/soldyai/status/2138245660482920819) · [2](https://x.com/soldyai/status/2138246040168153597) |
+| 1590 | [Interior scene · Side by side · 20 seconds](../usecases/1590.md) | [@soldyai](https://x.com/soldyai) | 2026-12-30 | [1](https://x.com/soldyai/status/2138241831964213390) |
+| 1596 | [Digital character · Holding a pose · 11 seconds](../usecases/1596.md) | [@maestro_mu](https://x.com/maestro_mu) | 2026-12-30 | [1](https://x.com/maestro_mu/status/2138236078167584975) |
+| 1611 | [Anime sequence · Combat timing · 30 seconds](../usecases/1611.md) | [@choiXBot](https://x.com/choiXBot) | 2026-12-30 | [1](https://x.com/choiXBot/status/2138139930526408740) · [2](https://x.com/choiXBot/status/2138140427509534900) |
+| 1620 | [Around the table · Two in frame · 7.4 seconds](../usecases/1620.md) | [@atakoylanai](https://x.com/atakoylanai) | 2026-12-29 | [1](https://x.com/atakoylanai/status/2138044493626511801) |
+| 1621 | [Food close-up · Transformation](../usecases/1621.md) | [@monil_ghadiya](https://x.com/monil_ghadiya) | 2026-12-29 | [1](https://x.com/monil_ghadiya/status/2138039686782488578) |
+| 1637 | [On the phone · Shot transitions](../usecases/1637.md) | [@agilulfo18](https://x.com/agilulfo18) | 2026-12-29 | [1](https://x.com/agilulfo18/status/2137933477744181596) · [2](https://x.com/agilulfo18/status/2137933480218566846) |
+| 1639 | [Cityscape · Building the scene](../usecases/1639.md) | [@Prori_ai](https://x.com/Prori_ai) | 2026-12-29 | [1](https://x.com/Prori_ai/status/2137925311979512250) · [2](https://x.com/Prori_ai/status/2137925331634008285) |
+| 1642 | [Creature encounter · Side by side · 8.1 seconds](../usecases/1642.md) | [@dreamyotter](https://x.com/dreamyotter) | 2026-12-29 | [1](https://x.com/dreamyotter/status/2137904439877157076) |
+| 1643 | [Fashion look · Transformation · 10 seconds](../usecases/1643.md) | [@DeepBlueX0](https://x.com/DeepBlueX0) | 2026-12-29 | [1](https://x.com/DeepBlueX0/status/2137899522684838389) |
+| 1654 | [Digital character · Transformation · 20 seconds](../usecases/1654.md) | [@aleksyx](https://x.com/aleksyx) | 2026-12-29 | [1](https://x.com/aleksyx/status/2137881937335230619) |
+| 1656 | [Face in frame · Gaze (0:32.4)](../usecases/1656.md) | [@peaster](https://x.com/peaster) | 2026-12-29 | [1](https://x.com/peaster/status/2137876687249383459) |
+| 1661 | [Face in frame · Split screen (0:04.9)](../usecases/1661.md) | [@sakatayasha](https://x.com/sakatayasha) | 2026-12-29 | [1](https://x.com/sakatayasha/status/2137865405104619620) |
+| 1662 | [Anime sequence · Side by side · 24.4 seconds](../usecases/1662.md) | [@stevyhacker](https://x.com/stevyhacker) | 2026-12-29 | [1](https://x.com/stevyhacker/status/2137863588949753893) |
+| 1667 | [Face in frame · Shot transitions](../usecases/1667.md) | [@AIReelofficial](https://x.com/AIReelofficial) | 2026-12-29 | [1](https://x.com/AIReelofficial/status/2137856783561654471) |
+| 1668 | [Face in frame · Side by side · 20 seconds](../usecases/1668.md) | [@fotor_com](https://x.com/fotor_com) | 2026-12-29 | [1](https://x.com/fotor_com/status/2137852427168821481) |
+| 1670 | [Dragon scene · Side by side](../usecases/1670.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-29 | [1](https://x.com/ItsAIAndy/status/2137851169376546845) |
+| 1673 | [Water surface · Downward motion · 10 seconds](../usecases/1673.md) | [@quietpartsx](https://x.com/quietpartsx) | 2026-12-29 | [1](https://x.com/quietpartsx/status/2137836995665928483) |
+| 1674 | [Face in frame · Point of contact](../usecases/1674.md) | [@chigua8888ai](https://x.com/chigua8888ai) | 2026-12-29 | [1](https://x.com/chigua8888ai/status/2137835643351028038) · [2](https://x.com/chigua8888ai/status/2137835855158911484) |
+| 1680 | [Everyday object · Side by side](../usecases/1680.md) | [@qwertyu_alex](https://x.com/qwertyu_alex) | 2026-12-25 | [1](https://x.com/qwertyu_alex/status/2136303423314067591) · [2](https://x.com/qinmeng827/status/2137818404480291161) |
+| 1689 | [Cat scene · Two in frame · 50 seconds](../usecases/1689.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-29 | [1](https://x.com/ItsAIAndy/status/2137790769310085339) |
+| 1691 | [Cityscape · Side by side · 30 seconds](../usecases/1691.md) | [@olegpilipenko](https://x.com/olegpilipenko) | 2026-12-29 | [1](https://x.com/olegpilipenko/status/2137788546887078384) |
+| 1703 | [Face in frame · Gaze (0:10)](../usecases/1703.md) | [@ChateuPope](https://x.com/ChateuPope) | 2026-12-29 | [1](https://x.com/ChateuPope/status/2137756560528994352) |
+| 1708 | [Railway scene · Side by side · 15 seconds](../usecases/1708.md) | [@23AIart](https://x.com/23AIart) | 2026-12-29 | [1](https://x.com/23AIart/status/2137744842927321178) |
+| 1711 | [In the kitchen · Side by side](../usecases/1711.md) | [@kozu_frame](https://x.com/kozu_frame) | 2026-12-29 | [1](https://x.com/kozu_frame/status/2137733626725040476) |
+| 1713 | [Creature encounter · Combat timing · 46 seconds](../usecases/1713.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-29 | [1](https://x.com/ItsAIAndy/status/2137730379586965541) |
+| 1715 | [Canine character · Transformation](../usecases/1715.md) | [@zachhurst](https://x.com/zachhurst) | 2026-12-29 | [1](https://x.com/zachhurst/status/2137712422677107044) |
+| 1719 | [Face in frame · Side by side · 10 seconds](../usecases/1719.md) | [@grankovsky](https://x.com/grankovsky) | 2026-12-29 | [1](https://x.com/grankovsky/status/2137705170561904849) |
+| 1734 | [Castle walls · A moving viewpoint](../usecases/1734.md) | [@niramayo2096](https://x.com/niramayo2096) | 2026-12-27 | [1](https://x.com/niramayo2096/status/2137322255248179630) · [2](https://x.com/niramayo2096/status/2137400759557967944) · [3](https://x.com/niramayo2096/status/2137376451288875334) |
+| 1750 | [Cityscape · Side by side · 19.5 seconds](../usecases/1750.md) | [@ch1dor11](https://x.com/ch1dor11) | 2026-12-27 | [1](https://x.com/ch1dor11/status/2137218450472988694) |
+| 1755 | [Race day · Side by side](../usecases/1755.md) | [@xetgepete](https://x.com/xetgepete) | 2026-12-27 | [1](https://x.com/xetgepete/status/2137128209682407729) · [2](https://x.com/DonglinBro/status/2137209390440575125) |
+| 1771 | [Fashion look · Side by side · 15 seconds](../usecases/1771.md) | [@DeepBlueX0](https://x.com/DeepBlueX0) | 2026-12-27 | [1](https://x.com/DeepBlueX0/status/2137189843960758743) |
+| 1772 | [Fashion look · Transformation · 15 seconds](../usecases/1772.md) | [@AyccAI](https://x.com/AyccAI) | 2026-12-27 | [1](https://x.com/AyccAI/status/2137188213492158625) · [2](https://x.com/AyccAI/status/2137188935734567342) · [3](https://x.com/AyccAI/status/2137189002667282816) |
+| 1774 | [Food close-up · Side by side](../usecases/1774.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-27 | [1](https://x.com/ItsAIAndy/status/2137186944396210546) |
+| 1791 | [Creature encounter · Holding a pose](../usecases/1791.md) | [@Qwartly](https://x.com/Qwartly) | 2026-12-27 | [1](https://x.com/Qwartly/status/2137156317555098084) |
+| 1801 | [Mechanical character · Side by side](../usecases/1801.md) | [@cnych](https://x.com/cnych) | 2026-12-27 | [1](https://x.com/cnych/status/2137139443215839442) |
+| 1804 | [Creature encounter · Side by side · 50 seconds](../usecases/1804.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-27 | [1](https://x.com/ItsAIAndy/status/2137126397252382893) |
+| 1817 | [Gameplay · Side by side · 10 seconds · @crudeTiger](../usecases/1817.md) | [@crudeTiger](https://x.com/crudeTiger) | 2026-12-27 | [1](https://x.com/crudeTiger/status/2137087012222230576) |
+| 1823 | [Fashion look · Side by side · 16.7 seconds](../usecases/1823.md) | [@lopez_gillopez](https://x.com/lopez_gillopez) | 2026-12-27 | [1](https://x.com/lopez_gillopez/status/2137078129415827863) |
+| 1825 | [Fashion look · Side by side · 10 seconds](../usecases/1825.md) | [@YourWhitePeach](https://x.com/YourWhitePeach) | 2026-12-27 | [1](https://x.com/YourWhitePeach/status/2137074725725577570) |
+| 1827 | [Around the table · Side by side · 50 seconds](../usecases/1827.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-27 | [1](https://x.com/ItsAIAndy/status/2137066004110860599) |
+| 1830 | [Gameplay · Shot transitions · 30 seconds](../usecases/1830.md) | [@sean_j_roberts](https://x.com/sean_j_roberts) | 2026-12-27 | [1](https://x.com/sean_j_roberts/status/2137052074130948538) |
+| 1831 | [Toy figure · Side by side](../usecases/1831.md) | [@chumucc](https://x.com/chumucc) | 2026-12-27 | [1](https://x.com/chumucc/status/2137051652586942721) |
+| 1837 | [Beyond Earth · A moving viewpoint · 12 seconds](../usecases/1837.md) | [@lucky46017](https://x.com/lucky46017) | 2026-12-27 | [1](https://x.com/lucky46017/status/2137035745953264041) |
+| 1843 | [In the woods · Side by side](../usecases/1843.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-27 | [1](https://x.com/ItsAIAndy/status/2137005661573493075) |
+| 1849 | [A drink in hand · First appearance · 15 seconds](../usecases/1849.md) | [@zeng_wt](https://x.com/zeng_wt) | 2026-12-27 | [1](https://x.com/zeng_wt/status/2136976398489104547) |
+| 1851 | [Choreography · Side by side · 131.7 seconds](../usecases/1851.md) | [@kurotoppo](https://x.com/kurotoppo) | 2026-12-26 | [1](https://x.com/kurotoppo/status/2136965013546147867) |
+| 1855 | [Canine character · Combat timing](../usecases/1855.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-26 | [1](https://x.com/ItsAIAndy/status/2136945282419925025) |
+| 1856 | [Fashion look · Split screen (0:10)](../usecases/1856.md) | [@PixVerseCreator](https://x.com/PixVerseCreator) | 2026-12-26 | [1](https://x.com/PixVerseCreator/status/2136945240313593929) |
+| 1880 | [Around the table · Split screen (0:50)](../usecases/1880.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-26 | [1](https://x.com/ItsAIAndy/status/2136885130346086691) |
+| 1881 | [Winter scene · Side by side](../usecases/1881.md) | [@PixVerseCreator](https://x.com/PixVerseCreator) | 2026-12-26 | [1](https://x.com/PixVerseCreator/status/2136885035374682496) |
+| 1883 | [In the woods · Side by side · 15.1 seconds](../usecases/1883.md) | [@newmediapioneer](https://x.com/newmediapioneer) | 2026-12-26 | [1](https://x.com/newmediapioneer/status/2136870598043402337) |
+| 1912 | [Cat scene · Side by side · 50 seconds](../usecases/1912.md) | [@ItsAIAndy](https://x.com/ItsAIAndy) | 2026-12-26 | [1](https://x.com/ItsAIAndy/status/2136824836294930773) |
+| 1920 | [Face in frame · Side by side · 15 seconds](../usecases/1920.md) | [@filipugc](https://x.com/filipugc) | 2026-12-26 | [1](https://x.com/filipugc/status/2136810995788173370) |
+| 1926 | [Face in frame · Spoken lines · 11 seconds](../usecases/1926.md) | [@builtwithai_](https://x.com/builtwithai_) | 2026-12-26 | [1](https://x.com/builtwithai_/status/2136794907729907975) |
+| 1937 | [Face in frame · Side by side · 61.8 seconds](../usecases/1937.md) | [@YUNTJP](https://x.com/YUNTJP) | 2026-12-22 | [1](https://x.com/YUNTJP/status/2135216903450988875) · [2](https://x.com/takeruup/status/2136131195897561585) |
+| 1941 | [Anime sequence · Combat timing · 15 seconds · @AshizawaKamome](../usecases/1941.md) | [@AshizawaKamome](https://x.com/AshizawaKamome) | 2026-12-23 | [1](https://x.com/AshizawaKamome/status/2135716272541434035) · [2](https://x.com/AshizawaKamome/status/2135711173937119558) |
+| 2001 | [Face in frame · Side by side · 29.9 seconds](../usecases/2001.md) | [@leesanghoon7777](https://x.com/leesanghoon7777) | 2026-12-21 | [1](https://x.com/leesanghoon7777/status/2135005260230078705) |
+| 2086 | [Two gym takes from one prompt](../usecases/2086.md) | [@Eason__08](https://x.com/Eason__08) | 2026-12-19 | [1](https://x.com/Eason__08/status/2134265424913244509) |

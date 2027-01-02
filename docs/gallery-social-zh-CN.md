@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · **zh-CN** · [ru](gallery-social-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (72)](browse-zh-CN.md#comparisons) · [完整提示词 (101)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (125)](browse-zh-CN.md#comparisons) · [完整提示词 (179)](browse-zh-CN.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1838,6 +1838,719 @@
 [<b>一碗面 · 空中飞行</b>][mv-title]
 
 </div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/zh-CN/1289.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1331"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c097988b8f652a.gif" alt="№ 1331" width="100%">][mv-preview]
+
+<div>
+
+[<b>狗狗出镜 · 首次亮相</b>][mv-title]
+
+</div><a href="https://x.com/MidnightOrbittt"><div><sub>@MidnightOrbittt</sub></div></a><a href="../usecases/zh-CN/1331.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1343"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fdd284ca7e1f64.gif" alt="№ 1343" width="100%">][mv-preview]
+
+<div>
+
+[<b>水上场景 · 起跳与落地</b>][mv-title]
+
+</div><a href="https://x.com/taa0802"><div><sub>@taa0802</sub></div></a><a href="../usecases/zh-CN/1343.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1369"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5a6a80e2f95ef2.gif" alt="№ 1369" width="100%">][mv-preview]
+
+<div>
+
+[<b>猫咪出镜 · 群像场景</b>][mv-title]
+
+</div><a href="https://x.com/donttrusthelens"><div><sub>@donttrusthelens</sub></div></a><a href="../usecases/zh-CN/1369.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1422"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f821a211d6462f.gif" alt="№ 1422" width="100%">][mv-preview]
+
+<div>
+
+[<b>街头一幕 · 说话节奏</b>][mv-title]
+
+</div><a href="https://x.com/phonezxc"><div><sub>@phonezxc</sub></div></a><a href="../usecases/zh-CN/1422.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1439"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/30d3c460d4a68a.gif" alt="№ 1439" width="100%">][mv-preview]
+
+<div>
+
+[<b>面部特写 · 细微动作 · 12.2 秒</b>][mv-title]
+
+</div><a href="https://x.com/tomochacafe"><div><sub>@tomochacafe</sub></div></a><a href="../usecases/zh-CN/1439.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1465"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/674304f22fa35d.gif" alt="№ 1465" width="100%">][mv-preview]
+
+<div>
+
+[<b>树林里 · 追逐 · 16 秒</b>][mv-title]
+
+</div><a href="https://x.com/Scratcherrrr"><div><sub>@Scratcherrrr</sub></div></a><a href="../usecases/zh-CN/1465.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1503"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5c5395e7795029.gif" alt="№ 1503" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作现场 · 说话节奏 · 60 秒</b>][mv-title]
+
+</div><a href="https://x.com/VinnyWarDawg_70"><div><sub>@VinnyWarDawg_70</sub></div></a><a href="../usecases/zh-CN/1503.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1514"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8f6307bb252ab9.gif" alt="№ 1514" width="100%">][mv-preview]
+
+<div>
+
+[<b>街头一幕 · 角度变化 · 6 秒</b>][mv-title]
+
+</div><a href="https://x.com/mpumzi_rozani"><div><sub>@mpumzi_rozani</sub></div></a><a href="../usecases/zh-CN/1514.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1524"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/31b899a450c82e.gif" alt="№ 1524" width="100%">][mv-preview]
+
+<div>
+
+[<b>美食特写 · 镜头衔接 · 15.9 秒</b>][mv-title]
+
+</div><a href="https://x.com/murodovsultan"><div><sub>@murodovsultan</sub></div></a><a href="../usecases/zh-CN/1524.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1528"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/008274dad542a7.gif" alt="№ 1528" width="100%">][mv-preview]
+
+<div>
+
+[<b>孩子出镜 · 说话节奏</b>][mv-title]
+
+</div><a href="https://x.com/enesozcanileai"><div><sub>@enesozcanileai</sub></div></a><a href="../usecases/zh-CN/1528.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1560"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6837b049ecfcad.gif" alt="№ 1560" width="100%">][mv-preview]
+
+<div>
+
+[<b>城市风光 · 空中飞行 · 30.6 秒</b>][mv-title]
+
+</div><a href="https://x.com/keita_work_ai"><div><sub>@keita_work_ai</sub></div></a><a href="../usecases/zh-CN/1560.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1572"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cceb732274a0f3.gif" alt="№ 1572" width="100%">][mv-preview]
+
+<div>
+
+[<b>餐桌旁 · 双人同框 · 57.1 秒</b>][mv-title]
+
+</div><a href="https://x.com/TheEdgerPoe"><div><sub>@TheEdgerPoe</sub></div></a><a href="../usecases/zh-CN/1572.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1586"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1040668a9205b4.gif" alt="№ 1586" width="100%">][mv-preview]
+
+<div>
+
+[<b>节日礼物 · 打开的瞬间 · 42.4 秒</b>][mv-title]
+
+</div><a href="https://x.com/BridgebyWekoya"><div><sub>@BridgebyWekoya</sub></div></a><a href="../usecases/zh-CN/1586.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1592"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/02af78d79c07ca.gif" alt="№ 1592" width="100%">][mv-preview]
+
+<div>
+
+[<b>厨房里 · 烹饪过程 · 30 秒 · @yuka1027_vrc</b>][mv-title]
+
+</div><a href="https://x.com/yuka1027_vrc"><div><sub>@yuka1027_vrc</sub></div></a><a href="../usecases/zh-CN/1592.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1601"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ee31ab6391d279.gif" alt="№ 1601" width="100%">][mv-preview]
+
+<div>
+
+[<b>铁路场景 · 双人同框</b>][mv-title]
+
+</div><a href="https://x.com/ImagineArt_X"><div><sub>@ImagineArt_X</sub></div></a><a href="../usecases/zh-CN/1601.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1625"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fe44ff798cc1c7.gif" alt="№ 1625" width="100%">][mv-preview]
+
+<div>
+
+[<b>水面 · 下落动作</b>][mv-title]
+
+</div><a href="https://x.com/MaxVOAO"><div><sub>@MaxVOAO</sub></div></a><a href="../usecases/zh-CN/1625.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1627"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/adea497f62dd1e.gif" alt="№ 1627" width="100%">][mv-preview]
+
+<div>
+
+[<b>街头一幕 · 逐步加速</b>][mv-title]
+
+</div><a href="https://x.com/ekoyum01"><div><sub>@ekoyum01</sub></div></a><a href="../usecases/zh-CN/1627.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1663"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e84fe24dd978d7.gif" alt="№ 1663" width="100%">][mv-preview]
+
+<div>
+
+[<b>狗狗出镜 · 细微动作</b>][mv-title]
+
+</div><a href="https://x.com/MigooAI"><div><sub>@MigooAI</sub></div></a><a href="../usecases/zh-CN/1663.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1686"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b0b0432c536105.gif" alt="№ 1686" width="100%">][mv-preview]
+
+<div>
+
+[<b>怪物现身 · 接触瞬间</b>][mv-title]
+
+</div><a href="https://x.com/jamboochuuu999"><div><sub>@jamboochuuu999</sub></div></a><a href="../usecases/zh-CN/1686.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1770"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c18648ec4e10ca.gif" alt="№ 1770" width="100%">][mv-preview]
+
+<div>
+
+[<b>猫咪出镜 · 双人同框 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/zh-CN/1770.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1793"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/76d5ed458d1bf0.gif" alt="№ 1793" width="100%">][mv-preview]
+
+<div>
+
+[<b>餐桌旁 · 双人同框 · 30 秒 · @marco_a_b_c</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/zh-CN/1793.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1807"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bd9ccb2c9cc98e.gif" alt="№ 1807" width="100%">][mv-preview]
+
+<div>
+
+[<b>狗狗出镜 · 首次亮相 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/DtheW1995"><div><sub>@DtheW1995</sub></div></a><a href="../usecases/zh-CN/1807.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1846"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f3fbd30549c22f.gif" alt="№ 1846" width="100%">][mv-preview]
+
+<div>
+
+[<b>室内一幕 · 双人同框 · 30 秒 · @ventu&#8203;retwi&#8203;ns</b>][mv-title]
+
+</div><a href="https://x.com/venturetwins"><div><sub>@venturetwins</sub></div></a><a href="../usecases/zh-CN/1846.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1852"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4e17057cc1eeff.gif" alt="№ 1852" width="100%">][mv-preview]
+
+<div>
+
+[<b>比赛日 · 逐步加速</b>][mv-title]
+
+</div><a href="https://x.com/kabupoyo2023"><div><sub>@kabupoyo2023</sub></div></a><a href="../usecases/zh-CN/1852.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1876"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4d5afdf650f65b.gif" alt="№ 1876" width="100%">][mv-preview]
+
+<div>
+
+[<b>室内一幕 · 双人同框 · 30 秒 · @Alarel2026</b>][mv-title]
+
+</div><a href="https://x.com/Alarel2026"><div><sub>@Alarel2026</sub></div></a><a href="../usecases/zh-CN/1876.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1885"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/72df40e226b2a0.gif" alt="№ 1885" width="100%">][mv-preview]
+
+<div>
+
+[<b>餐桌旁 · 说话节奏 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/zh-CN/1885.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1893"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1b315c2f1ad4c1.gif" alt="№ 1893" width="100%">][mv-preview]
+
+<div>
+
+[<b>运动练习 · 起跳与落地</b>][mv-title]
+
+</div><a href="https://x.com/janmexico"><div><sub>@janmexico</sub></div></a><a href="../usecases/zh-CN/1893.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1902"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/59560cb8b272fe.gif" alt="№ 1902" width="100%">][mv-preview]
+
+<div>
+
+[<b>猫咪出镜 · 分步演示</b>][mv-title]
+
+</div><a href="https://x.com/zxoyan"><div><sub>@zxoyan</sub></div></a><a href="../usecases/zh-CN/1902.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1903"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e6d172941ee1ee.gif" alt="№ 1903" width="100%">][mv-preview]
+
+<div>
+
+[<b>手机画面 · 说话节奏 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/zh-CN/1903.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1917"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bc2f745d29a1d3.gif" alt="№ 1917" width="100%">][mv-preview]
+
+<div>
+
+[<b>手机画面 · 镜头衔接 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/zh-CN/1917.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1932"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/64e3eb3042cbfa.gif" alt="№ 1932" width="100%">][mv-preview]
+
+<div>
+
+[<b>穿搭 · 舞步 · 15.6 秒</b>][mv-title]
+
+</div><a href="https://x.com/aiartchallenge"><div><sub>@aiartchallenge</sub></div></a><a href="../usecases/zh-CN/1932.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1965"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0110843f0de013.gif" alt="№ 1965" width="100%">][mv-preview]
+
+<div>
+
+[<b>车内 · 首次亮相</b>][mv-title]
+
+</div><a href="https://x.com/Feo_ozz"><div><sub>@Feo_ozz</sub></div></a><a href="../usecases/zh-CN/1965.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1974"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/435a89ad1a25db.gif" alt="№ 1974" width="100%">][mv-preview]
+
+<div>
+
+[<b>比赛日 · 追逐 · 10 秒 · @botcy&#8203;an_beika&#8203;bu</b>][mv-title]
+
+</div><a href="https://x.com/botcyan_beikabu"><div><sub>@botcyan_beikabu</sub></div></a><a href="../usecases/zh-CN/1974.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1982"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/443b7c92710447.gif" alt="№ 1982" width="100%">][mv-preview]
+
+<div>
+
+[<b>街头一幕 · 群像场景</b>][mv-title]
+
+</div><a href="https://x.com/minmin_4410"><div><sub>@minmin_4410</sub></div></a><a href="../usecases/zh-CN/1982.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1986"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/02060637d5be6a.gif" alt="№ 1986" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作现场 · 说话节奏 · 25 秒</b>][mv-title]
+
+</div><a href="https://x.com/KITAcore1203"><div><sub>@KITAcore1203</sub></div></a><a href="../usecases/zh-CN/1986.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1987"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d387059cbba7a2.gif" alt="№ 1987" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作现场 · 分步演示 · 25 秒</b>][mv-title]
+
+</div><a href="https://x.com/KITAcore1203"><div><sub>@KITAcore1203</sub></div></a><a href="../usecases/zh-CN/1987.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2004"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d2b177e00b95d6.gif" alt="№ 2004" width="100%">][mv-preview]
+
+<div>
+
+[<b>冬日景色 · 起跳与落地 · 10 秒</b>][mv-title]
+
+</div><a href="https://x.com/PHizxi14heynSG2"><div><sub>@PHizxi14heynSG2</sub></div></a><a href="../usecases/zh-CN/2004.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2013"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/63a1c080507967.gif" alt="№ 2013" width="100%">][mv-preview]
+
+<div>
+
+[<b>街头一幕 · 步伐 · 30 秒 · @osu7u</b>][mv-title]
+
+</div><a href="https://x.com/osu7u"><div><sub>@osu7u</sub></div></a><a href="../usecases/zh-CN/2013.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2016"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600c70917df645.gif" alt="№ 2016" width="100%">][mv-preview]
+
+<div>
+
+[<b>玩偶 · 首次亮相 · 12 秒</b>][mv-title]
+
+</div><a href="https://x.com/kodama_aiojisan"><div><sub>@kodama_aiojisan</sub></div></a><a href="../usecases/zh-CN/2016.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2017"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7f42d47a25e8fd.gif" alt="№ 2017" width="100%">][mv-preview]
+
+<div>
+
+[<b>猫咪出镜 · 起跳与落地</b>][mv-title]
+
+</div><a href="https://x.com/snobuyjp"><div><sub>@snobuyjp</sub></div></a><a href="../usecases/zh-CN/2017.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2019"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bfc645fcd8a84f.gif" alt="№ 2019" width="100%">][mv-preview]
+
+<div>
+
+[<b>猫咪出镜 · 舞步 · 5 秒</b>][mv-title]
+
+</div><a href="https://x.com/osamuts"><div><sub>@osamuts</sub></div></a><a href="../usecases/zh-CN/2019.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2032"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1569a0669e508e.gif" alt="№ 2032" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 烹饪过程 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/miho_07"><div><sub>@miho_07</sub></div></a><a href="../usecases/zh-CN/2032.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2033"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0ba2e4be1a5bcf.gif" alt="№ 2033" width="100%">][mv-preview]
+
+<div>
+
+[<b>城市风光 · 视角移动 · 45 秒</b>][mv-title]
+
+</div><a href="https://x.com/ol_ive99"><div><sub>@ol_ive99</sub></div></a><a href="../usecases/zh-CN/2033.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2034"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f56e5538988ec3.gif" alt="№ 2034" width="100%">][mv-preview]
+
+<div>
+
+[<b>节日礼物 · 舞步 · 20 秒</b>][mv-title]
+
+</div><a href="https://x.com/takamasa045"><div><sub>@takamasa045</sub></div></a><a href="../usecases/zh-CN/2034.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2042"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f1350a8528c5c3.gif" alt="№ 2042" width="100%">][mv-preview]
+
+<div>
+
+[<b>校园生活 · 攻防节奏</b>][mv-title]
+
+</div><a href="https://x.com/PadawanLATE"><div><sub>@PadawanLATE</sub></div></a><a href="../usecases/zh-CN/2042.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2043"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1e8f1b5b57a246.gif" alt="№ 2043" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 舞步 · 15 秒 · @TomoS&#8203;low</b>][mv-title]
+
+</div><a href="https://x.com/TomoSlow"><div><sub>@TomoSlow</sub></div></a><a href="../usecases/zh-CN/2043.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2046"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2524204abe3b3f.gif" alt="№ 2046" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 细微动作 · 15 秒</b>][mv-title]
+
+</div><a href="https://x.com/TomoSlow"><div><sub>@TomoSlow</sub></div></a><a href="../usecases/zh-CN/2046.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2047"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4b2057a4c508b4.gif" alt="№ 2047" width="100%">][mv-preview]
+
+<div>
+
+[<b>手中的饮料 · 首次亮相 · 10 秒 · @Nekoz&#8203;eBGM</b>][mv-title]
+
+</div><a href="https://x.com/NekozeBGM"><div><sub>@NekozeBGM</sub></div></a><a href="../usecases/zh-CN/2047.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2048"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bce5076ffe81ce.gif" alt="№ 2048" width="100%">][mv-preview]
+
+<div>
+
+[<b>书页之间 · 首次亮相 · 10 秒</b>][mv-title]
+
+</div><a href="https://x.com/___mochi_mlife"><div><sub>@___mochi_mlife</sub></div></a><a href="../usecases/zh-CN/2048.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2055"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1046cc8da9abc5.gif" alt="№ 2055" width="100%">][mv-preview]
+
+<div>
+
+[<b>花园里 · 起跳与落地</b>][mv-title]
+
+</div><a href="https://x.com/Future_ASI"><div><sub>@Future_ASI</sub></div></a><a href="../usecases/zh-CN/2055.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2056"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4ad91797e49d69.gif" alt="№ 2056" width="100%">][mv-preview]
+
+<div>
+
+[<b>旅途中 · 步伐</b>][mv-title]
+
+</div><a href="https://x.com/AoQh5UbO2oUiRJZ"><div><sub>@AoQh5UbO2oUiRJZ</sub></div></a><a href="../usecases/zh-CN/2056.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2063"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fee08b76bfd59a.gif" alt="№ 2063" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 细微动作 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/suzuiro"><div><sub>@suzuiro</sub></div></a><a href="../usecases/zh-CN/2063.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2074"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1f99e32689259b.gif" alt="№ 2074" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 角度变化 · 8 秒</b>][mv-title]
+
+</div><a href="https://x.com/zangyo_arai"><div><sub>@zangyo_arai</sub></div></a><a href="../usecases/zh-CN/2074.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2076"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/709bb9848cb030.gif" alt="№ 2076" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 下落动作</b>][mv-title]
+
+</div><a href="https://x.com/komorikko"><div><sub>@komorikko</sub></div></a><a href="../usecases/zh-CN/2076.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2083"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ea263c2670d335.gif" alt="№ 2083" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 步伐 · 30.1 秒</b>][mv-title]
+
+</div><a href="https://x.com/mel_ne"><div><sub>@mel_ne</sub></div></a><a href="../usecases/zh-CN/2083.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2084"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f287c02e0a983e.gif" alt="№ 2084" width="100%">][mv-preview]
+
+<div>
+
+[<b>旅途中 · 步伐 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/miho_07"><div><sub>@miho_07</sub></div></a><a href="../usecases/zh-CN/2084.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2088"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e16c3c402f7b3c.gif" alt="№ 2088" width="100%">][mv-preview]
+
+<div>
+
+[<b>手中的饮料 · 分步演示 · 10 秒</b>][mv-title]
+
+</div><a href="https://x.com/myukun_hime"><div><sub>@myukun_hime</sub></div></a><a href="../usecases/zh-CN/2088.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2089"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97872011088e44.gif" alt="№ 2089" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 眼眶含泪 · 10 秒</b>][mv-title]
+
+</div><a href="https://x.com/___mochi_mlife"><div><sub>@___mochi_mlife</sub></div></a><a href="../usecases/zh-CN/2089.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2092"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/79d3fd55f349e5.gif" alt="№ 2092" width="100%">][mv-preview]
+
+<div>
+
+[<b>床边一幕 · 细微动作</b>][mv-title]
+
+</div><a href="https://x.com/NekozeBGM"><div><sub>@NekozeBGM</sub></div></a><a href="../usecases/zh-CN/2092.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2095"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2236206e0ebf7e.gif" alt="№ 2095" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 镜头衔接 · 36 秒</b>][mv-title]
+
+</div><a href="https://x.com/Tuina_chan_PJ"><div><sub>@Tuina_chan_PJ</sub></div></a><a href="../usecases/zh-CN/2095.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2096"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4101ab8b1578c7.gif" alt="№ 2096" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作现场 · 分步演示 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/malulani0429"><div><sub>@malulani0429</sub></div></a><a href="../usecases/zh-CN/2096.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2097"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6b6475a52cdf1b.gif" alt="№ 2097" width="100%">][mv-preview]
+
+<div>
+
+[<b>花园里 · 步伐 · 69.1 秒</b>][mv-title]
+
+</div><a href="https://x.com/image__lab"><div><sub>@image__lab</sub></div></a><a href="../usecases/zh-CN/2097.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2099"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cf267a42873fc0.gif" alt="№ 2099" width="100%">][mv-preview]
+
+<div>
+
+[<b>运动练习 · 不断增加的&#8203;角色</b>][mv-title]
+
+</div><a href="https://x.com/FutureAlpha_HQ"><div><sub>@FutureAlpha_HQ</sub></div></a><a href="../usecases/zh-CN/2099.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2101"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ee05d3dcc58e78.gif" alt="№ 2101" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 眼眶含泪 · 51.6 秒</b>][mv-title]
+
+</div><a href="https://x.com/mimitabulab"><div><sub>@mimitabulab</sub></div></a><a href="../usecases/zh-CN/2101.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2102"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/341dd8132caeaa.gif" alt="№ 2102" width="100%">][mv-preview]
+
+<div>
+
+[<b>花园里 · 群像场景</b>][mv-title]
+
+</div><a href="https://x.com/soraaikaihatsu"><div><sub>@soraaikaihatsu</sub></div></a><a href="../usecases/zh-CN/2102.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2103"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/902458d215c326.gif" alt="№ 2103" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 分步演示 · 12 秒</b>][mv-title]
+
+</div><a href="https://x.com/___mochi_mlife"><div><sub>@___mochi_mlife</sub></div></a><a href="../usecases/zh-CN/2103.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2104"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b83e772ad67d98.gif" alt="№ 2104" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉祥物 · 步伐 · 25 秒</b>][mv-title]
+
+</div><a href="https://x.com/alpaca_mofu"><div><sub>@alpaca_mofu</sub></div></a><a href="../usecases/zh-CN/2104.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2110"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3098763dd9a72e.gif" alt="№ 2110" width="100%">][mv-preview]
+
+<div>
+
+[<b>美食特写 · 第一口</b>][mv-title]
+
+</div><a href="https://x.com/boke_ai"><div><sub>@boke_ai</sub></div></a><a href="../usecases/zh-CN/2110.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-2115"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/00b6a87d9df7be.gif" alt="№ 2115" width="100%">][mv-preview]
+
+<div>
+
+[<b>向观众挥手&#8203;的吉祥物</b>][mv-title]
+
+</div><a href="https://x.com/paku_paku_u"><div><sub>@paku_paku_u</sub></div></a><a href="../usecases/zh-CN/2115.md">详情</a>
 
 </td></tr>
 </table>

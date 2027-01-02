@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · **es** · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (72)](browse-es.md#comparisons) · [Instrucciones de generación completas (101)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (125)](browse-es.md#comparisons) · [Instrucciones de generación completas (179)](browse-es.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -361,6 +361,161 @@
 [<b>Mural&#8203;las del casti&#8203;llo · En vuelo</b>][mv-title]
 
 </div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/es/1297.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1328"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f20e7cb5604956.gif" alt="№ 1328" width="100%">][mv-preview]
+
+<div>
+
+[<b>En el bosque · Perse&#8203;cució&#8203;n · 20 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/trathpai"><div><sub>@trathpai</sub></div></a><a href="../usecases/es/1328.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1367"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/75a1b13dbc7df9.gif" alt="№ 1367" width="100%">][mv-preview]
+
+<div>
+
+[<b>Recin&#8203;to del palac&#8203;io · En vuelo</b>][mv-title]
+
+</div><a href="https://x.com/johnson428"><div><sub>@johnson428</sub></div></a><a href="../usecases/es/1367.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1521"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8937bbed411442.gif" alt="№ 1521" width="100%">][mv-preview]
+
+<div>
+
+[<b>Iron Dust en el desie&#8203;rto</b>][mv-title]
+
+</div><a href="https://x.com/diecorpo"><div><sub>@diecorpo</sub></div></a><a href="../usecases/es/1521.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1535"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fb9bd70887e60c.gif" alt="№ 1535" width="100%">][mv-preview]
+
+<div>
+
+[<b>Mar abier&#8203;to · Punto de vista móvil</b>][mv-title]
+
+</div><a href="https://x.com/DanielAtik"><div><sub>@DanielAtik</sub></div></a><a href="../usecases/es/1535.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1571"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/03a921b7b3a157.gif" alt="№ 1571" width="100%">][mv-preview]
+
+<div>
+
+[<b>En la mesa · Punto de vista móvil · 8 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/Tungskenichi"><div><sub>@Tungskenichi</sub></div></a><a href="../usecases/es/1571.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1575"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/26d6ef117f0d3c.gif" alt="№ 1575" width="100%">][mv-preview]
+
+<div>
+
+[<b>En el espac&#8203;io · Punto de vista móvil</b>][mv-title]
+
+</div><a href="https://x.com/count3to1interr"><div><sub>@count3to1interr</sub></div></a><a href="../usecases/es/1575.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1577"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/45d8b86cc2271e.gif" alt="№ 1577" width="100%">][mv-preview]
+
+<div>
+
+[<b>En el bosque · Cambi&#8203;os de plano · 10 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/quietpartsx"><div><sub>@quietpartsx</sub></div></a><a href="../usecases/es/1577.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1589"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8468d5325e850b.gif" alt="№ 1589" width="100%">][mv-preview]
+
+<div>
+
+[<b>Paisa&#8203;je urbano · Cambi&#8203;os de plano · 71.4 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/AlFaris_ai"><div><sub>@AlFaris_ai</sub></div></a><a href="../usecases/es/1589.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1716"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3e253472964268.gif" alt="№ 1716" width="100%">][mv-preview]
+
+<div>
+
+[<b>Mar abier&#8203;to · Punto de vista móvil · 10 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/quietpartsx"><div><sub>@quietpartsx</sub></div></a><a href="../usecases/es/1716.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1787"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3bdef72db1bc3f.gif" alt="№ 1787" width="100%">][mv-preview]
+
+<div>
+
+[<b>Escena ferro&#8203;viari&#8203;a · Punto de vista móvil · 12 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/SzymonRybus"><div><sub>@SzymonRybus</sub></div></a><a href="../usecases/es/1787.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1844"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/27f51787e4b578.gif" alt="№ 1844" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sobre el agua · Salto y caída · 5 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/video_router"><div><sub>@video_router</sub></div></a><a href="../usecases/es/1844.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1906"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/decd69854814f3.gif" alt="№ 1906" width="100%">][mv-preview]
+
+<div>
+
+[<b>En el bosque · Ritmo de la pelea · 244.2 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/the_photino"><div><sub>@the_photino</sub></div></a><a href="../usecases/es/1906.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1959"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/aa3386a7f128d6.gif" alt="№ 1959" width="100%">][mv-preview]
+
+<div>
+
+[<b>Vista de monta&#8203;ña · En vuelo · 28.7 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/dgenvisual"><div><sub>@dgenvisual</sub></div></a><a href="../usecases/es/1959.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1977"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b837fddca01938.gif" alt="№ 1977" width="100%">][mv-preview]
+
+<div>
+
+[<b>Junto al mar · Dos en cuadro</b>][mv-title]
+
+</div><a href="https://x.com/ryanjsimpson"><div><sub>@ryanjsimpson</sub></div></a><a href="../usecases/es/1977.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2057"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/43a5062c2cefbe.gif" alt="№ 2057" width="100%">][mv-preview]
+
+<div>
+
+[<b>En bici entre cerez&#8203;os</b>][mv-title]
+
+</div><a href="https://x.com/Shinichi_NEB"><div><sub>@Shinichi_NEB</sub></div></a><a href="../usecases/es/2057.md">Detalles</a>
 
 </td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>

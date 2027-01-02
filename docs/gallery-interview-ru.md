@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · [ja](gallery-interview-ja.md) · [ko](gallery-interview-ko.md) · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · [zh-CN](gallery-interview-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (72)](browse-ru.md#comparisons) · [Полные промпты (101)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (125)](browse-ru.md#comparisons) · [Полные промпты (179)](browse-ru.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -217,7 +217,79 @@
 
 </div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/ru/914.md">Детали</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-1532"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93e827e947f1a3.gif" alt="№ 1532" width="100%">][mv-preview]
+
+<div>
+
+[<b>Уличн&#8203;ая сцена · У микро&#8203;фона · 61.8 с</b>][mv-title]
+
+</div><a href="https://x.com/Aykutuces"><div><sub>@Aykutuces</sub></div></a><a href="../usecases/ru/1532.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1669"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b711fff89b5a.gif" alt="№ 1669" width="100%">][mv-preview]
+
+<div>
+
+[<b>Наряд · Репли&#8203;ки</b>][mv-title]
+
+</div><a href="https://x.com/LukeAspley"><div><sub>@LukeAspley</sub></div></a><a href="../usecases/ru/1669.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1671"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/57fa51e1631531.gif" alt="№ 1671" width="100%">][mv-preview]
+
+<div>
+
+[<b>Лицо в кадре · Репли&#8203;ки · 53.7 с</b>][mv-title]
+
+</div><a href="https://x.com/asmaldigital"><div><sub>@asmaldigital</sub></div></a><a href="../usecases/ru/1671.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1706"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b002bed325467a.gif" alt="№ 1706" width="100%">][mv-preview]
+
+<div>
+
+[<b>Уличн&#8203;ая сцена · У микро&#8203;фона · 20 с</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/ru/1706.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1905"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a4f26020424418.gif" alt="№ 1905" width="100%">][mv-preview]
+
+<div>
+
+[<b>На сцене · Репли&#8203;ки</b>][mv-title]
+
+</div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/ru/1905.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1955"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b5b342e1494e37.gif" alt="№ 1955" width="100%">][mv-preview]
+
+<div>
+
+[<b>На работе · Репли&#8203;ки · 30.8 с</b>][mv-title]
+
+</div><a href="https://x.com/FalconG_J"><div><sub>@FalconG_J</sub></div></a><a href="../usecases/ru/1955.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1969"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/633f5c5675229c.gif" alt="№ 1969" width="100%">][mv-preview]
+
+<div>
+
+[<b>Предс&#8203;казат&#8203;ель говор&#8203;ит на диале&#8203;кте Кансай</b>][mv-title]
+
+</div><a href="https://x.com/osu7u"><div><sub>@osu7u</sub></div></a><a href="../usecases/ru/1969.md">Детали</a>
+
+</td></tr>
 </table>
 
 [← 🎵 Музыкальные клипы](gallery-music-ru.md) · [К галерее](../README_ru.md#menu) · [📚 Обучающие и научно-популярные видео →](gallery-tutorial-ru.md)

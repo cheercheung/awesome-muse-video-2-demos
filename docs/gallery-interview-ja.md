@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · **ja** · [ko](gallery-interview-ko.md) · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (72)](browse-ja.md#comparisons) · [プロンプト全文 (101)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (125)](browse-ja.md#comparisons) · [プロンプト全文 (179)](browse-ja.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -217,7 +217,79 @@
 
 </div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/ja/914.md">詳細</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-1532"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93e827e947f1a3.gif" alt="№ 1532" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · マイクの前で · 61.8秒</b>][mv-title]
+
+</div><a href="https://x.com/Aykutuces"><div><sub>@Aykutuces</sub></div></a><a href="../usecases/ja/1532.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1669"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b711fff89b5a.gif" alt="№ 1669" width="100%">][mv-preview]
+
+<div>
+
+[<b>衣装 · セリフの間</b>][mv-title]
+
+</div><a href="https://x.com/LukeAspley"><div><sub>@LukeAspley</sub></div></a><a href="../usecases/ja/1669.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1671"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/57fa51e1631531.gif" alt="№ 1671" width="100%">][mv-preview]
+
+<div>
+
+[<b>顔のアップ · セリフの間 · 53.7秒</b>][mv-title]
+
+</div><a href="https://x.com/asmaldigital"><div><sub>@asmaldigital</sub></div></a><a href="../usecases/ja/1671.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1706"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b002bed325467a.gif" alt="№ 1706" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · マイクの前で · 20秒</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/ja/1706.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1905"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a4f26020424418.gif" alt="№ 1905" width="100%">][mv-preview]
+
+<div>
+
+[<b>ステージ · セリフの間</b>][mv-title]
+
+</div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/ja/1905.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1955"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b5b342e1494e37.gif" alt="№ 1955" width="100%">][mv-preview]
+
+<div>
+
+[<b>仕事場 · セリフの間 · 30.8秒</b>][mv-title]
+
+</div><a href="https://x.com/FalconG_J"><div><sub>@FalconG_J</sub></div></a><a href="../usecases/ja/1955.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1969"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/633f5c5675229c.gif" alt="№ 1969" width="100%">][mv-preview]
+
+<div>
+
+[<b>関西弁で語&#8203;る霊能者</b>][mv-title]
+
+</div><a href="https://x.com/osu7u"><div><sub>@osu7u</sub></div></a><a href="../usecases/ja/1969.md">詳細</a>
+
+</td></tr>
 </table>
 
 [← 🎵 ミュージックビデオ](gallery-music-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [📚 チュートリアル・解説 →](gallery-tutorial-ja.md)

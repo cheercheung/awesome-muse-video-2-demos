@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · **ko** · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · [ru](gallery-social-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (72)](browse-ko.md#comparisons) · [프롬프트 전문 (101)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (125)](browse-ko.md#comparisons) · [프롬프트 전문 (179)](browse-ko.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1838,6 +1838,719 @@
 [<b>국수 한 그릇 · 비행 장면</b>][mv-title]
 
 </div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/ko/1289.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1331"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c097988b8f652a.gif" alt="№ 1331" width="100%">][mv-preview]
+
+<div>
+
+[<b>강아지 등장 · 첫 등장</b>][mv-title]
+
+</div><a href="https://x.com/MidnightOrbittt"><div><sub>@MidnightOrbittt</sub></div></a><a href="../usecases/ko/1331.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1343"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fdd284ca7e1f64.gif" alt="№ 1343" width="100%">][mv-preview]
+
+<div>
+
+[<b>물 위에서 · 도약과 착지</b>][mv-title]
+
+</div><a href="https://x.com/taa0802"><div><sub>@taa0802</sub></div></a><a href="../usecases/ko/1343.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1369"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5a6a80e2f95ef2.gif" alt="№ 1369" width="100%">][mv-preview]
+
+<div>
+
+[<b>고양이 장면 · 단체 장면</b>][mv-title]
+
+</div><a href="https://x.com/donttrusthelens"><div><sub>@donttrusthelens</sub></div></a><a href="../usecases/ko/1369.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1422"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f821a211d6462f.gif" alt="№ 1422" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 대사와 호흡</b>][mv-title]
+
+</div><a href="https://x.com/phonezxc"><div><sub>@phonezxc</sub></div></a><a href="../usecases/ko/1422.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1439"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/30d3c460d4a68a.gif" alt="№ 1439" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 작은 몸짓 · 12.2초</b>][mv-title]
+
+</div><a href="https://x.com/tomochacafe"><div><sub>@tomochacafe</sub></div></a><a href="../usecases/ko/1439.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1465"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/674304f22fa35d.gif" alt="№ 1465" width="100%">][mv-preview]
+
+<div>
+
+[<b>숲속 · 추격전 · 16초</b>][mv-title]
+
+</div><a href="https://x.com/Scratcherrrr"><div><sub>@Scratcherrrr</sub></div></a><a href="../usecases/ko/1465.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1503"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5c5395e7795029.gif" alt="№ 1503" width="100%">][mv-preview]
+
+<div>
+
+[<b>일터에서 · 대사와 호흡 · 60초</b>][mv-title]
+
+</div><a href="https://x.com/VinnyWarDawg_70"><div><sub>@VinnyWarDawg_70</sub></div></a><a href="../usecases/ko/1503.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1514"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8f6307bb252ab9.gif" alt="№ 1514" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 각도 변화 · 6초</b>][mv-title]
+
+</div><a href="https://x.com/mpumzi_rozani"><div><sub>@mpumzi_rozani</sub></div></a><a href="../usecases/ko/1514.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1524"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/31b899a450c82e.gif" alt="№ 1524" width="100%">][mv-preview]
+
+<div>
+
+[<b>음식 클로즈업 · 장면 전환 · 15.9초</b>][mv-title]
+
+</div><a href="https://x.com/murodovsultan"><div><sub>@murodovsultan</sub></div></a><a href="../usecases/ko/1524.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1528"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/008274dad542a7.gif" alt="№ 1528" width="100%">][mv-preview]
+
+<div>
+
+[<b>아이들 · 대사와 호흡</b>][mv-title]
+
+</div><a href="https://x.com/enesozcanileai"><div><sub>@enesozcanileai</sub></div></a><a href="../usecases/ko/1528.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1560"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6837b049ecfcad.gif" alt="№ 1560" width="100%">][mv-preview]
+
+<div>
+
+[<b>도시 풍경 · 비행 장면 · 30.6초</b>][mv-title]
+
+</div><a href="https://x.com/keita_work_ai"><div><sub>@keita_work_ai</sub></div></a><a href="../usecases/ko/1560.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1572"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cceb732274a0f3.gif" alt="№ 1572" width="100%">][mv-preview]
+
+<div>
+
+[<b>식탁에서 · 한 화면에 둘 · 57.1초</b>][mv-title]
+
+</div><a href="https://x.com/TheEdgerPoe"><div><sub>@TheEdgerPoe</sub></div></a><a href="../usecases/ko/1572.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1586"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1040668a9205b4.gif" alt="№ 1586" width="100%">][mv-preview]
+
+<div>
+
+[<b>선물 · 열리는 순간 · 42.4초</b>][mv-title]
+
+</div><a href="https://x.com/BridgebyWekoya"><div><sub>@BridgebyWekoya</sub></div></a><a href="../usecases/ko/1586.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1592"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/02af78d79c07ca.gif" alt="№ 1592" width="100%">][mv-preview]
+
+<div>
+
+[<b>주방에서 · 조리 과정 · 30초 · @yuka1027_vrc</b>][mv-title]
+
+</div><a href="https://x.com/yuka1027_vrc"><div><sub>@yuka1027_vrc</sub></div></a><a href="../usecases/ko/1592.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1601"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ee31ab6391d279.gif" alt="№ 1601" width="100%">][mv-preview]
+
+<div>
+
+[<b>철도 풍경 · 한 화면에 둘</b>][mv-title]
+
+</div><a href="https://x.com/ImagineArt_X"><div><sub>@ImagineArt_X</sub></div></a><a href="../usecases/ko/1601.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1625"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fe44ff798cc1c7.gif" alt="№ 1625" width="100%">][mv-preview]
+
+<div>
+
+[<b>수면 · 낙하 동작</b>][mv-title]
+
+</div><a href="https://x.com/MaxVOAO"><div><sub>@MaxVOAO</sub></div></a><a href="../usecases/ko/1625.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1627"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/adea497f62dd1e.gif" alt="№ 1627" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 속도 변화</b>][mv-title]
+
+</div><a href="https://x.com/ekoyum01"><div><sub>@ekoyum01</sub></div></a><a href="../usecases/ko/1627.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1663"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e84fe24dd978d7.gif" alt="№ 1663" width="100%">][mv-preview]
+
+<div>
+
+[<b>강아지 등장 · 작은 몸짓</b>][mv-title]
+
+</div><a href="https://x.com/MigooAI"><div><sub>@MigooAI</sub></div></a><a href="../usecases/ko/1663.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1686"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b0b0432c536105.gif" alt="№ 1686" width="100%">][mv-preview]
+
+<div>
+
+[<b>괴물과의 만남 · 닿는 순간</b>][mv-title]
+
+</div><a href="https://x.com/jamboochuuu999"><div><sub>@jamboochuuu999</sub></div></a><a href="../usecases/ko/1686.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1770"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c18648ec4e10ca.gif" alt="№ 1770" width="100%">][mv-preview]
+
+<div>
+
+[<b>고양이 장면 · 한 화면에 둘 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/ko/1770.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1793"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/76d5ed458d1bf0.gif" alt="№ 1793" width="100%">][mv-preview]
+
+<div>
+
+[<b>식탁에서 · 한 화면에 둘 · 30초 · @marco_a_b_c</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/ko/1793.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1807"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bd9ccb2c9cc98e.gif" alt="№ 1807" width="100%">][mv-preview]
+
+<div>
+
+[<b>강아지 등장 · 첫 등장 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/DtheW1995"><div><sub>@DtheW1995</sub></div></a><a href="../usecases/ko/1807.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1846"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f3fbd30549c22f.gif" alt="№ 1846" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 한 화면에 둘 · 30초 · @ventu&#8203;retwi&#8203;ns</b>][mv-title]
+
+</div><a href="https://x.com/venturetwins"><div><sub>@venturetwins</sub></div></a><a href="../usecases/ko/1846.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1852"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4e17057cc1eeff.gif" alt="№ 1852" width="100%">][mv-preview]
+
+<div>
+
+[<b>경기 당일 · 속도 변화</b>][mv-title]
+
+</div><a href="https://x.com/kabupoyo2023"><div><sub>@kabupoyo2023</sub></div></a><a href="../usecases/ko/1852.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1876"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4d5afdf650f65b.gif" alt="№ 1876" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 한 화면에 둘 · 30초 · @Alarel2026</b>][mv-title]
+
+</div><a href="https://x.com/Alarel2026"><div><sub>@Alarel2026</sub></div></a><a href="../usecases/ko/1876.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1885"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/72df40e226b2a0.gif" alt="№ 1885" width="100%">][mv-preview]
+
+<div>
+
+[<b>식탁에서 · 대사와 호흡 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/ko/1885.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1893"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1b315c2f1ad4c1.gif" alt="№ 1893" width="100%">][mv-preview]
+
+<div>
+
+[<b>연습 장면 · 도약과 착지</b>][mv-title]
+
+</div><a href="https://x.com/janmexico"><div><sub>@janmexico</sub></div></a><a href="../usecases/ko/1893.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1902"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/59560cb8b272fe.gif" alt="№ 1902" width="100%">][mv-preview]
+
+<div>
+
+[<b>고양이 장면 · 단계별 시연</b>][mv-title]
+
+</div><a href="https://x.com/zxoyan"><div><sub>@zxoyan</sub></div></a><a href="../usecases/ko/1902.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1903"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e6d172941ee1ee.gif" alt="№ 1903" width="100%">][mv-preview]
+
+<div>
+
+[<b>휴대폰 화면 · 대사와 호흡 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/ko/1903.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1917"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bc2f745d29a1d3.gif" alt="№ 1917" width="100%">][mv-preview]
+
+<div>
+
+[<b>휴대폰 화면 · 장면 전환 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/ko/1917.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1932"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/64e3eb3042cbfa.gif" alt="№ 1932" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 춤 동작 · 15.6초</b>][mv-title]
+
+</div><a href="https://x.com/aiartchallenge"><div><sub>@aiartchallenge</sub></div></a><a href="../usecases/ko/1932.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1965"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0110843f0de013.gif" alt="№ 1965" width="100%">][mv-preview]
+
+<div>
+
+[<b>차 안에서 · 첫 등장</b>][mv-title]
+
+</div><a href="https://x.com/Feo_ozz"><div><sub>@Feo_ozz</sub></div></a><a href="../usecases/ko/1965.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1974"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/435a89ad1a25db.gif" alt="№ 1974" width="100%">][mv-preview]
+
+<div>
+
+[<b>경기 당일 · 추격전 · 10초 · @botcy&#8203;an_beika&#8203;bu</b>][mv-title]
+
+</div><a href="https://x.com/botcyan_beikabu"><div><sub>@botcyan_beikabu</sub></div></a><a href="../usecases/ko/1974.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1982"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/443b7c92710447.gif" alt="№ 1982" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 단체 장면</b>][mv-title]
+
+</div><a href="https://x.com/minmin_4410"><div><sub>@minmin_4410</sub></div></a><a href="../usecases/ko/1982.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1986"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/02060637d5be6a.gif" alt="№ 1986" width="100%">][mv-preview]
+
+<div>
+
+[<b>일터에서 · 대사와 호흡 · 25초</b>][mv-title]
+
+</div><a href="https://x.com/KITAcore1203"><div><sub>@KITAcore1203</sub></div></a><a href="../usecases/ko/1986.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1987"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d387059cbba7a2.gif" alt="№ 1987" width="100%">][mv-preview]
+
+<div>
+
+[<b>일터에서 · 단계별 시연 · 25초</b>][mv-title]
+
+</div><a href="https://x.com/KITAcore1203"><div><sub>@KITAcore1203</sub></div></a><a href="../usecases/ko/1987.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2004"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d2b177e00b95d6.gif" alt="№ 2004" width="100%">][mv-preview]
+
+<div>
+
+[<b>겨울 풍경 · 도약과 착지 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/PHizxi14heynSG2"><div><sub>@PHizxi14heynSG2</sub></div></a><a href="../usecases/ko/2004.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2013"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/63a1c080507967.gif" alt="№ 2013" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 걸음걸이 · 30초 · @osu7u</b>][mv-title]
+
+</div><a href="https://x.com/osu7u"><div><sub>@osu7u</sub></div></a><a href="../usecases/ko/2013.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2016"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/600c70917df645.gif" alt="№ 2016" width="100%">][mv-preview]
+
+<div>
+
+[<b>장난감 · 첫 등장 · 12초</b>][mv-title]
+
+</div><a href="https://x.com/kodama_aiojisan"><div><sub>@kodama_aiojisan</sub></div></a><a href="../usecases/ko/2016.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2017"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7f42d47a25e8fd.gif" alt="№ 2017" width="100%">][mv-preview]
+
+<div>
+
+[<b>고양이 장면 · 도약과 착지</b>][mv-title]
+
+</div><a href="https://x.com/snobuyjp"><div><sub>@snobuyjp</sub></div></a><a href="../usecases/ko/2017.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2019"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bfc645fcd8a84f.gif" alt="№ 2019" width="100%">][mv-preview]
+
+<div>
+
+[<b>고양이 장면 · 춤 동작 · 5초</b>][mv-title]
+
+</div><a href="https://x.com/osamuts"><div><sub>@osamuts</sub></div></a><a href="../usecases/ko/2019.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2032"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1569a0669e508e.gif" alt="№ 2032" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 조리 과정 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/miho_07"><div><sub>@miho_07</sub></div></a><a href="../usecases/ko/2032.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2033"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0ba2e4be1a5bcf.gif" alt="№ 2033" width="100%">][mv-preview]
+
+<div>
+
+[<b>도시 풍경 · 시점 이동 · 45초</b>][mv-title]
+
+</div><a href="https://x.com/ol_ive99"><div><sub>@ol_ive99</sub></div></a><a href="../usecases/ko/2033.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2034"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f56e5538988ec3.gif" alt="№ 2034" width="100%">][mv-preview]
+
+<div>
+
+[<b>선물 · 춤 동작 · 20초</b>][mv-title]
+
+</div><a href="https://x.com/takamasa045"><div><sub>@takamasa045</sub></div></a><a href="../usecases/ko/2034.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2042"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f1350a8528c5c3.gif" alt="№ 2042" width="100%">][mv-preview]
+
+<div>
+
+[<b>학교생활 · 공방의 타이밍</b>][mv-title]
+
+</div><a href="https://x.com/PadawanLATE"><div><sub>@PadawanLATE</sub></div></a><a href="../usecases/ko/2042.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2043"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1e8f1b5b57a246.gif" alt="№ 2043" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 춤 동작 · 15초 · @TomoS&#8203;low</b>][mv-title]
+
+</div><a href="https://x.com/TomoSlow"><div><sub>@TomoSlow</sub></div></a><a href="../usecases/ko/2043.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2046"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2524204abe3b3f.gif" alt="№ 2046" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 작은 몸짓 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/TomoSlow"><div><sub>@TomoSlow</sub></div></a><a href="../usecases/ko/2046.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2047"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4b2057a4c508b4.gif" alt="№ 2047" width="100%">][mv-preview]
+
+<div>
+
+[<b>손에 든 음료 · 첫 등장 · 10초 · @Nekoz&#8203;eBGM</b>][mv-title]
+
+</div><a href="https://x.com/NekozeBGM"><div><sub>@NekozeBGM</sub></div></a><a href="../usecases/ko/2047.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2048"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bce5076ffe81ce.gif" alt="№ 2048" width="100%">][mv-preview]
+
+<div>
+
+[<b>책 속에서 · 첫 등장 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/___mochi_mlife"><div><sub>@___mochi_mlife</sub></div></a><a href="../usecases/ko/2048.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2055"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1046cc8da9abc5.gif" alt="№ 2055" width="100%">][mv-preview]
+
+<div>
+
+[<b>정원에서 · 도약과 착지</b>][mv-title]
+
+</div><a href="https://x.com/Future_ASI"><div><sub>@Future_ASI</sub></div></a><a href="../usecases/ko/2055.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2056"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4ad91797e49d69.gif" alt="№ 2056" width="100%">][mv-preview]
+
+<div>
+
+[<b>여행길 · 걸음걸이</b>][mv-title]
+
+</div><a href="https://x.com/AoQh5UbO2oUiRJZ"><div><sub>@AoQh5UbO2oUiRJZ</sub></div></a><a href="../usecases/ko/2056.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2063"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fee08b76bfd59a.gif" alt="№ 2063" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 작은 몸짓 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/suzuiro"><div><sub>@suzuiro</sub></div></a><a href="../usecases/ko/2063.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2074"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1f99e32689259b.gif" alt="№ 2074" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 각도 변화 · 8초</b>][mv-title]
+
+</div><a href="https://x.com/zangyo_arai"><div><sub>@zangyo_arai</sub></div></a><a href="../usecases/ko/2074.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2076"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/709bb9848cb030.gif" alt="№ 2076" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 낙하 동작</b>][mv-title]
+
+</div><a href="https://x.com/komorikko"><div><sub>@komorikko</sub></div></a><a href="../usecases/ko/2076.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2083"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ea263c2670d335.gif" alt="№ 2083" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 걸음걸이 · 30.1초</b>][mv-title]
+
+</div><a href="https://x.com/mel_ne"><div><sub>@mel_ne</sub></div></a><a href="../usecases/ko/2083.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2084"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f287c02e0a983e.gif" alt="№ 2084" width="100%">][mv-preview]
+
+<div>
+
+[<b>여행길 · 걸음걸이 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/miho_07"><div><sub>@miho_07</sub></div></a><a href="../usecases/ko/2084.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2088"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e16c3c402f7b3c.gif" alt="№ 2088" width="100%">][mv-preview]
+
+<div>
+
+[<b>손에 든 음료 · 단계별 시연 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/myukun_hime"><div><sub>@myukun_hime</sub></div></a><a href="../usecases/ko/2088.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2089"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/97872011088e44.gif" alt="№ 2089" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 울먹이는 표정 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/___mochi_mlife"><div><sub>@___mochi_mlife</sub></div></a><a href="../usecases/ko/2089.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2092"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/79d3fd55f349e5.gif" alt="№ 2092" width="100%">][mv-preview]
+
+<div>
+
+[<b>침대 곁 · 작은 몸짓</b>][mv-title]
+
+</div><a href="https://x.com/NekozeBGM"><div><sub>@NekozeBGM</sub></div></a><a href="../usecases/ko/2092.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2095"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2236206e0ebf7e.gif" alt="№ 2095" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 장면 전환 · 36초</b>][mv-title]
+
+</div><a href="https://x.com/Tuina_chan_PJ"><div><sub>@Tuina_chan_PJ</sub></div></a><a href="../usecases/ko/2095.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2096"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4101ab8b1578c7.gif" alt="№ 2096" width="100%">][mv-preview]
+
+<div>
+
+[<b>일터에서 · 단계별 시연 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/malulani0429"><div><sub>@malulani0429</sub></div></a><a href="../usecases/ko/2096.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2097"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6b6475a52cdf1b.gif" alt="№ 2097" width="100%">][mv-preview]
+
+<div>
+
+[<b>정원에서 · 걸음걸이 · 69.1초</b>][mv-title]
+
+</div><a href="https://x.com/image__lab"><div><sub>@image__lab</sub></div></a><a href="../usecases/ko/2097.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2099"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cf267a42873fc0.gif" alt="№ 2099" width="100%">][mv-preview]
+
+<div>
+
+[<b>연습 장면 · 늘어나는 무리</b>][mv-title]
+
+</div><a href="https://x.com/FutureAlpha_HQ"><div><sub>@FutureAlpha_HQ</sub></div></a><a href="../usecases/ko/2099.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2101"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ee05d3dcc58e78.gif" alt="№ 2101" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 울먹이는 표정 · 51.6초</b>][mv-title]
+
+</div><a href="https://x.com/mimitabulab"><div><sub>@mimitabulab</sub></div></a><a href="../usecases/ko/2101.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2102"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/341dd8132caeaa.gif" alt="№ 2102" width="100%">][mv-preview]
+
+<div>
+
+[<b>정원에서 · 단체 장면</b>][mv-title]
+
+</div><a href="https://x.com/soraaikaihatsu"><div><sub>@soraaikaihatsu</sub></div></a><a href="../usecases/ko/2102.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2103"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/902458d215c326.gif" alt="№ 2103" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 단계별 시연 · 12초</b>][mv-title]
+
+</div><a href="https://x.com/___mochi_mlife"><div><sub>@___mochi_mlife</sub></div></a><a href="../usecases/ko/2103.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2104"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b83e772ad67d98.gif" alt="№ 2104" width="100%">][mv-preview]
+
+<div>
+
+[<b>마스코트 · 걸음걸이 · 25초</b>][mv-title]
+
+</div><a href="https://x.com/alpaca_mofu"><div><sub>@alpaca_mofu</sub></div></a><a href="../usecases/ko/2104.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2110"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3098763dd9a72e.gif" alt="№ 2110" width="100%">][mv-preview]
+
+<div>
+
+[<b>음식 클로즈업 · 첫 입</b>][mv-title]
+
+</div><a href="https://x.com/boke_ai"><div><sub>@boke_ai</sub></div></a><a href="../usecases/ko/2110.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2115"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/00b6a87d9df7be.gif" alt="№ 2115" width="100%">][mv-preview]
+
+<div>
+
+[<b>관객에게 손을 흔드는 마스코트</b>][mv-title]
+
+</div><a href="https://x.com/paku_paku_u"><div><sub>@paku_paku_u</sub></div></a><a href="../usecases/ko/2115.md">상세 보기</a>
 
 </td></tr>
 </table>

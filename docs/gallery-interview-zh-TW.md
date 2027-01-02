@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · [ja](gallery-interview-ja.md) · [ko](gallery-interview-ko.md) · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · **zh-TW** · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (72)](browse-zh-TW.md#comparisons) · [完整提示詞 (101)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (125)](browse-zh-TW.md#comparisons) · [完整提示詞 (179)](browse-zh-TW.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -217,7 +217,79 @@
 
 </div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/zh-TW/914.md">詳情</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-1532"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93e827e947f1a3.gif" alt="№ 1532" width="100%">][mv-preview]
+
+<div>
+
+[<b>街頭一幕 · 麥克風前 · 61.8 秒</b>][mv-title]
+
+</div><a href="https://x.com/Aykutuces"><div><sub>@Aykutuces</sub></div></a><a href="../usecases/zh-TW/1532.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1669"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b711fff89b5a.gif" alt="№ 1669" width="100%">][mv-preview]
+
+<div>
+
+[<b>穿搭 · 說話節奏</b>][mv-title]
+
+</div><a href="https://x.com/LukeAspley"><div><sub>@LukeAspley</sub></div></a><a href="../usecases/zh-TW/1669.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1671"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/57fa51e1631531.gif" alt="№ 1671" width="100%">][mv-preview]
+
+<div>
+
+[<b>臉部特寫 · 說話節奏 · 53.7 秒</b>][mv-title]
+
+</div><a href="https://x.com/asmaldigital"><div><sub>@asmaldigital</sub></div></a><a href="../usecases/zh-TW/1671.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1706"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b002bed325467a.gif" alt="№ 1706" width="100%">][mv-preview]
+
+<div>
+
+[<b>街頭一幕 · 麥克風前 · 20 秒</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/zh-TW/1706.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1905"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a4f26020424418.gif" alt="№ 1905" width="100%">][mv-preview]
+
+<div>
+
+[<b>舞臺上 · 說話節奏</b>][mv-title]
+
+</div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/zh-TW/1905.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1955"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b5b342e1494e37.gif" alt="№ 1955" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作現場 · 說話節奏 · 30.8 秒</b>][mv-title]
+
+</div><a href="https://x.com/FalconG_J"><div><sub>@FalconG_J</sub></div></a><a href="../usecases/zh-TW/1955.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1969"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/633f5c5675229c.gif" alt="№ 1969" width="100%">][mv-preview]
+
+<div>
+
+[<b>說關西腔的&#8203;靈媒</b>][mv-title]
+
+</div><a href="https://x.com/osu7u"><div><sub>@osu7u</sub></div></a><a href="../usecases/zh-TW/1969.md">詳情</a>
+
+</td></tr>
 </table>
 
 [← 🎵 音樂 MV](gallery-music-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [📚 教學與科普 →](gallery-tutorial-zh-TW.md)

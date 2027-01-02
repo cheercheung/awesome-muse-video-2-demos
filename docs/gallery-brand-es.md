@@ -4,7 +4,7 @@
 
 [en](gallery-brand-en.md) · **es** · [pt](gallery-brand-pt.md) · [ja](gallery-brand-ja.md) · [ko](gallery-brand-ko.md) · [de](gallery-brand-de.md) · [fr](gallery-brand-fr.md) · [tr](gallery-brand-tr.md) · [zh-TW](gallery-brand-zh-TW.md) · [zh-CN](gallery-brand-zh-CN.md) · [ru](gallery-brand-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (72)](browse-es.md#comparisons) · [Instrucciones de generación completas (101)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (125)](browse-es.md#comparisons) · [Instrucciones de generación completas (179)](browse-es.md#prompts)
 
 <a id="category-brand"></a>
 
@@ -331,7 +331,182 @@
 
 </div><a href="https://x.com/lufei_cn"><div><sub>@lufei_cn</sub></div></a><a href="../usecases/es/1293.md">Detalles</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-1379"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0f7b93c0467562.gif" alt="№ 1379" width="100%">][mv-preview]
+
+<div>
+
+[<b>Bebida en mano · Punto de conta&#8203;cto</b>][mv-title]
+
+</div><a href="https://x.com/syashinlab"><div><sub>@syashinlab</sub></div></a><a href="../usecases/es/1379.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1475"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/010fbe09d4e6b4.gif" alt="№ 1475" width="100%">][mv-preview]
+
+<div>
+
+[<b>Fuegos artif&#8203;icial&#8203;es · Dos en cuadro · 20 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/dreamyotter"><div><sub>@dreamyotter</sub></div></a><a href="../usecases/es/1475.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1509"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2c235e47074b56.gif" alt="№ 1509" width="100%">][mv-preview]
+
+<div>
+
+[<b>Escena de inter&#8203;ior · Diálo&#8203;go · 15 segun&#8203;dos · @theart777</b>][mv-title]
+
+</div><a href="https://x.com/theart777"><div><sub>@theart777</sub></div></a><a href="../usecases/es/1509.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1567"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/16972d9aefcfa4.gif" alt="№ 1567" width="100%">][mv-preview]
+
+<div>
+
+[<b>Estil&#8203;ismo · Cambi&#8203;os de plano · 15 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/AyccAI"><div><sub>@AyccAI</sub></div></a><a href="../usecases/es/1567.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1600"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fd1c85a7d3f2a3.gif" alt="№ 1600" width="100%">][mv-preview]
+
+<div>
+
+[<b>Bebida en mano · Prime&#8203;ra apari&#8203;ción · 36 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/dsingh948"><div><sub>@dsingh948</sub></div></a><a href="../usecases/es/1600.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1628"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3017a3ee03e2a4.gif" alt="№ 1628" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tipog&#8203;rafía cinét&#8203;ica · Cambi&#8203;os de plano · 62.6 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/harigmii"><div><sub>@harigmii</sub></div></a><a href="../usecases/es/1628.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1650"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9ee3bfe4dd9be6.gif" alt="№ 1650" width="100%">][mv-preview]
+
+<div>
+
+[<b>Estil&#8203;ismo · Cambi&#8203;os de plano · 30 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/soldyai"><div><sub>@soldyai</sub></div></a><a href="../usecases/es/1650.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1676"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a1f73045bae03d.gif" alt="№ 1676" width="100%">][mv-preview]
+
+<div>
+
+[<b>Masco&#8203;ta · Cambi&#8203;os de plano · 69 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/Muse"><div><sub>@Muse</sub></div></a><a href="../usecases/es/1676.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1683"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5b07c9bea74a4a.gif" alt="№ 1683" width="100%">][mv-preview]
+
+<div>
+
+[<b>En la cocina · Movim&#8203;iento hacia abajo</b>][mv-title]
+
+</div><a href="https://x.com/irsaa24"><div><sub>@irsaa24</sub></div></a><a href="../usecases/es/1683.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1687"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e2e5fa342cd138.gif" alt="№ 1687" width="100%">][mv-preview]
+
+<div>
+
+[<b>Paisa&#8203;je urbano · Cambi&#8203;os de plano · 37.1 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/fotor_com"><div><sub>@fotor_com</sub></div></a><a href="../usecases/es/1687.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1815"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/23de2fb79b9fe8.gif" alt="№ 1815" width="100%">][mv-preview]
+
+<div>
+
+[<b>Escena calle&#8203;jera · Cambi&#8203;os de plano · 30 segun&#8203;dos · @cogni&#8203;tzun</b>][mv-title]
+
+</div><a href="https://x.com/cognitzun"><div><sub>@cognitzun</sub></div></a><a href="../usecases/es/1815.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1898"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8e244c54a2b438.gif" alt="№ 1898" width="100%">][mv-preview]
+
+<div>
+
+[<b>Al anoch&#8203;ecer · Dos en cuadro</b>][mv-title]
+
+</div><a href="https://x.com/niakjaw"><div><sub>@niakjaw</sub></div></a><a href="../usecases/es/1898.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1913"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b1bafec45a536a.gif" alt="№ 1913" width="100%">][mv-preview]
+
+<div>
+
+[<b>Bebida en mano · Paso a paso · 20 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/sam10xads"><div><sub>@sam10xads</sub></div></a><a href="../usecases/es/1913.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1918"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b2e6a0787436ed.gif" alt="№ 1918" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kimono japon&#8203;és · Cambi&#8203;os de plano · 30 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/0xmomonifty"><div><sub>@0xmomonifty</sub></div></a><a href="../usecases/es/1918.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2061"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/51fcd49a94f12f.gif" alt="№ 2061" width="100%">][mv-preview]
+
+<div>
+
+[<b>Masco&#8203;ta · Paso a paso · 23.3 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/chihou_engineer"><div><sub>@chihou_engineer</sub></div></a><a href="../usecases/es/2061.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-2073"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c489a923afd343.gif" alt="№ 2073" width="100%">][mv-preview]
+
+<div>
+
+[<b>Entre págin&#8203;as · Prime&#8203;ra apari&#8203;ción · 30 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/nagatsuki952"><div><sub>@nagatsuki952</sub></div></a><a href="../usecases/es/2073.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-2078"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/319f4c69e96720.gif" alt="№ 2078" width="100%">][mv-preview]
+
+<div>
+
+[<b>The Rush a contr&#8203;arrel&#8203;oj</b>][mv-title]
+
+</div><a href="https://x.com/nblxba"><div><sub>@nblxba</sub></div></a><a href="../usecases/es/2078.md">Detalles</a>
+
+</td></tr>
 </table>
 
 [← 🛍️ Presentación de productos](gallery-product-es.md) · [Volver a la galería](../README_es.md#menu) · [📱 Vídeos cortos para redes sociales →](gallery-social-es.md)

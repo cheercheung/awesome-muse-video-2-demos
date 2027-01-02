@@ -4,7 +4,7 @@
 
 [en](gallery-ugc-en.md) · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · [ja](gallery-ugc-ja.md) · **ko** · [de](gallery-ugc-de.md) · [fr](gallery-ugc-fr.md) · [tr](gallery-ugc-tr.md) · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (72)](browse-ko.md#comparisons) · [프롬프트 전문 (101)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (125)](browse-ko.md#comparisons) · [프롬프트 전문 (179)](browse-ko.md#prompts)
 
 <a id="category-ugc"></a>
 
@@ -1127,6 +1127,1133 @@
 </div><a href="https://x.com/FioreGloves"><div><sub>@FioreGloves</sub></div></a><a href="../usecases/ko/1306.md">상세 보기</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-1330"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/821163f2d5611a.gif" alt="№ 1330" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 자세 유지 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/ariferdieansyah"><div><sub>@ariferdieansyah</sub></div></a><a href="../usecases/ko/1330.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1334"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f21656c57de11e.gif" alt="№ 1334" width="100%">][mv-preview]
+
+<div>
+
+[<b>선물 · 변화 과정</b>][mv-title]
+
+</div><a href="https://x.com/mirai_ai2050"><div><sub>@mirai_ai2050</sub></div></a><a href="../usecases/ko/1334.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1339"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/527f12ead313d3.gif" alt="№ 1339" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 시선 변화 · 5초</b>][mv-title]
+
+</div><a href="https://x.com/luccaaiart"><div><sub>@luccaaiart</sub></div></a><a href="../usecases/ko/1339.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1368"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/59542c3be58ff2.gif" alt="№ 1368" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 각도 변화 · 9.9초</b>][mv-title]
+
+</div><a href="https://x.com/KishenArt"><div><sub>@KishenArt</sub></div></a><a href="../usecases/ko/1368.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1373"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ef4df6c45e5cc1.gif" alt="№ 1373" width="100%">][mv-preview]
+
+<div>
+
+[<b>정원에서 · 셀카 구도 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/Allin1828"><div><sub>@Allin1828</sub></div></a><a href="../usecases/ko/1373.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1403"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/67644468f6c864.gif" alt="№ 1403" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 작은 몸짓</b>][mv-title]
+
+</div><a href="https://x.com/vip_laosiji"><div><sub>@vip_laosiji</sub></div></a><a href="../usecases/ko/1403.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1449"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/37424844b10c37.gif" alt="№ 1449" width="100%">][mv-preview]
+
+<div>
+
+[<b>바닷가 · 각도 변화</b>][mv-title]
+
+</div><a href="https://x.com/EmyBeyondBeauty"><div><sub>@EmyBeyondBeauty</sub></div></a><a href="../usecases/ko/1449.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1461"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2152257dc01f60.gif" alt="№ 1461" width="100%">][mv-preview]
+
+<div>
+
+[<b>주방에서 · 단계별 시연 · 28.7초</b>][mv-title]
+
+</div><a href="https://x.com/Alexneyef"><div><sub>@Alexneyef</sub></div></a><a href="../usecases/ko/1461.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1462"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/52a3ccdd37f474.gif" alt="№ 1462" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 대사와 호흡 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/3NIHAL"><div><sub>@3NIHAL</sub></div></a><a href="../usecases/ko/1462.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1467"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0b6ceb73999a1.gif" alt="№ 1467" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 대사와 호흡 · 53.4초</b>][mv-title]
+
+</div><a href="https://x.com/whitehatmrr"><div><sub>@whitehatmrr</sub></div></a><a href="../usecases/ko/1467.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1468"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e042140ffa0ae2.gif" alt="№ 1468" width="100%">][mv-preview]
+
+<div>
+
+[<b>식탁에서 · 대사와 호흡 · 15초 · @quilk&#8203;es_dev</b>][mv-title]
+
+</div><a href="https://x.com/quilkes_dev"><div><sub>@quilkes_dev</sub></div></a><a href="../usecases/ko/1468.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1482"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/503ad82c120056.gif" alt="№ 1482" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 변화 과정 · 11.8초</b>][mv-title]
+
+</div><a href="https://x.com/overhaulscales"><div><sub>@overhaulscales</sub></div></a><a href="../usecases/ko/1482.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1497"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9a6b8208ab730a.gif" alt="№ 1497" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 단계별 시연 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/VibloAI"><div><sub>@VibloAI</sub></div></a><a href="../usecases/ko/1497.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1505"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5e8440c4fc93dd.gif" alt="№ 1505" width="100%">][mv-preview]
+
+<div>
+
+[<b>도시 풍경 · 각도 변화</b>][mv-title]
+
+</div><a href="https://x.com/DarthSsirc"><div><sub>@DarthSsirc</sub></div></a><a href="../usecases/ko/1505.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1512"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/160e700122acee.gif" alt="№ 1512" width="100%">][mv-preview]
+
+<div>
+
+[<b>운동 장면 · 단계별 시연</b>][mv-title]
+
+</div><a href="https://x.com/chrisonss"><div><sub>@chrisonss</sub></div></a><a href="../usecases/ko/1512.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1518"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0bcb258d88e16d.gif" alt="№ 1518" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 셀카 구도 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="../usecases/ko/1518.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1519"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/80acfec174394c.gif" alt="№ 1519" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 단계별 시연 · 28초</b>][mv-title]
+
+</div><a href="https://x.com/FakeUGC"><div><sub>@FakeUGC</sub></div></a><a href="../usecases/ko/1519.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1523"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb6c6af492f48e.gif" alt="№ 1523" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 각도 변화 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/lopez_gillopez"><div><sub>@lopez_gillopez</sub></div></a><a href="../usecases/ko/1523.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1525"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4433e6c4e9fba7.gif" alt="№ 1525" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 단계별 시연 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/murodovsultan"><div><sub>@murodovsultan</sub></div></a><a href="../usecases/ko/1525.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1526"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fefd4aeb4fd92e.gif" alt="№ 1526" width="100%">][mv-preview]
+
+<div>
+
+[<b>일터에서 · 단계별 시연</b>][mv-title]
+
+</div><a href="https://x.com/maxxmalist"><div><sub>@maxxmalist</sub></div></a><a href="../usecases/ko/1526.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1527"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/44a15ec45b4cbf.gif" alt="№ 1527" width="100%">][mv-preview]
+
+<div>
+
+[<b>연습 장면 · 단계별 시연 · 20.4초</b>][mv-title]
+
+</div><a href="https://x.com/murodovsultan"><div><sub>@murodovsultan</sub></div></a><a href="../usecases/ko/1527.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1531"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4ea11e21c515f.gif" alt="№ 1531" width="100%">][mv-preview]
+
+<div>
+
+[<b>휴대폰 화면 · 대사와 호흡 · 5초</b>][mv-title]
+
+</div><a href="https://x.com/VancePoitier"><div><sub>@VancePoitier</sub></div></a><a href="../usecases/ko/1531.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1533"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/796f5c032526f3.gif" alt="№ 1533" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 춤 동작 · 10초 · @entyp&#8203;er</b>][mv-title]
+
+</div><a href="https://x.com/entyper"><div><sub>@entyper</sub></div></a><a href="../usecases/ko/1533.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1543"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6e2a6ab986ef34.gif" alt="№ 1543" width="100%">][mv-preview]
+
+<div>
+
+[<b>손에 든 음료 · 대사와 호흡 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/CreateWithRaza"><div><sub>@CreateWithRaza</sub></div></a><a href="../usecases/ko/1543.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1551"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4e8fdf396e6ff3.gif" alt="№ 1551" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 단계별 시연 · 27.2초</b>][mv-title]
+
+</div><a href="https://x.com/Zaak_Muro"><div><sub>@Zaak_Muro</sub></div></a><a href="../usecases/ko/1551.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1556"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fbe8b8bcafb669.gif" alt="№ 1556" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 셀카 구도 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/georgesttock"><div><sub>@georgesttock</sub></div></a><a href="../usecases/ko/1556.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1557"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/aaab1133963c02.gif" alt="№ 1557" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 대사와 호흡 · 14.8초</b>][mv-title]
+
+</div><a href="https://x.com/mauricioo_ai"><div><sub>@mauricioo_ai</sub></div></a><a href="../usecases/ko/1557.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1559"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/872bbb996f7885.gif" alt="№ 1559" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 셀카 구도 · 15초 · @FynCas</b>][mv-title]
+
+</div><a href="https://x.com/FynCas"><div><sub>@FynCas</sub></div></a><a href="../usecases/ko/1559.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1562"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/51c33444e2eaa5.gif" alt="№ 1562" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 셀카 구도 · 15초 · @salba&#8203;reesh</b>][mv-title]
+
+</div><a href="https://x.com/salbareesh"><div><sub>@salbareesh</sub></div></a><a href="../usecases/ko/1562.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1563"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/edc1b59041136e.gif" alt="№ 1563" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 춤 동작 · 7.6초</b>][mv-title]
+
+</div><a href="https://x.com/entyper"><div><sub>@entyper</sub></div></a><a href="../usecases/ko/1563.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1564"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f9dd63ea102d8c.gif" alt="№ 1564" width="100%">][mv-preview]
+
+<div>
+
+[<b>차 안에서 · 대사와 호흡</b>][mv-title]
+
+</div><a href="https://x.com/Aswin_Aji_Raj"><div><sub>@Aswin_Aji_Raj</sub></div></a><a href="../usecases/ko/1564.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1573"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5901faed8f7c42.gif" alt="№ 1573" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 단계별 시연 · 11초</b>][mv-title]
+
+</div><a href="https://x.com/heyitskevinai"><div><sub>@heyitskevinai</sub></div></a><a href="../usecases/ko/1573.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1591"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4e27b3cba6427f.gif" alt="№ 1591" width="100%">][mv-preview]
+
+<div>
+
+[<b>운동 장면 · 춤 동작 · 20초</b>][mv-title]
+
+</div><a href="https://x.com/sakatayasha"><div><sub>@sakatayasha</sub></div></a><a href="../usecases/ko/1591.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1593"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c97822019b0446.gif" alt="№ 1593" width="100%">][mv-preview]
+
+<div>
+
+[<b>강가 · 셀카 구도</b>][mv-title]
+
+</div><a href="https://x.com/leaf_sanren"><div><sub>@leaf_sanren</sub></div></a><a href="../usecases/ko/1593.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1594"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/87cfbdd1fd0c13.gif" alt="№ 1594" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 셀카 구도 · 20초</b>][mv-title]
+
+</div><a href="https://x.com/soldyai"><div><sub>@soldyai</sub></div></a><a href="../usecases/ko/1594.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1602"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7f0f3fc4a77b35.gif" alt="№ 1602" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 각도 변화</b>][mv-title]
+
+</div><a href="https://x.com/Tiff_Glt"><div><sub>@Tiff_Glt</sub></div></a><a href="../usecases/ko/1602.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1605"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0284910027d565.gif" alt="№ 1605" width="100%">][mv-preview]
+
+<div>
+
+[<b>무대 위 · 춤 동작 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/FioreGloves"><div><sub>@FioreGloves</sub></div></a><a href="../usecases/ko/1605.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1607"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/62b149503b7b42.gif" alt="№ 1607" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 대사와 호흡 · 9.4초</b>][mv-title]
+
+</div><a href="https://x.com/bobolv235824"><div><sub>@bobolv235824</sub></div></a><a href="../usecases/ko/1607.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1619"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c136d14eed5aed.gif" alt="№ 1619" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 변화 과정 · 11초</b>][mv-title]
+
+</div><a href="https://x.com/chrisonss"><div><sub>@chrisonss</sub></div></a><a href="../usecases/ko/1619.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1629"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3a63f588524a5a.gif" alt="№ 1629" width="100%">][mv-preview]
+
+<div>
+
+[<b>차 안에서 · 대사와 호흡 · 121.6초</b>][mv-title]
+
+</div><a href="https://x.com/zedmadeit"><div><sub>@zedmadeit</sub></div></a><a href="../usecases/ko/1629.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1631"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a384d37684aee7.gif" alt="№ 1631" width="100%">][mv-preview]
+
+<div>
+
+[<b>목장에서 · 셀카 구도</b>][mv-title]
+
+</div><a href="https://x.com/georgesttock"><div><sub>@georgesttock</sub></div></a><a href="../usecases/ko/1631.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1632"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/89d53b87dc46ae.gif" alt="№ 1632" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 대사와 호흡 · 24초</b>][mv-title]
+
+</div><a href="https://x.com/wajiscales"><div><sub>@wajiscales</sub></div></a><a href="../usecases/ko/1632.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1633"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0f9d06ed8774e.gif" alt="№ 1633" width="100%">][mv-preview]
+
+<div>
+
+[<b>침대 곁 · 대사와 호흡 · 15초 · @nikhi&#8203;losop&#8203;hy</b>][mv-title]
+
+</div><a href="https://x.com/nikhilosophy"><div><sub>@nikhilosophy</sub></div></a><a href="../usecases/ko/1633.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1635"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6ab8ced043484b.gif" alt="№ 1635" width="100%">][mv-preview]
+
+<div>
+
+[<b>차 안에서 · 대사와 호흡 · 12초</b>][mv-title]
+
+</div><a href="https://x.com/thesoragirls"><div><sub>@thesoragirls</sub></div></a><a href="../usecases/ko/1635.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1636"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/91b3957697d52d.gif" alt="№ 1636" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 셀카 구도 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/georgesttock"><div><sub>@georgesttock</sub></div></a><a href="../usecases/ko/1636.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1638"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4460277117fb49.gif" alt="№ 1638" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 대사와 호흡 · 27초</b>][mv-title]
+
+</div><a href="https://x.com/Aswin_Aji_Raj"><div><sub>@Aswin_Aji_Raj</sub></div></a><a href="../usecases/ko/1638.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1641"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d8b96ef108116f.gif" alt="№ 1641" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 변화 과정 · 7.4초</b>][mv-title]
+
+</div><a href="https://x.com/cratoxlipper"><div><sub>@cratoxlipper</sub></div></a><a href="../usecases/ko/1641.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1646"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dfce1511afd786.gif" alt="№ 1646" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 자세 유지 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/aCRRAV"><div><sub>@aCRRAV</sub></div></a><a href="../usecases/ko/1646.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1652"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d69ca9bce3c139.gif" alt="№ 1652" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 춤 동작 · 9.6초</b>][mv-title]
+
+</div><a href="https://x.com/entyper"><div><sub>@entyper</sub></div></a><a href="../usecases/ko/1652.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1681"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7f561dc5d3b84b.gif" alt="№ 1681" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 춤 동작 · 8.7초</b>][mv-title]
+
+</div><a href="https://x.com/BrunoF566"><div><sub>@BrunoF566</sub></div></a><a href="../usecases/ko/1681.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1684"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f59ead52795989.gif" alt="№ 1684" width="100%">][mv-preview]
+
+<div>
+
+[<b>손에 든 음료 · 셀카 구도 · 8.9초</b>][mv-title]
+
+</div><a href="https://x.com/quietpartsx"><div><sub>@quietpartsx</sub></div></a><a href="../usecases/ko/1684.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1694"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0ec9a4718535c8.gif" alt="№ 1694" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 단계별 시연 · 12초</b>][mv-title]
+
+</div><a href="https://x.com/twid"><div><sub>@twid</sub></div></a><a href="../usecases/ko/1694.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1695"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2c42b4649ad3a7.gif" alt="№ 1695" width="100%">][mv-preview]
+
+<div>
+
+[<b>손에 든 음료 · 셀카 구도 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/chiziterem92555"><div><sub>@chiziterem92555</sub></div></a><a href="../usecases/ko/1695.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1700"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/814ae0ce261293.gif" alt="№ 1700" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 셀카 구도 · 57.4초</b>][mv-title]
+
+</div><a href="https://x.com/newtake_korea"><div><sub>@newtake_korea</sub></div></a><a href="../usecases/ko/1700.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1701"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/320876e393bd66.gif" alt="№ 1701" width="100%">][mv-preview]
+
+<div>
+
+[<b>도시 풍경 · 셀카 구도</b>][mv-title]
+
+</div><a href="https://x.com/DeepWhiteAI"><div><sub>@DeepWhiteAI</sub></div></a><a href="../usecases/ko/1701.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1702"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0077424f284ca5.gif" alt="№ 1702" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 대사와 호흡 · 15초 · @DeepW&#8203;hiteA&#8203;I</b>][mv-title]
+
+</div><a href="https://x.com/DeepWhiteAI"><div><sub>@DeepWhiteAI</sub></div></a><a href="../usecases/ko/1702.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1704"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d398ff45e5d705.gif" alt="№ 1704" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 대사와 호흡 · 16초</b>][mv-title]
+
+</div><a href="https://x.com/reapi_api"><div><sub>@reapi_api</sub></div></a><a href="../usecases/ko/1704.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1710"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f4a384baa41ace.gif" alt="№ 1710" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 단계별 시연 · 4.6초</b>][mv-title]
+
+</div><a href="https://x.com/Esseaghost"><div><sub>@Esseaghost</sub></div></a><a href="../usecases/ko/1710.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1712"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2b872851022e0d.gif" alt="№ 1712" width="100%">][mv-preview]
+
+<div>
+
+[<b>음식 클로즈업 · 단계별 시연</b>][mv-title]
+
+</div><a href="https://x.com/maxxmalist"><div><sub>@maxxmalist</sub></div></a><a href="../usecases/ko/1712.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1718"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a951122d6ea986.gif" alt="№ 1718" width="100%">][mv-preview]
+
+<div>
+
+[<b>주방에서 · 단계별 시연 · 24초</b>][mv-title]
+
+</div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/ko/1718.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1723"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5cdec4dd2bd11d.gif" alt="№ 1723" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 대사와 호흡 · 12초</b>][mv-title]
+
+</div><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="../usecases/ko/1723.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1726"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/54a2ff19914bcb.gif" alt="№ 1726" width="100%">][mv-preview]
+
+<div>
+
+[<b>연습 장면 · 대사와 호흡</b>][mv-title]
+
+</div><a href="https://x.com/zach_sndr"><div><sub>@zach_sndr</sub></div></a><a href="../usecases/ko/1726.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1727"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f9605a839b7d57.gif" alt="№ 1727" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 단계별 시연 · 38.8초</b>][mv-title]
+
+</div><a href="https://x.com/Mho_23"><div><sub>@Mho_23</sub></div></a><a href="../usecases/ko/1727.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1731"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4b7d6def68ad45.gif" alt="№ 1731" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 각도 변화 · 6.1초</b>][mv-title]
+
+</div><a href="https://x.com/MeME2P00"><div><sub>@MeME2P00</sub></div></a><a href="../usecases/ko/1731.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1739"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a9ea55dd07a03b.gif" alt="№ 1739" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 자세 유지 · 10.9초</b>][mv-title]
+
+</div><a href="https://x.com/cratoxlipper"><div><sub>@cratoxlipper</sub></div></a><a href="../usecases/ko/1739.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1740"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/217c38789d6887.gif" alt="№ 1740" width="100%">][mv-preview]
+
+<div>
+
+[<b>침대 곁 · 셀카 구도 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/29meat_ai"><div><sub>@29meat_ai</sub></div></a><a href="../usecases/ko/1740.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1742"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5a4741728f595c.gif" alt="№ 1742" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 대사와 호흡 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/spring_come0114"><div><sub>@spring_come0114</sub></div></a><a href="../usecases/ko/1742.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1747"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0fc0973343e21e.gif" alt="№ 1747" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 각도 변화 · 11.3초</b>][mv-title]
+
+</div><a href="https://x.com/kar4arodon"><div><sub>@kar4arodon</sub></div></a><a href="../usecases/ko/1747.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1759"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ffc132bd3edd5a.gif" alt="№ 1759" width="100%">][mv-preview]
+
+<div>
+
+[<b>차 안에서 · 대사와 호흡 · 3.9초</b>][mv-title]
+
+</div><a href="https://x.com/ERYEYER_Rohan"><div><sub>@ERYEYER_Rohan</sub></div></a><a href="../usecases/ko/1759.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1761"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/91e699e61d4d14.gif" alt="№ 1761" width="100%">][mv-preview]
+
+<div>
+
+[<b>밤 풍경 · 셀카 구도 · 10초 · @Allin1828</b>][mv-title]
+
+</div><a href="https://x.com/Allin1828"><div><sub>@Allin1828</sub></div></a><a href="../usecases/ko/1761.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1766"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7005fe401ea576.gif" alt="№ 1766" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 대사와 호흡 · 273.7초</b>][mv-title]
+
+</div><a href="https://x.com/foundmoneymedia"><div><sub>@foundmoneymedia</sub></div></a><a href="../usecases/ko/1766.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1779"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ca51ae91e62c14.gif" alt="№ 1779" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 대사와 호흡 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/DeepWhiteAI"><div><sub>@DeepWhiteAI</sub></div></a><a href="../usecases/ko/1779.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1785"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b9a06b457819d1.gif" alt="№ 1785" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 시선 변화</b>][mv-title]
+
+</div><a href="https://x.com/yooyoyoy"><div><sub>@yooyoyoy</sub></div></a><a href="../usecases/ko/1785.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1788"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3e67ead1adb292.gif" alt="№ 1788" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 노래 장면</b>][mv-title]
+
+</div><a href="https://x.com/entyper"><div><sub>@entyper</sub></div></a><a href="../usecases/ko/1788.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1790"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/da81ce0e8c1269.gif" alt="№ 1790" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 셀카 구도 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/DeepWhiteAI"><div><sub>@DeepWhiteAI</sub></div></a><a href="../usecases/ko/1790.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1797"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/63e9fee4cbb373.gif" alt="№ 1797" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 셀카 구도</b>][mv-title]
+
+</div><a href="https://x.com/Allin1828"><div><sub>@Allin1828</sub></div></a><a href="../usecases/ko/1797.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1806"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/89371fac9c1ec8.gif" alt="№ 1806" width="100%">][mv-preview]
+
+<div>
+
+[<b>밤 풍경 · 작은 몸짓</b>][mv-title]
+
+</div><a href="https://x.com/lucky_note_lab"><div><sub>@lucky_note_lab</sub></div></a><a href="../usecases/ko/1806.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1808"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2d3c476cc21654.gif" alt="№ 1808" width="100%">][mv-preview]
+
+<div>
+
+[<b>연습 장면 · 단계별 시연 · 11초</b>][mv-title]
+
+</div><a href="https://x.com/ItsNazar17"><div><sub>@ItsNazar17</sub></div></a><a href="../usecases/ko/1808.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1811"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/baea81009c72ce.gif" alt="№ 1811" width="100%">][mv-preview]
+
+<div>
+
+[<b>국수 한 그릇 · 첫 입 · 12초</b>][mv-title]
+
+</div><a href="https://x.com/zephyrhdsi"><div><sub>@zephyrhdsi</sub></div></a><a href="../usecases/ko/1811.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1814"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/097b08f5761d38.gif" alt="№ 1814" width="100%">][mv-preview]
+
+<div>
+
+[<b>손에 든 음료 · 닿는 순간 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/akiweb8528"><div><sub>@akiweb8528</sub></div></a><a href="../usecases/ko/1814.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1822"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/79583360f18371.gif" alt="№ 1822" width="100%">][mv-preview]
+
+<div>
+
+[<b>밤 풍경 · 각도 변화</b>][mv-title]
+
+</div><a href="https://x.com/DeepWhiteAI"><div><sub>@DeepWhiteAI</sub></div></a><a href="../usecases/ko/1822.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1824"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1f171e499e5718.gif" alt="№ 1824" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 대사와 호흡 · 29.8초</b>][mv-title]
+
+</div><a href="https://x.com/builtwithai_"><div><sub>@builtwithai_</sub></div></a><a href="../usecases/ko/1824.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1850"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/708d058eeed7c5.gif" alt="№ 1850" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 단계별 시연 · 20.6초</b>][mv-title]
+
+</div><a href="https://x.com/SophieNavarrett"><div><sub>@SophieNavarrett</sub></div></a><a href="../usecases/ko/1850.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1858"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/58579eaafafd1a.gif" alt="№ 1858" width="100%">][mv-preview]
+
+<div>
+
+[<b>차 안에서 · 셀카 구도 · 14.1초</b>][mv-title]
+
+</div><a href="https://x.com/buildwithkirooo"><div><sub>@buildwithkirooo</sub></div></a><a href="../usecases/ko/1858.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1859"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93cd8b8e41a957.gif" alt="№ 1859" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 대사와 호흡 · 30초 · @omar_afonso</b>][mv-title]
+
+</div><a href="https://x.com/omar_afonso"><div><sub>@omar_afonso</sub></div></a><a href="../usecases/ko/1859.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1865"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/00f745bdf5152d.gif" alt="№ 1865" width="100%">][mv-preview]
+
+<div>
+
+[<b>손에 든 음료 · 단계별 시연 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/falconortiz"><div><sub>@falconortiz</sub></div></a><a href="../usecases/ko/1865.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1867"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d46320c79dde69.gif" alt="№ 1867" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 단계별 시연 · 30초 · @talak&#8203;oubal&#8203;i</b>][mv-title]
+
+</div><a href="https://x.com/talakoubali"><div><sub>@talakoubali</sub></div></a><a href="../usecases/ko/1867.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1872"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0611e9bc8360b5.gif" alt="№ 1872" width="100%">][mv-preview]
+
+<div>
+
+[<b>연습 장면 · 단계별 시연 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/foundercolombo"><div><sub>@foundercolombo</sub></div></a><a href="../usecases/ko/1872.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1875"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5300f86c4d7531.gif" alt="№ 1875" width="100%">][mv-preview]
+
+<div>
+
+[<b>뷰티 클로즈업 · 단계별 시연 · 12초</b>][mv-title]
+
+</div><a href="https://x.com/wizofugc"><div><sub>@wizofugc</sub></div></a><a href="../usecases/ko/1875.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1877"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a222deab9e4d85.gif" alt="№ 1877" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 자세 유지 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/brainwhocodes"><div><sub>@brainwhocodes</sub></div></a><a href="../usecases/ko/1877.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1879"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/46aa3e14eab71a.gif" alt="№ 1879" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 춤 동작 · 16.6초</b>][mv-title]
+
+</div><a href="https://x.com/chrisonss"><div><sub>@chrisonss</sub></div></a><a href="../usecases/ko/1879.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1887"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/452c4a979c0b5c.gif" alt="№ 1887" width="100%">][mv-preview]
+
+<div>
+
+[<b>실내 장면 · 대사와 호흡 · 19초</b>][mv-title]
+
+</div><a href="https://x.com/whotanish"><div><sub>@whotanish</sub></div></a><a href="../usecases/ko/1887.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1888"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a1ca7a3fb29fad.gif" alt="№ 1888" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 단계별 시연 · 9.1초</b>][mv-title]
+
+</div><a href="https://x.com/heyitskevinai"><div><sub>@heyitskevinai</sub></div></a><a href="../usecases/ko/1888.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1916"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9df1d46862cb75.gif" alt="№ 1916" width="100%">][mv-preview]
+
+<div>
+
+[<b>차 안에서 · 셀카 구도 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/RonRauwerda"><div><sub>@RonRauwerda</sub></div></a><a href="../usecases/ko/1916.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1924"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f63d7f21ea8d7b.gif" alt="№ 1924" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 셀카 구도</b>][mv-title]
+
+</div><a href="https://x.com/DeepWhiteAI"><div><sub>@DeepWhiteAI</sub></div></a><a href="../usecases/ko/1924.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1964"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7a5ce146fb8742.gif" alt="№ 1964" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 작은 몸짓 · 12.2초 · @bobolv235824</b>][mv-title]
+
+</div><a href="https://x.com/bobolv235824"><div><sub>@bobolv235824</sub></div></a><a href="../usecases/ko/1964.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1970"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b3c50a7af073d8.gif" alt="№ 1970" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 셀카 구도 · 30초</b>][mv-title]
+
+</div><a href="https://x.com/KKOZSOM"><div><sub>@KKOZSOM</sub></div></a><a href="../usecases/ko/1970.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1973"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8f2c1e23c445bb.gif" alt="№ 1973" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 각도 변화 · 9.7초</b>][mv-title]
+
+</div><a href="https://x.com/brickbot_trade"><div><sub>@brickbot_trade</sub></div></a><a href="../usecases/ko/1973.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1984"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/20ff364f7aa0bb.gif" alt="№ 1984" width="100%">][mv-preview]
+
+<div>
+
+[<b>밤 풍경 · 시선 변화 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/mzixioxio155612"><div><sub>@mzixioxio155612</sub></div></a><a href="../usecases/ko/1984.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1992"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5f8e747f65a14c.gif" alt="№ 1992" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 대사와 호흡 · 9초</b>][mv-title]
+
+</div><a href="https://x.com/SilasThorne25"><div><sub>@SilasThorne25</sub></div></a><a href="../usecases/ko/1992.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1994"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/43c10ce4956565.gif" alt="№ 1994" width="100%">][mv-preview]
+
+<div>
+
+[<b>의상 · 춤 동작 · 15초 · @mirai_ai2050</b>][mv-title]
+
+</div><a href="https://x.com/mirai_ai2050"><div><sub>@mirai_ai2050</sub></div></a><a href="../usecases/ko/1994.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-1995"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/37a53d091a8a8d.gif" alt="№ 1995" width="100%">][mv-preview]
+
+<div>
+
+[<b>밤 풍경 · 춤 동작 · 10초</b>][mv-title]
+
+</div><a href="https://x.com/Allin1828"><div><sub>@Allin1828</sub></div></a><a href="../usecases/ko/1995.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2011"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5eb5f9970f718f.gif" alt="№ 2011" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 대사와 호흡 · 9초 · @bobolv235824</b>][mv-title]
+
+</div><a href="https://x.com/bobolv235824"><div><sub>@bobolv235824</sub></div></a><a href="../usecases/ko/2011.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2029"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/73db3d90e01b4a.gif" alt="№ 2029" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 셀카 구도 · 30초 · @yoko_y__</b>][mv-title]
+
+</div><a href="https://x.com/yoko_y__"><div><sub>@yoko_y__</sub></div></a><a href="../usecases/ko/2029.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2035"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/20cdd8d60d8f70.gif" alt="№ 2035" width="100%">][mv-preview]
+
+<div>
+
+[<b>연습 장면 · 단계별 시연 · 15초</b>][mv-title]
+
+</div><a href="https://x.com/Eason__08"><div><sub>@Eason__08</sub></div></a><a href="../usecases/ko/2035.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2036"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/22412e241ecf49.gif" alt="№ 2036" width="100%">][mv-preview]
+
+<div>
+
+[<b>얼굴 클로즈업 · 시선 변화 · 18초</b>][mv-title]
+
+</div><a href="https://x.com/MADCREATE_AI"><div><sub>@MADCREATE_AI</sub></div></a><a href="../usecases/ko/2036.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2051"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/131fd4946355db.gif" alt="№ 2051" width="100%">][mv-preview]
+
+<div>
+
+[<b>연습 장면 · 작은 몸짓</b>][mv-title]
+
+</div><a href="https://x.com/tocchan_labo"><div><sub>@tocchan_labo</sub></div></a><a href="../usecases/ko/2051.md">상세 보기</a>
+
+</td><td width="33%" valign="top"><a id="case-2080"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d3a5b84ee143d7.gif" alt="№ 2080" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 셀카 구도 · 3초</b>][mv-title]
+
+</div><a href="https://x.com/akiho_watanabe"><div><sub>@akiho_watanabe</sub></div></a><a href="../usecases/ko/2080.md">상세 보기</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2112"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b062f175b95aee.gif" alt="№ 2112" width="100%">][mv-preview]
+
+<div>
+
+[<b>클로즈업 속 같은 얼굴</b>][mv-title]
+
+</div><a href="https://x.com/diverlife_jp"><div><sub>@diverlife_jp</sub></div></a><a href="../usecases/ko/2112.md">상세 보기</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🧪 창작 실험](gallery-experiment-ko.md) · [갤러리로 돌아가기](../README_ko.md#menu) · [🛍️ 제품 소개 →](gallery-product-ko.md)

@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · **ja** · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (72)](browse-ja.md#comparisons) · [プロンプト全文 (101)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (125)](browse-ja.md#comparisons) · [プロンプト全文 (179)](browse-ja.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -361,6 +361,161 @@
 [<b>城壁 · 飛行シーン</b>][mv-title]
 
 </div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/ja/1297.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1328"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f20e7cb5604956.gif" alt="№ 1328" width="100%">][mv-preview]
+
+<div>
+
+[<b>森の中 · 追跡シーン · 20秒</b>][mv-title]
+
+</div><a href="https://x.com/trathpai"><div><sub>@trathpai</sub></div></a><a href="../usecases/ja/1328.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1367"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/75a1b13dbc7df9.gif" alt="№ 1367" width="100%">][mv-preview]
+
+<div>
+
+[<b>宮殿 · 飛行シーン</b>][mv-title]
+
+</div><a href="https://x.com/johnson428"><div><sub>@johnson428</sub></div></a><a href="../usecases/ja/1367.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1521"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8937bbed411442.gif" alt="№ 1521" width="100%">][mv-preview]
+
+<div>
+
+[<b>砂漠を映す『Iron Dust』</b>][mv-title]
+
+</div><a href="https://x.com/diecorpo"><div><sub>@diecorpo</sub></div></a><a href="../usecases/ja/1521.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1535"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fb9bd70887e60c.gif" alt="№ 1535" width="100%">][mv-preview]
+
+<div>
+
+[<b>大海原 · 視点の移動</b>][mv-title]
+
+</div><a href="https://x.com/DanielAtik"><div><sub>@DanielAtik</sub></div></a><a href="../usecases/ja/1535.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1571"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/03a921b7b3a157.gif" alt="№ 1571" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · 視点の移動 · 8秒</b>][mv-title]
+
+</div><a href="https://x.com/Tungskenichi"><div><sub>@Tungskenichi</sub></div></a><a href="../usecases/ja/1571.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1575"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/26d6ef117f0d3c.gif" alt="№ 1575" width="100%">][mv-preview]
+
+<div>
+
+[<b>宇宙空間 · 視点の移動</b>][mv-title]
+
+</div><a href="https://x.com/count3to1interr"><div><sub>@count3to1interr</sub></div></a><a href="../usecases/ja/1575.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1577"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/45d8b86cc2271e.gif" alt="№ 1577" width="100%">][mv-preview]
+
+<div>
+
+[<b>森の中 · カットのつ&#8203;なぎ · 10秒</b>][mv-title]
+
+</div><a href="https://x.com/quietpartsx"><div><sub>@quietpartsx</sub></div></a><a href="../usecases/ja/1577.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1589"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8468d5325e850b.gif" alt="№ 1589" width="100%">][mv-preview]
+
+<div>
+
+[<b>街の風景 · カットのつ&#8203;なぎ · 71.4秒</b>][mv-title]
+
+</div><a href="https://x.com/AlFaris_ai"><div><sub>@AlFaris_ai</sub></div></a><a href="../usecases/ja/1589.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1716"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3e253472964268.gif" alt="№ 1716" width="100%">][mv-preview]
+
+<div>
+
+[<b>大海原 · 視点の移動 · 10秒</b>][mv-title]
+
+</div><a href="https://x.com/quietpartsx"><div><sub>@quietpartsx</sub></div></a><a href="../usecases/ja/1716.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1787"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3bdef72db1bc3f.gif" alt="№ 1787" width="100%">][mv-preview]
+
+<div>
+
+[<b>鉄道の風景 · 視点の移動 · 12秒</b>][mv-title]
+
+</div><a href="https://x.com/SzymonRybus"><div><sub>@SzymonRybus</sub></div></a><a href="../usecases/ja/1787.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1844"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/27f51787e4b578.gif" alt="№ 1844" width="100%">][mv-preview]
+
+<div>
+
+[<b>水辺の風景 · 跳躍と着地 · 5秒</b>][mv-title]
+
+</div><a href="https://x.com/video_router"><div><sub>@video_router</sub></div></a><a href="../usecases/ja/1844.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1906"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/decd69854814f3.gif" alt="№ 1906" width="100%">][mv-preview]
+
+<div>
+
+[<b>森の中 · 攻防の間合い · 244.2秒</b>][mv-title]
+
+</div><a href="https://x.com/the_photino"><div><sub>@the_photino</sub></div></a><a href="../usecases/ja/1906.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1959"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/aa3386a7f128d6.gif" alt="№ 1959" width="100%">][mv-preview]
+
+<div>
+
+[<b>山の景色 · 飛行シーン · 28.7秒</b>][mv-title]
+
+</div><a href="https://x.com/dgenvisual"><div><sub>@dgenvisual</sub></div></a><a href="../usecases/ja/1959.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1977"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b837fddca01938.gif" alt="№ 1977" width="100%">][mv-preview]
+
+<div>
+
+[<b>海辺 · 二人の構図</b>][mv-title]
+
+</div><a href="https://x.com/ryanjsimpson"><div><sub>@ryanjsimpson</sub></div></a><a href="../usecases/ja/1977.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2057"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/43a5062c2cefbe.gif" alt="№ 2057" width="100%">][mv-preview]
+
+<div>
+
+[<b>桜の中のサ&#8203;イクリング</b>][mv-title]
+
+</div><a href="https://x.com/Shinichi_NEB"><div><sub>@Shinichi_NEB</sub></div></a><a href="../usecases/ja/2057.md">詳細</a>
 
 </td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>

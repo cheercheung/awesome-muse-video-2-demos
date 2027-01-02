@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · **fr** · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (72)](browse-fr.md#comparisons) · [Consignes de génération complètes (101)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (125)](browse-fr.md#comparisons) · [Consignes de génération complètes (179)](browse-fr.md#prompts)
 
 <a id="category-game"></a>
 
@@ -259,6 +259,337 @@
 </div><a href="https://x.com/Sweety06Ai"><div><sub>@Sweety06Ai</sub></div></a><a href="../usecases/fr/1315.md">Détails</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-1321"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/21400fd9586624.gif" alt="№ 1321" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Tenue de la pose · 12 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/Radokuro_game5"><div><sub>@Radokuro_game5</sub></div></a><a href="../usecases/fr/1321.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1335"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a26173ed69a352.gif" alt="№ 1335" width="100%">][mv-preview]
+
+<div>
+
+[<b>Face à la créat&#8203;ure · Métam&#8203;orpho&#8203;se</b>][mv-title]
+
+</div><a href="https://x.com/Richy_Rich_74"><div><sub>@Richy_Rich_74</sub></div></a><a href="../usecases/fr/1335.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1354"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/abd871344e664b.gif" alt="№ 1354" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Chang&#8203;ement d’angle · 12 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/Radokuro_game5"><div><sub>@Radokuro_game5</sub></div></a><a href="../usecases/fr/1354.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1361"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e6480ddcbbaca2.gif" alt="№ 1361" width="100%">][mv-preview]
+
+<div>
+
+[<b>Murs du châte&#8203;au · Rythme du combat · 20 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/alahmedse"><div><sub>@alahmedse</sub></div></a><a href="../usecases/fr/1361.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1387"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a067df694952ab.gif" alt="№ 1387" width="100%">][mv-preview]
+
+<div>
+
+[<b>Face à la créat&#8203;ure · Rythme du combat · 30 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/QuietEmbermind"><div><sub>@QuietEmbermind</sub></div></a><a href="../usecases/fr/1387.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1401"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f08ec5d8c05431.gif" alt="№ 1401" width="100%">][mv-preview]
+
+<div>
+
+[<b>Perso&#8203;nnage virtu&#8203;el · Chang&#8203;ement d’angle</b>][mv-title]
+
+</div><a href="https://x.com/Radokuro_game5"><div><sub>@Radokuro_game5</sub></div></a><a href="../usecases/fr/1401.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1409"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/40d8c1d53715f7.gif" alt="№ 1409" width="100%">][mv-preview]
+
+<div>
+
+[<b>Comba&#8203;ttant en armure · Rythme du combat · 38.2 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/yooyoyoy"><div><sub>@yooyoyoy</sub></div></a><a href="../usecases/fr/1409.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1452"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9a2fcaeab25f0c.gif" alt="№ 1452" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène du dragon · Rythme du combat · 28.3 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/bywind_art"><div><sub>@bywind_art</sub></div></a><a href="../usecases/fr/1452.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1453"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8f999e905b5239.gif" alt="№ 1453" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène du dragon · En plein vol</b>][mv-title]
+
+</div><a href="https://x.com/bywind_art"><div><sub>@bywind_art</sub></div></a><a href="../usecases/fr/1453.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1472"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b96faa0ea2c99f.gif" alt="№ 1472" width="100%">][mv-preview]
+
+<div>
+
+[<b>Partie en cours · Pas à pas · 60 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/luccacerf"><div><sub>@luccacerf</sub></div></a><a href="../usecases/fr/1472.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1487"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f518f6b661239f.gif" alt="№ 1487" width="100%">][mv-preview]
+
+<div>
+
+[<b>Comba&#8203;ttant en armure · Chang&#8203;ement d’angle</b>][mv-title]
+
+</div><a href="https://x.com/EdithDel_Carmen"><div><sub>@EdithDel_Carmen</sub></div></a><a href="../usecases/fr/1487.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1507"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7edcda7b812eaa.gif" alt="№ 1507" width="100%">][mv-preview]
+
+<div>
+
+[<b>En voitu&#8203;re · Pours&#8203;uite</b>][mv-title]
+
+</div><a href="https://x.com/MarcAstr0"><div><sub>@MarcAstr0</sub></div></a><a href="../usecases/fr/1507.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1508"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/77185bd69d9fd7.gif" alt="№ 1508" width="100%">][mv-preview]
+
+<div>
+
+[<b>Partie en cours · Rythme du combat · 29.1 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/mikewty"><div><sub>@mikewty</sub></div></a><a href="../usecases/fr/1508.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1614"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f13ce468587ba2.gif" alt="№ 1614" width="100%">][mv-preview]
+
+<div>
+
+[<b>Robe de soubr&#8203;ette · Rythme du combat · 15 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/sakuya398ai"><div><sub>@sakuya398ai</sub></div></a><a href="../usecases/fr/1614.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1705"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8b99d0d76ebab5.gif" alt="№ 1705" width="100%">][mv-preview]
+
+<div>
+
+[<b>Jour de course · Pours&#8203;uite · 10 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/ChateuPope"><div><sub>@ChateuPope</sub></div></a><a href="../usecases/fr/1705.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1741"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b0fdb74d403dd4.gif" alt="№ 1741" width="100%">][mv-preview]
+
+<div>
+
+[<b>Face à la créat&#8203;ure · Jeu de pas</b>][mv-title]
+
+</div><a href="https://x.com/konoisseur"><div><sub>@konoisseur</sub></div></a><a href="../usecases/fr/1741.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1744"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/73d9e11bd94b1d.gif" alt="№ 1744" width="100%">][mv-preview]
+
+<div>
+
+[<b>Partie en cours · Côte à côte · 60.3 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/condzxyz"><div><sub>@condzxyz</sub></div></a><a href="../usecases/fr/1744.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1749"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cedbfda507ea46.gif" alt="№ 1749" width="100%">][mv-preview]
+
+<div>
+
+[<b>Partie en cours · Encha&#8203;îneme&#8203;nt des plans</b>][mv-title]
+
+</div><a href="https://x.com/MortezaJel98825"><div><sub>@MortezaJel98825</sub></div></a><a href="../usecases/fr/1749.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1773"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ec21dc5e897688.gif" alt="№ 1773" width="100%">][mv-preview]
+
+<div>
+
+[<b>Paysa&#8203;ge urbain · Caméra mobile · 29.9 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/EarthasinHeav3n"><div><sub>@EarthasinHeav3n</sub></div></a><a href="../usecases/fr/1773.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1800"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4c5a9055722762.gif" alt="№ 1800" width="100%">][mv-preview]
+
+<div>
+
+[<b>Paysa&#8203;ge urbain · Pours&#8203;uite</b>][mv-title]
+
+</div><a href="https://x.com/zayan_ai"><div><sub>@zayan_ai</sub></div></a><a href="../usecases/fr/1800.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1841"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3e59ea80f68797.gif" alt="№ 1841" width="100%">][mv-preview]
+
+<div>
+
+[<b>Perso&#8203;nnage virtu&#8203;el · Accél&#8203;érati&#8203;on</b>][mv-title]
+
+</div><a href="https://x.com/condzxyz"><div><sub>@condzxyz</sub></div></a><a href="../usecases/fr/1841.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1864"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4265f358cd97a.gif" alt="№ 1864" width="100%">][mv-preview]
+
+<div>
+
+[<b>Paysa&#8203;ge urbain · Accél&#8203;érati&#8203;on · 9.6 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/mikewty"><div><sub>@mikewty</sub></div></a><a href="../usecases/fr/1864.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1874"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/02071983c86a3a.gif" alt="№ 1874" width="100%">][mv-preview]
+
+<div>
+
+[<b>Ruelle · Rythme du combat · 169.8 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/BebesBotanica"><div><sub>@BebesBotanica</sub></div></a><a href="../usecases/fr/1874.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1894"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/608e110e55fa6c.gif" alt="№ 1894" width="100%">][mv-preview]
+
+<div>
+
+[<b>Partie en cours · Rythme du combat · 60.1 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/lxd87257936"><div><sub>@lxd87257936</sub></div></a><a href="../usecases/fr/1894.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1899"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a5cd9b92ab484.gif" alt="№ 1899" width="100%">][mv-preview]
+
+<div>
+
+[<b>Face à la créat&#8203;ure · Pas à pas</b>][mv-title]
+
+</div><a href="https://x.com/laurgrowth"><div><sub>@laurgrowth</sub></div></a><a href="../usecases/fr/1899.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1921"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a3d4ebdb41fb84.gif" alt="№ 1921" width="100%">][mv-preview]
+
+<div>
+
+[<b>En forêt · Caméra mobile · 5 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/ademolabegone"><div><sub>@ademolabegone</sub></div></a><a href="../usecases/fr/1921.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1952"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b8e37976559835.gif" alt="№ 1952" width="100%">][mv-preview]
+
+<div>
+
+[<b>Comba&#8203;ttant en armure · Rythme du combat · 30 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/ninsuke_03"><div><sub>@ninsuke_03</sub></div></a><a href="../usecases/fr/1952.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1958"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9a54a5e6d407c6.gif" alt="№ 1958" width="100%">][mv-preview]
+
+<div>
+
+[<b>Face à la créat&#8203;ure · Jeu de regar&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/Blacktigger0071"><div><sub>@Blacktigger0071</sub></div></a><a href="../usecases/fr/1958.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1960"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/459956b3fae493.gif" alt="№ 1960" width="100%">][mv-preview]
+
+<div>
+
+[<b>Perso&#8203;nnage mécan&#8203;ique · Rythme du combat · 30 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/Shining_kazutaZ"><div><sub>@Shining_kazutaZ</sub></div></a><a href="../usecases/fr/1960.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1975"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d21f2a9381bac6.gif" alt="№ 1975" width="100%">][mv-preview]
+
+<div>
+
+[<b>Partie en cours · Rythme du combat · 20 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/mseymari_"><div><sub>@mseymari_</sub></div></a><a href="../usecases/fr/1975.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1996"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/73642df9590c7f.gif" alt="№ 1996" width="100%">][mv-preview]
+
+<div>
+
+[<b>Perso&#8203;nnage mécan&#8203;ique · Rythme du combat · 30 secon&#8203;des · @Shini&#8203;ng_kazut&#8203;aZ</b>][mv-title]
+
+</div><a href="https://x.com/Shining_kazutaZ"><div><sub>@Shining_kazutaZ</sub></div></a><a href="../usecases/fr/1996.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1997"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2f128c4eec5c98.gif" alt="№ 1997" width="100%">][mv-preview]
+
+<div>
+
+[<b>Duel de maque&#8203;ttes</b>][mv-title]
+
+</div><a href="https://x.com/Shining_kazutaZ"><div><sub>@Shining_kazutaZ</sub></div></a><a href="../usecases/fr/1997.md">Détails</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🎨 Animation et anime](gallery-animation-fr.md) · [Retour à la galerie](../README_fr.md#menu) · [🎵 Clips musicaux →](gallery-music-fr.md)

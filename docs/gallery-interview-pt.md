@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · **pt** · [ja](gallery-interview-ja.md) · [ko](gallery-interview-ko.md) · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (72)](browse-pt.md#comparisons) · [Instruções de geração completas (101)](browse-pt.md#prompts)
+[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (125)](browse-pt.md#comparisons) · [Instruções de geração completas (179)](browse-pt.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -217,7 +217,79 @@
 
 </div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/pt/914.md">Detalhes</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-1532"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93e827e947f1a3.gif" alt="№ 1532" width="100%">][mv-preview]
+
+<div>
+
+[<b>Cena de rua · Ao micro&#8203;fone · 61.8 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/Aykutuces"><div><sub>@Aykutuces</sub></div></a><a href="../usecases/pt/1532.md">Detalhes</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1669"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b711fff89b5a.gif" alt="№ 1669" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visual de moda · Fala</b>][mv-title]
+
+</div><a href="https://x.com/LukeAspley"><div><sub>@LukeAspley</sub></div></a><a href="../usecases/pt/1669.md">Detalhes</a>
+
+</td><td width="33%" valign="top"><a id="case-1671"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/57fa51e1631531.gif" alt="№ 1671" width="100%">][mv-preview]
+
+<div>
+
+[<b>Rosto em cena · Fala · 53.7 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/asmaldigital"><div><sub>@asmaldigital</sub></div></a><a href="../usecases/pt/1671.md">Detalhes</a>
+
+</td><td width="33%" valign="top"><a id="case-1706"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b002bed325467a.gif" alt="№ 1706" width="100%">][mv-preview]
+
+<div>
+
+[<b>Cena de rua · Ao micro&#8203;fone · 20 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/pt/1706.md">Detalhes</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1905"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a4f26020424418.gif" alt="№ 1905" width="100%">][mv-preview]
+
+<div>
+
+[<b>No palco · Fala</b>][mv-title]
+
+</div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/pt/1905.md">Detalhes</a>
+
+</td><td width="33%" valign="top"><a id="case-1955"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b5b342e1494e37.gif" alt="№ 1955" width="100%">][mv-preview]
+
+<div>
+
+[<b>No traba&#8203;lho · Fala · 30.8 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/FalconG_J"><div><sub>@FalconG_J</sub></div></a><a href="../usecases/pt/1955.md">Detalhes</a>
+
+</td><td width="33%" valign="top"><a id="case-1969"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/633f5c5675229c.gif" alt="№ 1969" width="100%">][mv-preview]
+
+<div>
+
+[<b>Um viden&#8203;te fala no diale&#8203;to de Kansai</b>][mv-title]
+
+</div><a href="https://x.com/osu7u"><div><sub>@osu7u</sub></div></a><a href="../usecases/pt/1969.md">Detalhes</a>
+
+</td></tr>
 </table>
 
 [← 🎵 Videoclipes](gallery-music-pt.md) · [Voltar à galeria](../README_pt.md#menu) · [📚 Tutoriais e divulgação científica →](gallery-tutorial-pt.md)

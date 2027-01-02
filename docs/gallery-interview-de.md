@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · [ja](gallery-interview-ja.md) · [ko](gallery-interview-ko.md) · **de** · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (72)](browse-de.md#comparisons) · [Vollständige Prompts (101)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (125)](browse-de.md#comparisons) · [Vollständige Prompts (179)](browse-de.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -217,7 +217,79 @@
 
 </div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/de/914.md">Details</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-1532"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/93e827e947f1a3.gif" alt="№ 1532" width="100%">][mv-preview]
+
+<div>
+
+[<b>Straß&#8203;ensze&#8203;ne · Am Mikro&#8203;fon · 61.8 Sekun&#8203;den</b>][mv-title]
+
+</div><a href="https://x.com/Aykutuces"><div><sub>@Aykutuces</sub></div></a><a href="../usecases/de/1532.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1669"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b711fff89b5a.gif" alt="№ 1669" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kleid&#8203;ung · Sprec&#8203;hszen&#8203;e</b>][mv-title]
+
+</div><a href="https://x.com/LukeAspley"><div><sub>@LukeAspley</sub></div></a><a href="../usecases/de/1669.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1671"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/57fa51e1631531.gif" alt="№ 1671" width="100%">][mv-preview]
+
+<div>
+
+[<b>Gesic&#8203;ht im Bild · Sprec&#8203;hszen&#8203;e · 53.7 Sekun&#8203;den</b>][mv-title]
+
+</div><a href="https://x.com/asmaldigital"><div><sub>@asmaldigital</sub></div></a><a href="../usecases/de/1671.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1706"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b002bed325467a.gif" alt="№ 1706" width="100%">][mv-preview]
+
+<div>
+
+[<b>Straß&#8203;ensze&#8203;ne · Am Mikro&#8203;fon · 20 Sekun&#8203;den</b>][mv-title]
+
+</div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/de/1706.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1905"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a4f26020424418.gif" alt="№ 1905" width="100%">][mv-preview]
+
+<div>
+
+[<b>Auf der Bühne · Sprec&#8203;hszen&#8203;e</b>][mv-title]
+
+</div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/de/1905.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1955"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b5b342e1494e37.gif" alt="№ 1955" width="100%">][mv-preview]
+
+<div>
+
+[<b>Bei der Arbeit · Sprec&#8203;hszen&#8203;e · 30.8 Sekun&#8203;den</b>][mv-title]
+
+</div><a href="https://x.com/FalconG_J"><div><sub>@FalconG_J</sub></div></a><a href="../usecases/de/1955.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1969"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/633f5c5675229c.gif" alt="№ 1969" width="100%">][mv-preview]
+
+<div>
+
+[<b>Ein Hells&#8203;eher im Kansai-Diale&#8203;kt</b>][mv-title]
+
+</div><a href="https://x.com/osu7u"><div><sub>@osu7u</sub></div></a><a href="../usecases/de/1969.md">Details</a>
+
+</td></tr>
 </table>
 
 [← 🎵 Musikvideos](gallery-music-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [📚 Anleitungen und Erklärvideos →](gallery-tutorial-de.md)

@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · **ja** · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · [zh-TW](gallery-drama-zh-TW.md) · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (72)](browse-ja.md#comparisons) · [プロンプト全文 (101)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (125)](browse-ja.md#comparisons) · [プロンプト全文 (179)](browse-ja.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -2201,7 +2201,854 @@
 
 </div><a href="https://x.com/RickyBabaTweets"><div><sub>@RickyBabaTweets</sub></div></a><a href="../usecases/ja/1303.md">詳細</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-1357"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3589ef10767827.gif" alt="№ 1357" width="100%">][mv-preview]
+
+<div>
+
+[<b>宮殿 · 角度の変化</b>][mv-title]
+
+</div><a href="https://x.com/paipiange"><div><sub>@paipiange</sub></div></a><a href="../usecases/ja/1357.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1375"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0a28244f0f03c6.gif" alt="№ 1375" width="100%">][mv-preview]
+
+<div>
+
+[<b>室内の一幕 · 二人の構図</b>][mv-title]
+
+</div><a href="https://x.com/tekari_m"><div><sub>@tekari_m</sub></div></a><a href="../usecases/ja/1375.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1388"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ef8a1a170a19cb.gif" alt="№ 1388" width="100%">][mv-preview]
+
+<div>
+
+[<b>森の中 · 視線の変化</b>][mv-title]
+
+</div><a href="https://x.com/Glitc_hStudio"><div><sub>@Glitc_hStudio</sub></div></a><a href="../usecases/ja/1388.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1390"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0de96e7844b61b.gif" alt="№ 1390" width="100%">][mv-preview]
+
+<div>
+
+[<b>バーの店内 · 登場の瞬間</b>][mv-title]
+
+</div><a href="https://x.com/LiaXO_singer"><div><sub>@LiaXO_singer</sub></div></a><a href="../usecases/ja/1390.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1398"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dcf6f4d44f9ca4.gif" alt="№ 1398" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · 二人の構図 · 150.8秒</b>][mv-title]
+
+</div><a href="https://x.com/EZheng66099"><div><sub>@EZheng66099</sub></div></a><a href="../usecases/ja/1398.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1416"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ce49d81e613450.gif" alt="№ 1416" width="100%">][mv-preview]
+
+<div>
+
+[<b>スマホ画面 · セリフの間</b>][mv-title]
+
+</div><a href="https://x.com/LordofShadow89"><div><sub>@LordofShadow89</sub></div></a><a href="../usecases/ja/1416.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1428"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/85a2d6e279f282.gif" alt="№ 1428" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · カットのつ&#8203;なぎ · 34.5秒</b>][mv-title]
+
+</div><a href="https://x.com/count3to1interr"><div><sub>@count3to1interr</sub></div></a><a href="../usecases/ja/1428.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1431"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/46fae0f809f5ca.gif" alt="№ 1431" width="100%">][mv-preview]
+
+<div>
+
+[<b>贈り物 · 二人の構図 · 60秒</b>][mv-title]
+
+</div><a href="https://x.com/fuuro_ito"><div><sub>@fuuro_ito</sub></div></a><a href="../usecases/ja/1431.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1448"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f92f77b3769b62.gif" alt="№ 1448" width="100%">][mv-preview]
+
+<div>
+
+[<b>怪物との遭遇 · カットのつ&#8203;なぎ</b>][mv-title]
+
+</div><a href="https://x.com/404_frames"><div><sub>@404_frames</sub></div></a><a href="../usecases/ja/1448.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1457"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/869da1ac29bd34.gif" alt="№ 1457" width="100%">][mv-preview]
+
+<div>
+
+[<b>仕事場 · 群像シーン</b>][mv-title]
+
+</div><a href="https://x.com/apple_tea_94"><div><sub>@apple_tea_94</sub></div></a><a href="../usecases/ja/1457.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1463"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/410f1a917be379.gif" alt="№ 1463" width="100%">][mv-preview]
+
+<div>
+
+[<b>街の風景 · カットのつ&#8203;なぎ · 64.3秒</b>][mv-title]
+
+</div><a href="https://x.com/second_bassoon"><div><sub>@second_bassoon</sub></div></a><a href="../usecases/ja/1463.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1464"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/57e2bf1a739875.gif" alt="№ 1464" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · 視線の変化 · 24.7秒</b>][mv-title]
+
+</div><a href="https://x.com/chatx_ai"><div><sub>@chatx_ai</sub></div></a><a href="../usecases/ja/1464.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1470"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1586b51a86f803.gif" alt="№ 1470" width="100%">][mv-preview]
+
+<div>
+
+[<b>顔のアップ · 視線の変化 · 30秒</b>][mv-title]
+
+</div><a href="https://x.com/ademolabegone"><div><sub>@ademolabegone</sub></div></a><a href="../usecases/ja/1470.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1478"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/118dc76f46921e.gif" alt="№ 1478" width="100%">][mv-preview]
+
+<div>
+
+[<b>仕事場 · セリフの間 · 43.7秒</b>][mv-title]
+
+</div><a href="https://x.com/yatmita43616"><div><sub>@yatmita43616</sub></div></a><a href="../usecases/ja/1478.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1493"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c5d70f3651a587.gif" alt="№ 1493" width="100%">][mv-preview]
+
+<div>
+
+[<b>雪景色 · 二人の構図 · 60秒</b>][mv-title]
+
+</div><a href="https://x.com/PixelAigc"><div><sub>@PixelAigc</sub></div></a><a href="../usecases/ja/1493.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1498"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2403875bb17783.gif" alt="№ 1498" width="100%">][mv-preview]
+
+<div>
+
+[<b>顔のアップ · 視線の変化 · 11秒</b>][mv-title]
+
+</div><a href="https://x.com/TonyBava"><div><sub>@TonyBava</sub></div></a><a href="../usecases/ja/1498.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1513"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ef819df1d389ac.gif" alt="№ 1513" width="100%">][mv-preview]
+
+<div>
+
+[<b>スマホ画面 · セリフの間 · 20秒</b>][mv-title]
+
+</div><a href="https://x.com/O_Emmanuel_"><div><sub>@O_Emmanuel_</sub></div></a><a href="../usecases/ja/1513.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1520"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d241f4ba0591e1.gif" alt="№ 1520" width="100%">][mv-preview]
+
+<div>
+
+[<b>森の中 · カットのつ&#8203;なぎ</b>][mv-title]
+
+</div><a href="https://x.com/TonyBava"><div><sub>@TonyBava</sub></div></a><a href="../usecases/ja/1520.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1542"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b5f1ba53a50aee.gif" alt="№ 1542" width="100%">][mv-preview]
+
+<div>
+
+[<b>顔のアップ · セリフの間 · 5秒</b>][mv-title]
+
+</div><a href="https://x.com/TonyBava"><div><sub>@TonyBava</sub></div></a><a href="../usecases/ja/1542.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1544"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8a6bf9eb87b26a.gif" alt="№ 1544" width="100%">][mv-preview]
+
+<div>
+
+[<b>駅の風景 · 加速の瞬間</b>][mv-title]
+
+</div><a href="https://x.com/TheoBuildsAI"><div><sub>@TheoBuildsAI</sub></div></a><a href="../usecases/ja/1544.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1546"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c410476083907a.gif" alt="№ 1546" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · 二人の構図 · 80.6秒</b>][mv-title]
+
+</div><a href="https://x.com/soundsof_echoes"><div><sub>@soundsof_echoes</sub></div></a><a href="../usecases/ja/1546.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1558"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7f6f0dbd3e9950.gif" alt="№ 1558" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · 攻防の間合い</b>][mv-title]
+
+</div><a href="https://x.com/AmirMosheAI"><div><sub>@AmirMosheAI</sub></div></a><a href="../usecases/ja/1558.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1561"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a2571b91ee617f.gif" alt="№ 1561" width="100%">][mv-preview]
+
+<div>
+
+[<b>夜の街 · セリフの間</b>][mv-title]
+
+</div><a href="https://x.com/ogzkblyhn"><div><sub>@ogzkblyhn</sub></div></a><a href="../usecases/ja/1561.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1574"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b9bf0a3cd93996.gif" alt="№ 1574" width="100%">][mv-preview]
+
+<div>
+
+[<b>『Blue Box』無線から聞&#8203;こえる子猫&#8203;の声</b>][mv-title]
+
+</div><a href="https://x.com/PromptSin"><div><sub>@PromptSin</sub></div></a><a href="../usecases/ja/1574.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1576"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/13b1ecf4e6c094.gif" alt="№ 1576" width="100%">][mv-preview]
+
+<div>
+
+[<b>顔のアップ · 二人の構図</b>][mv-title]
+
+</div><a href="https://x.com/morgoth_raven"><div><sub>@morgoth_raven</sub></div></a><a href="../usecases/ja/1576.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1587"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2334ff7e5c4057.gif" alt="№ 1587" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · カットのつ&#8203;なぎ · 32.3秒</b>][mv-title]
+
+</div><a href="https://x.com/du_zt523523523"><div><sub>@du_zt523523523</sub></div></a><a href="../usecases/ja/1587.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1604"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b748483606b9e0.gif" alt="№ 1604" width="100%">][mv-preview]
+
+<div>
+
+[<b>車の中 · カットのつ&#8203;なぎ</b>][mv-title]
+
+</div><a href="https://x.com/YuK1_Game"><div><sub>@YuK1_Game</sub></div></a><a href="../usecases/ja/1604.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1618"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3f3c8371a70e15.gif" alt="№ 1618" width="100%">][mv-preview]
+
+<div>
+
+[<b>宇宙空間 · セリフの間</b>][mv-title]
+
+</div><a href="https://x.com/Toy_Maestro"><div><sub>@Toy_Maestro</sub></div></a><a href="../usecases/ja/1618.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1622"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8a65168b9d416a.gif" alt="№ 1622" width="100%">][mv-preview]
+
+<div>
+
+[<b>顔のアップ · セリフの間 · 25秒 · @jymmy&#8203;elloc&#8203;o</b>][mv-title]
+
+</div><a href="https://x.com/jymmyelloco"><div><sub>@jymmyelloco</sub></div></a><a href="../usecases/ja/1622.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1624"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/feaf82ed236514.gif" alt="№ 1624" width="100%">][mv-preview]
+
+<div>
+
+[<b>幻想世界 · 変身の過程</b>][mv-title]
+
+</div><a href="https://x.com/CodeWithTamara"><div><sub>@CodeWithTamara</sub></div></a><a href="../usecases/ja/1624.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1634"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cdb115c13c9158.gif" alt="№ 1634" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · 群像シーン · 5秒</b>][mv-title]
+
+</div><a href="https://x.com/magicatastrophe"><div><sub>@magicatastrophe</sub></div></a><a href="../usecases/ja/1634.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1651"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a32f743d12731f.gif" alt="№ 1651" width="100%">][mv-preview]
+
+<div>
+
+[<b>仕事場 · セリフの間 · 74.5秒</b>][mv-title]
+
+</div><a href="https://x.com/MadeByEmdee"><div><sub>@MadeByEmdee</sub></div></a><a href="../usecases/ja/1651.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1655"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/55f489dd8418c1.gif" alt="№ 1655" width="100%">][mv-preview]
+
+<div>
+
+[<b>仕事場 · 攻防の間合い</b>][mv-title]
+
+</div><a href="https://x.com/xaiwind"><div><sub>@xaiwind</sub></div></a><a href="../usecases/ja/1655.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1657"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/74268b4304cafa.gif" alt="№ 1657" width="100%">][mv-preview]
+
+<div>
+
+[<b>室内の一幕 · 登場の瞬間 · 56.7秒</b>][mv-title]
+
+</div><a href="https://x.com/EhabAhmedtawfiq"><div><sub>@EhabAhmedtawfiq</sub></div></a><a href="../usecases/ja/1657.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1666"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7a87168b1e70d9.gif" alt="№ 1666" width="100%">][mv-preview]
+
+<div>
+
+[<b>宇宙空間 · カットのつ&#8203;なぎ · 56秒</b>][mv-title]
+
+</div><a href="https://x.com/lopez_gillopez"><div><sub>@lopez_gillopez</sub></div></a><a href="../usecases/ja/1666.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1685"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/566e939d5d10e6.gif" alt="№ 1685" width="100%">][mv-preview]
+
+<div>
+
+[<b>大海原 · 登場の瞬間</b>][mv-title]
+
+</div><a href="https://x.com/JingnaC7451"><div><sub>@JingnaC7451</sub></div></a><a href="../usecases/ja/1685.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1714"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1143840c45e2cc.gif" alt="№ 1714" width="100%">][mv-preview]
+
+<div>
+
+[<b>仕事場 · セリフの間 · 33.7秒</b>][mv-title]
+
+</div><a href="https://x.com/runwayml"><div><sub>@runwayml</sub></div></a><a href="../usecases/ja/1714.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1721"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2de767a3985b96.gif" alt="№ 1721" width="100%">][mv-preview]
+
+<div>
+
+[<b>海辺 · 視線の変化</b>][mv-title]
+
+</div><a href="https://x.com/morningfznl1"><div><sub>@morningfznl1</sub></div></a><a href="../usecases/ja/1721.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1725"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e5a2d1e4fcd213.gif" alt="№ 1725" width="100%">][mv-preview]
+
+<div>
+
+[<b>顔のアップ · 視線の変化 · 25秒</b>][mv-title]
+
+</div><a href="https://x.com/ai_artworkgen"><div><sub>@ai_artworkgen</sub></div></a><a href="../usecases/ja/1725.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1728"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bcf3f918816b03.gif" alt="№ 1728" width="100%">][mv-preview]
+
+<div>
+
+[<b>大海原 · カットのつ&#8203;なぎ · 166秒</b>][mv-title]
+
+</div><a href="https://x.com/CuriousRefuge"><div><sub>@CuriousRefuge</sub></div></a><a href="../usecases/ja/1728.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1729"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a26b06692c4d16.gif" alt="№ 1729" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · 歩み · 66秒</b>][mv-title]
+
+</div><a href="https://x.com/TomLikesRobots"><div><sub>@TomLikesRobots</sub></div></a><a href="../usecases/ja/1729.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1736"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bb6f22143316bb.gif" alt="№ 1736" width="100%">][mv-preview]
+
+<div>
+
+[<b>ローマの街 · 視線の変化</b>][mv-title]
+
+</div><a href="https://x.com/DtheW1995"><div><sub>@DtheW1995</sub></div></a><a href="../usecases/ja/1736.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1743"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8e4ef63f40f79e.gif" alt="№ 1743" width="100%">][mv-preview]
+
+<div>
+
+[<b>仕事場 · カットのつ&#8203;なぎ · 515.2秒</b>][mv-title]
+
+</div><a href="https://x.com/stinkycubert"><div><sub>@stinkycubert</sub></div></a><a href="../usecases/ja/1743.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1748"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e2322111a18afc.gif" alt="№ 1748" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · 攻防の間合い · 25秒</b>][mv-title]
+
+</div><a href="https://x.com/ariefkurniaDL"><div><sub>@ariefkurniaDL</sub></div></a><a href="../usecases/ja/1748.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1762"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/35784d8837dcda.gif" alt="№ 1762" width="100%">][mv-preview]
+
+<div>
+
+[<b>店内 · カットのつ&#8203;なぎ</b>][mv-title]
+
+</div><a href="https://x.com/bschspace"><div><sub>@bschspace</sub></div></a><a href="../usecases/ja/1762.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1765"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c0b762820c60f3.gif" alt="№ 1765" width="100%">][mv-preview]
+
+<div>
+
+[<b>怪物との遭遇 · 攻防の間合い · 30秒 · @amie1906_</b>][mv-title]
+
+</div><a href="https://x.com/amie1906_"><div><sub>@amie1906_</sub></div></a><a href="../usecases/ja/1765.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1768"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f2c993c81b6a34.gif" alt="№ 1768" width="100%">][mv-preview]
+
+<div>
+
+[<b>夜の街 · セリフの間 · 25秒</b>][mv-title]
+
+</div><a href="https://x.com/ai_artworkgen"><div><sub>@ai_artworkgen</sub></div></a><a href="../usecases/ja/1768.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1777"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b1d7362bf7de6b.gif" alt="№ 1777" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · 二人の構図 · 15秒</b>][mv-title]
+
+</div><a href="https://x.com/shimetuki"><div><sub>@shimetuki</sub></div></a><a href="../usecases/ja/1777.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1778"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/01ef65df42ca07.gif" alt="№ 1778" width="100%">][mv-preview]
+
+<div>
+
+[<b>窓辺 · 角度の変化</b>][mv-title]
+
+</div><a href="https://x.com/Junomuseai"><div><sub>@Junomuseai</sub></div></a><a href="../usecases/ja/1778.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1781"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b51c92439931a8.gif" alt="№ 1781" width="100%">][mv-preview]
+
+<div>
+
+[<b>室内の一幕 · 登場の瞬間 · 118.5秒</b>][mv-title]
+
+</div><a href="https://x.com/alsoguppyme_"><div><sub>@alsoguppyme_</sub></div></a><a href="../usecases/ja/1781.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1784"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7cb6a20a3374c1.gif" alt="№ 1784" width="100%">][mv-preview]
+
+<div>
+
+[<b>宇宙空間 · 涙ぐむ表情</b>][mv-title]
+
+</div><a href="https://x.com/maxescu"><div><sub>@maxescu</sub></div></a><a href="../usecases/ja/1784.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1809"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/70cc5239d06c7f.gif" alt="№ 1809" width="100%">][mv-preview]
+
+<div>
+
+[<b>宇宙空間 · カットのつ&#8203;なぎ · 34.5秒</b>][mv-title]
+
+</div><a href="https://x.com/tamiliscript"><div><sub>@tamiliscript</sub></div></a><a href="../usecases/ja/1809.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1821"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cd15163ea13f56.gif" alt="№ 1821" width="100%">][mv-preview]
+
+<div>
+
+[<b>宇宙空間 · カットのつ&#8203;なぎ · 30秒</b>][mv-title]
+
+</div><a href="https://x.com/zeng_wt"><div><sub>@zeng_wt</sub></div></a><a href="../usecases/ja/1821.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1828"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/436a268fabb8cc.gif" alt="№ 1828" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · 二人の構図 · 29.5秒</b>][mv-title]
+
+</div><a href="https://x.com/AtmostAI"><div><sub>@AtmostAI</sub></div></a><a href="../usecases/ja/1828.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1832"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cc15e1c4a3de3f.gif" alt="№ 1832" width="100%">][mv-preview]
+
+<div>
+
+[<b>宇宙空間 · 飛行シーン · 45秒</b>][mv-title]
+
+</div><a href="https://x.com/CheungWaiPan5"><div><sub>@CheungWaiPan5</sub></div></a><a href="../usecases/ja/1832.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1836"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c93bdc9d181c62.gif" alt="№ 1836" width="100%">][mv-preview]
+
+<div>
+
+[<b>スマホ画面 · セリフの間 · 90秒</b>][mv-title]
+
+</div><a href="https://x.com/woleswoosh"><div><sub>@woleswoosh</sub></div></a><a href="../usecases/ja/1836.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1853"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/793dc0d6fd7052.gif" alt="№ 1853" width="100%">][mv-preview]
+
+<div>
+
+[<b>音楽シーン · カットのつ&#8203;なぎ · 92.7秒</b>][mv-title]
+
+</div><a href="https://x.com/second_bassoon"><div><sub>@second_bassoon</sub></div></a><a href="../usecases/ja/1853.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1854"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bc3cb5ee683953.gif" alt="№ 1854" width="100%">][mv-preview]
+
+<div>
+
+[<b>ベッドサイド · 二人の構図</b>][mv-title]
+
+</div><a href="https://x.com/simulart"><div><sub>@simulart</sub></div></a><a href="../usecases/ja/1854.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1861"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0602d729998d23.gif" alt="№ 1861" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · 群像シーン · 215秒</b>][mv-title]
+
+</div><a href="https://x.com/Boro_gpt"><div><sub>@Boro_gpt</sub></div></a><a href="../usecases/ja/1861.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1863"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90fd7561924660.gif" alt="№ 1863" width="100%">][mv-preview]
+
+<div>
+
+[<b>贈り物 · カットのつ&#8203;なぎ · 39.8秒</b>][mv-title]
+
+</div><a href="https://x.com/alexnazarov_ai"><div><sub>@alexnazarov_ai</sub></div></a><a href="../usecases/ja/1863.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1869"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d02e453da09f61.gif" alt="№ 1869" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · 二人の構図 · 20秒</b>][mv-title]
+
+</div><a href="https://x.com/O_Emmanuel_"><div><sub>@O_Emmanuel_</sub></div></a><a href="../usecases/ja/1869.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1870"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/659d7023e00a19.gif" alt="№ 1870" width="100%">][mv-preview]
+
+<div>
+
+[<b>雪景色 · セリフの間 · 30秒</b>][mv-title]
+
+</div><a href="https://x.com/marco_a_b_c"><div><sub>@marco_a_b_c</sub></div></a><a href="../usecases/ja/1870.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1873"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/463a8432bc0da5.gif" alt="№ 1873" width="100%">][mv-preview]
+
+<div>
+
+[<b>空の上 · 登場の瞬間</b>][mv-title]
+
+</div><a href="https://x.com/Boro_gpt"><div><sub>@Boro_gpt</sub></div></a><a href="../usecases/ja/1873.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1882"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6726d830f2c630.gif" alt="№ 1882" width="100%">][mv-preview]
+
+<div>
+
+[<b>衣装 · 二人の構図</b>][mv-title]
+
+</div><a href="https://x.com/alexnazarov_ai"><div><sub>@alexnazarov_ai</sub></div></a><a href="../usecases/ja/1882.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1884"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8656db0b8f4b52.gif" alt="№ 1884" width="100%">][mv-preview]
+
+<div>
+
+[<b>庭の風景 · 歩み</b>][mv-title]
+
+</div><a href="https://x.com/KishenArt"><div><sub>@KishenArt</sub></div></a><a href="../usecases/ja/1884.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1891"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6ddcef68e2bbc0.gif" alt="№ 1891" width="100%">][mv-preview]
+
+<div>
+
+[<b>練習風景 · 攻防の間合い</b>][mv-title]
+
+</div><a href="https://x.com/BDFrankHoubre"><div><sub>@BDFrankHoubre</sub></div></a><a href="../usecases/ja/1891.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1897"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/91cf2100493ba2.gif" alt="№ 1897" width="100%">][mv-preview]
+
+<div>
+
+[<b>車の中 · カットのつ&#8203;なぎ · 32.5秒</b>][mv-title]
+
+</div><a href="https://x.com/ikaripress"><div><sub>@ikaripress</sub></div></a><a href="../usecases/ja/1897.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1907"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d722963a342612.gif" alt="№ 1907" width="100%">][mv-preview]
+
+<div>
+
+[<b>室内の一幕 · カットのつ&#8203;なぎ · 143.2秒</b>][mv-title]
+
+</div><a href="https://x.com/Boro_gpt"><div><sub>@Boro_gpt</sub></div></a><a href="../usecases/ja/1907.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1911"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ccc47d4ae19f16.gif" alt="№ 1911" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · マイクの前で · 39.8秒</b>][mv-title]
+
+</div><a href="https://x.com/alexnazarov_ai"><div><sub>@alexnazarov_ai</sub></div></a><a href="../usecases/ja/1911.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1919"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e696aa5e4e901b.gif" alt="№ 1919" width="100%">][mv-preview]
+
+<div>
+
+[<b>ローマの街 · 涙ぐむ表情</b>][mv-title]
+
+</div><a href="https://x.com/DtheW1995"><div><sub>@DtheW1995</sub></div></a><a href="../usecases/ja/1919.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1922"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8b9169153efef5.gif" alt="№ 1922" width="100%">][mv-preview]
+
+<div>
+
+[<b>夜の街 · セリフの間 · 15秒</b>][mv-title]
+
+</div><a href="https://x.com/DeepWhiteAI"><div><sub>@DeepWhiteAI</sub></div></a><a href="../usecases/ja/1922.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1923"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/aa817752db8537.gif" alt="№ 1923" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · 角度の変化 · 15秒</b>][mv-title]
+
+</div><a href="https://x.com/DeepWhiteAI"><div><sub>@DeepWhiteAI</sub></div></a><a href="../usecases/ja/1923.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1940"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ea68afa5c20b8f.gif" alt="№ 1940" width="100%">][mv-preview]
+
+<div>
+
+[<b>室内の一幕 · 角度の変化 · 10秒</b>][mv-title]
+
+</div><a href="https://x.com/kawaii_chikyugi"><div><sub>@kawaii_chikyugi</sub></div></a><a href="../usecases/ja/1940.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1949"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b294bf04642f4d.gif" alt="№ 1949" width="100%">][mv-preview]
+
+<div>
+
+[<b>食卓 · カットのつ&#8203;なぎ · 30秒</b>][mv-title]
+
+</div><a href="https://x.com/irekawarimaniax"><div><sub>@irekawarimaniax</sub></div></a><a href="../usecases/ja/1949.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1951"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/630a2489bd00f1.gif" alt="№ 1951" width="100%">][mv-preview]
+
+<div>
+
+[<b>宇宙空間 · 歩み</b>][mv-title]
+
+</div><a href="https://x.com/Aqib__786Ai"><div><sub>@Aqib__786Ai</sub></div></a><a href="../usecases/ja/1951.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-1981"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2f75812c55b256.gif" alt="№ 1981" width="100%">][mv-preview]
+
+<div>
+
+[<b>ケーキ · 最初のひと口 · 36.2秒</b>][mv-title]
+
+</div><a href="https://x.com/Distribea"><div><sub>@Distribea</sub></div></a><a href="../usecases/ja/1981.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2007"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/74e71eb14d6b57.gif" alt="№ 2007" width="100%">][mv-preview]
+
+<div>
+
+[<b>街の風景 · 加速の瞬間 · 90秒</b>][mv-title]
+
+</div><a href="https://x.com/yourPlugAI"><div><sub>@yourPlugAI</sub></div></a><a href="../usecases/ja/2007.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-2008"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e732d7b8f452b2.gif" alt="№ 2008" width="100%">][mv-preview]
+
+<div>
+
+[<b>夜の街 · カットのつ&#8203;なぎ · 9秒</b>][mv-title]
+
+</div><a href="https://x.com/Goldym_30"><div><sub>@Goldym_30</sub></div></a><a href="../usecases/ja/2008.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-2010"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a35202da25630a.gif" alt="№ 2010" width="100%">][mv-preview]
+
+<div>
+
+[<b>学校生活 · 二人の構図</b>][mv-title]
+
+</div><a href="https://x.com/MADCREATE_AI"><div><sub>@MADCREATE_AI</sub></div></a><a href="../usecases/ja/2010.md">詳細</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2025"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/96503fd9ef7703.gif" alt="№ 2025" width="100%">][mv-preview]
+
+<div>
+
+[<b>宮殿 · 視点の移動 · 30.1秒</b>][mv-title]
+
+</div><a href="https://x.com/shimis_88"><div><sub>@shimis_88</sub></div></a><a href="../usecases/ja/2025.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-2068"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/61f992447f06ba.gif" alt="№ 2068" width="100%">][mv-preview]
+
+<div>
+
+[<b>森の中 · 追跡シーン · 25秒</b>][mv-title]
+
+</div><a href="https://x.com/genryu_kentarou"><div><sub>@genryu_kentarou</sub></div></a><a href="../usecases/ja/2068.md">詳細</a>
+
+</td><td width="33%" valign="top"><a id="case-2087"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5de9a57d9317be.gif" alt="№ 2087" width="100%">][mv-preview]
+
+<div>
+
+[<b>蒸気の街の&#8203;帰り道</b>][mv-title]
+
+</div><a href="https://x.com/MADCREATE_AI"><div><sub>@MADCREATE_AI</sub></div></a><a href="../usecases/ja/2087.md">詳細</a>
+
+</td></tr>
 </table>
 
 [← 📱 SNS向けショート動画](gallery-social-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [🎨 アニメ制作 →](gallery-animation-ja.md)

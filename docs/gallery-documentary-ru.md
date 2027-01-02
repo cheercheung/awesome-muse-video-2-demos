@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (72)](browse-ru.md#comparisons) · [Полные промпты (101)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (125)](browse-ru.md#comparisons) · [Полные промпты (179)](browse-ru.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -361,6 +361,161 @@
 [<b>Замок · В полёте</b>][mv-title]
 
 </div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/ru/1297.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1328"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f20e7cb5604956.gif" alt="№ 1328" width="100%">][mv-preview]
+
+<div>
+
+[<b>В лесу · Погоня · 20 с</b>][mv-title]
+
+</div><a href="https://x.com/trathpai"><div><sub>@trathpai</sub></div></a><a href="../usecases/ru/1328.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1367"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/75a1b13dbc7df9.gif" alt="№ 1367" width="100%">][mv-preview]
+
+<div>
+
+[<b>У дворца · В полёте</b>][mv-title]
+
+</div><a href="https://x.com/johnson428"><div><sub>@johnson428</sub></div></a><a href="../usecases/ru/1367.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1521"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8937bbed411442.gif" alt="№ 1521" width="100%">][mv-preview]
+
+<div>
+
+[<b>Iron Dust в пусты&#8203;не</b>][mv-title]
+
+</div><a href="https://x.com/diecorpo"><div><sub>@diecorpo</sub></div></a><a href="../usecases/ru/1521.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1535"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fb9bd70887e60c.gif" alt="№ 1535" width="100%">][mv-preview]
+
+<div>
+
+[<b>В откры&#8203;том море · Движе&#8203;ние камеры</b>][mv-title]
+
+</div><a href="https://x.com/DanielAtik"><div><sub>@DanielAtik</sub></div></a><a href="../usecases/ru/1535.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1571"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/03a921b7b3a157.gif" alt="№ 1571" width="100%">][mv-preview]
+
+<div>
+
+[<b>За столом · Движе&#8203;ние камеры · 8 с</b>][mv-title]
+
+</div><a href="https://x.com/Tungskenichi"><div><sub>@Tungskenichi</sub></div></a><a href="../usecases/ru/1571.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1575"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/26d6ef117f0d3c.gif" alt="№ 1575" width="100%">][mv-preview]
+
+<div>
+
+[<b>В космо&#8203;се · Движе&#8203;ние камеры</b>][mv-title]
+
+</div><a href="https://x.com/count3to1interr"><div><sub>@count3to1interr</sub></div></a><a href="../usecases/ru/1575.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1577"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/45d8b86cc2271e.gif" alt="№ 1577" width="100%">][mv-preview]
+
+<div>
+
+[<b>В лесу · Смена планов · 10 с</b>][mv-title]
+
+</div><a href="https://x.com/quietpartsx"><div><sub>@quietpartsx</sub></div></a><a href="../usecases/ru/1577.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1589"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8468d5325e850b.gif" alt="№ 1589" width="100%">][mv-preview]
+
+<div>
+
+[<b>Город&#8203;ской пейзаж · Смена планов · 71.4 с</b>][mv-title]
+
+</div><a href="https://x.com/AlFaris_ai"><div><sub>@AlFaris_ai</sub></div></a><a href="../usecases/ru/1589.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1716"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3e253472964268.gif" alt="№ 1716" width="100%">][mv-preview]
+
+<div>
+
+[<b>В откры&#8203;том море · Движе&#8203;ние камеры · 10 с</b>][mv-title]
+
+</div><a href="https://x.com/quietpartsx"><div><sub>@quietpartsx</sub></div></a><a href="../usecases/ru/1716.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1787"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3bdef72db1bc3f.gif" alt="№ 1787" width="100%">][mv-preview]
+
+<div>
+
+[<b>Желез&#8203;ная дорога · Движе&#8203;ние камеры · 12 с</b>][mv-title]
+
+</div><a href="https://x.com/SzymonRybus"><div><sub>@SzymonRybus</sub></div></a><a href="../usecases/ru/1787.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1844"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/27f51787e4b578.gif" alt="№ 1844" width="100%">][mv-preview]
+
+<div>
+
+[<b>На воде · Прыжок и призе&#8203;млени&#8203;е · 5 с</b>][mv-title]
+
+</div><a href="https://x.com/video_router"><div><sub>@video_router</sub></div></a><a href="../usecases/ru/1844.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1906"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/decd69854814f3.gif" alt="№ 1906" width="100%">][mv-preview]
+
+<div>
+
+[<b>В лесу · Ритм боя · 244.2 с</b>][mv-title]
+
+</div><a href="https://x.com/the_photino"><div><sub>@the_photino</sub></div></a><a href="../usecases/ru/1906.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1959"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/aa3386a7f128d6.gif" alt="№ 1959" width="100%">][mv-preview]
+
+<div>
+
+[<b>Горный пейзаж · В полёте · 28.7 с</b>][mv-title]
+
+</div><a href="https://x.com/dgenvisual"><div><sub>@dgenvisual</sub></div></a><a href="../usecases/ru/1959.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1977"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b837fddca01938.gif" alt="№ 1977" width="100%">][mv-preview]
+
+<div>
+
+[<b>У моря · Двое в кадре</b>][mv-title]
+
+</div><a href="https://x.com/ryanjsimpson"><div><sub>@ryanjsimpson</sub></div></a><a href="../usecases/ru/1977.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-2057"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/43a5062c2cefbe.gif" alt="№ 2057" width="100%">][mv-preview]
+
+<div>
+
+[<b>На велос&#8203;ипеде мимо цвету&#8203;щих вишен</b>][mv-title]
+
+</div><a href="https://x.com/Shinichi_NEB"><div><sub>@Shinichi_NEB</sub></div></a><a href="../usecases/ru/2057.md">Детали</a>
 
 </td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
