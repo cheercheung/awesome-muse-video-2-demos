@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (35)](browse-ru.md#comparisons) · [Полные промпты (55)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (35)](browse-ru.md#comparisons) · [Полные промпты (56)](browse-ru.md#prompts)
 
 <a id="category-documentary"></a>
 

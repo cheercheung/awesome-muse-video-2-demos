@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · **tr** · [zh-TW](gallery-game-zh-TW.md) · [zh-CN](gallery-game-zh-CN.md) · [ru](gallery-game-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (35)](browse-tr.md#comparisons) · [Tam istemler (55)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (35)](browse-tr.md#comparisons) · [Tam istemler (56)](browse-tr.md#prompts)
 
 <a id="category-game"></a>
 

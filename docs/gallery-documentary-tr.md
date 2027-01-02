@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · **tr** · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (35)](browse-tr.md#comparisons) · [Tam istemler (55)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (35)](browse-tr.md#comparisons) · [Tam istemler (56)](browse-tr.md#prompts)
 
 <a id="category-documentary"></a>
 

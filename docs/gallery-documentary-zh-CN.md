@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · **zh-CN** · [ru](gallery-documentary-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (35)](browse-zh-CN.md#comparisons) · [完整提示词 (55)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (35)](browse-zh-CN.md#comparisons) · [完整提示词 (56)](browse-zh-CN.md#prompts)
 
 <a id="category-documentary"></a>
 

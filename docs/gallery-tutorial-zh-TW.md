@@ -4,7 +4,7 @@
 
 [en](gallery-tutorial-en.md) · [es](gallery-tutorial-es.md) · [pt](gallery-tutorial-pt.md) · [ja](gallery-tutorial-ja.md) · [ko](gallery-tutorial-ko.md) · [de](gallery-tutorial-de.md) · [fr](gallery-tutorial-fr.md) · [tr](gallery-tutorial-tr.md) · **zh-TW** · [zh-CN](gallery-tutorial-zh-CN.md) · [ru](gallery-tutorial-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (35)](browse-zh-TW.md#comparisons) · [完整提示詞 (55)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (35)](browse-zh-TW.md#comparisons) · [完整提示詞 (56)](browse-zh-TW.md#prompts)
 
 <a id="category-tutorial"></a>
 
@@ -155,7 +155,17 @@
 
 </div><a href="https://x.com/ccb117117"><div><sub>@ccb117117</sub></div></a><a href="../usecases/zh-TW/868.md">詳情</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-901"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.gif" alt="№ 901" width="100%">][mv-preview]
+
+<div>
+
+[<b>白貓跑過屋頂，鏡頭怎麼安排</b>][mv-title]
+
+</div><a href="https://x.com/0xluffy_eth"><div><sub>@0xluffy_eth</sub></div></a><a href="../usecases/zh-TW/901.md">詳情</a>
+
+</td></tr>
 </table>
 
 [← 🎙️ 訪談與播報](gallery-interview-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [🏛️ 紀錄片與歷史重現 →](gallery-documentary-zh-TW.md)

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "model": "Muse Video 2",
   "updated_at": "2027-01-02",
-  "expected_public_visual_count": 978,
+  "expected_public_visual_count": 985,
   "items": [
     {
       "id": "x-2133602561181856024",
@@ -22626,6 +22626,49 @@
         "dialogue",
         "action"
       ]
+    },
+    {
+      "id": "x-2139153505139237307",
+      "title": "Planning a rooftop run for a white cat",
+      "takeaway": "Watch the camera track the cat across the tiles and settle as the cat stops to face the sunset.",
+      "body_notes": "The ten-second Muse Video 2 clip opens a tutorial on planning a shot. The six sheets cover camera moves, timing and how to revise the ending. The Chinese prompt below asks an assistant to plan the scene. The English example on sheet five illustrates the format. The author did not publish the exact English prompt used for the clip.",
+      "date": "2027-01-02",
+      "source_url": "https://x.com/0xluffy_eth/status/2139153505139237307",
+      "source_urls": [
+        "https://x.com/0xluffy_eth/status/2139153505139237307",
+        "https://x.com/0xluffy_eth/status/2139153507395768322",
+        "https://x.com/0xluffy_eth/status/2139153511254552984",
+        "https://x.com/0xluffy_eth/status/2139153513959899328"
+      ],
+      "dedup_key": "https://x.com/0xluffy_eth/status/2139153505139237307",
+      "category": "category-tutorial",
+      "content_file": "usecases/901.md",
+      "public_number": 901,
+      "type": "Tutorial",
+      "author_handle": "0xluffy_eth",
+      "author_url": "https://x.com/0xluffy_eth",
+      "media_type": "video",
+      "gallery_preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.mp4"
+        }
+      ],
+      "image_urls": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9e9c098bb65599.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3cc5cf86ee078f.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b7e7214789af1b.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d2c169bb354560.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bbd1be08994f25.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/73db3d61f23114.jpg"
+      ],
+      "expected_public_visual_count": 7,
+      "comparison": false,
+      "tags": [],
+      "prompt": "你是专业导演。我用一行字告诉你想拍的视频，请按 Muse Video 2 不容易翻车的方式做演出设计。这次只做文字设计。我明确提出之前，不要生成视频。\n\n（在这里用一行字写下想拍的视频。例如：傍晚的东京，一只白猫沿着屋顶跑过去，要有电影感。）\n\n从下面 36 项里，只挑这条视频需要的来设计。不要全部堆上。互相矛盾的指定要避开，并排出优先顺序。\n\n【基本 5 项，必须设计】\n1. 每秒在干什么\n2. 镜头：位置、角度、什么在动、什么不动\n3. 禁止事项：先列出来方便检查，写进生成指令时改成想看到的样子\n4. 声音：环境声、效果声。不要对白或背景音乐，要写明\n5. 开头画面和结尾画面，两段怎么接\n\n【画面】\n6. 一个镜头只做一件事\n7. 角色固定：位置、大小、服装、表情\n8. 光和颜色：时间、冷暖、鲜艳程度\n9. 速度有快有慢\n10. 画面比例：16:9、9:16、4:3、3:4、1:1、21:9\n11. 避免乱生成文字和标志\n12. 构图\n13. 背景疏密和颜色对比\n14. 质感和空气感\n\n【动作】\n15. 物理：重力、加速、头发和衣服怎么动\n16. 视线和表情\n17. 纵深：前景、中间、远景\n18. 镜头：广角、望远、背景虚实\n\n【开工前】\n19. 开头 1 秒抓住人\n20. 不要照抄参考片\n21. 需要循环时才做循环\n22. 分镜：每个镜头和秒数\n23. 要不要角色参考图，包括先用 Muse Image 2 做\n24. 需要时先做大约 4 秒试拍\n25. 合格标准\n26. 好版本怎么留下来\n27. 生成次数怎么分配，给修改留余量\n28. 记下提示词\n\n【收尾】\n29. 两段怎么接\n30. 颜色统一\n31. 清晰度和流畅度：按 720p、每秒 24 帧，后期再处理\n32. 声音对齐和音量平衡\n33. 封面和发布准备\n34. 检查脸、手、衣服、声音错位\n35. 用手机看一遍\n36. 记下别人的反应\n\n【请交出】\n1. 演出设计摘要：选了哪些项、为什么，写短\n2. 分镜表：镜头编号、秒数、内容、镜头、声音\n3. 每个镜头一段能直接粘贴的英文生成提示词\n4. 禁止事项清单，方便检查\n5. 合格标准清单\n6. 开头 5 分钟先做什么\n\n【注意】\n· 我指定的题材、动作、世界观优先\n· 不要擅自加我没要的东西\n· 禁止事项先列出来方便检查，写进画面生成指令时尽量改成想看到的样子\n· 不要对白或音乐时要写明\n· 同一个镜头里的时间安排，不要拆成几次生成\n· 生成提示词里只写画面和声音。剪辑、发布准备、次数管理另外说明\n· 译成英文时，专有名词和台词原文、所用语言保持不变\n· 不清楚就只问我 1 个问题。能不问就继续\n· 判断要不要先试拍。不需要就直接建议正式做\n· 这次只做文字设计。我明确提出之前，不要生成视频。",
+      "prompt_sha256": "6101ca94785b1a6c004cc2b435ca0d65eb96267a85265522a4ba142691655355",
+      "prompt_source": "post"
     },
     {
       "id": "x-2133382600681209881",

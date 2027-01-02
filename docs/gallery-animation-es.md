@@ -4,7 +4,7 @@
 
 [en](gallery-animation-en.md) · **es** · [pt](gallery-animation-pt.md) · [ja](gallery-animation-ja.md) · [ko](gallery-animation-ko.md) · [de](gallery-animation-de.md) · [fr](gallery-animation-fr.md) · [tr](gallery-animation-tr.md) · [zh-TW](gallery-animation-zh-TW.md) · [zh-CN](gallery-animation-zh-CN.md) · [ru](gallery-animation-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (35)](browse-es.md#comparisons) · [Instrucciones de generación completas (55)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (35)](browse-es.md#comparisons) · [Instrucciones de generación completas (56)](browse-es.md#prompts)
 
 <a id="category-animation"></a>
 

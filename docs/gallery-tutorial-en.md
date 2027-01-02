@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-tutorial-es.md) · [pt](gallery-tutorial-pt.md) · [ja](gallery-tutorial-ja.md) · [ko](gallery-tutorial-ko.md) · [de](gallery-tutorial-de.md) · [fr](gallery-tutorial-fr.md) · [tr](gallery-tutorial-tr.md) · [zh-TW](gallery-tutorial-zh-TW.md) · [zh-CN](gallery-tutorial-zh-CN.md) · [ru](gallery-tutorial-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (55)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (56)](browse-en.md#prompts)
 
 <a id="category-tutorial"></a>
 
@@ -155,7 +155,17 @@
 
 </div><a href="https://x.com/ccb117117"><div><sub>@ccb117117</sub></div></a><a href="../usecases/868.md">Details</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-901"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.gif" alt="№ 901" width="100%">][mv-preview]
+
+<div>
+
+[<b>Plann&#8203;ing a rooft&#8203;op run for a white cat</b>][mv-title]
+
+</div><a href="https://x.com/0xluffy_eth"><div><sub>@0xluffy_eth</sub></div></a><a href="../usecases/901.md">Details</a>
+
+</td></tr>
 </table>
 
 [← 🎙️ Interviews and news](gallery-interview-en.md) · [Back to gallery](../README.md#menu) · [🏛️ Documentaries and historical reenactments →](gallery-documentary-en.md)

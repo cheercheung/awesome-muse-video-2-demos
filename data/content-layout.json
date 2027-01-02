@@ -13603,6 +13603,32 @@
       "prompt_sha256": null
     },
     {
+      "number": 901,
+      "category": "category-tutorial",
+      "slug": "901",
+      "source": "https://x.com/0xluffy_eth/status/2139153505139237307",
+      "author": "https://x.com/0xluffy_eth",
+      "handle": "0xluffy_eth",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9e9c098bb65599.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3cc5cf86ee078f.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b7e7214789af1b.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d2c169bb354560.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bbd1be08994f25.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/73db3d61f23114.jpg"
+      ],
+      "type": "Tutorial",
+      "date": "2027-01-02",
+      "prompt_sha256": "6101ca94785b1a6c004cc2b435ca0d65eb96267a85265522a4ba142691655355"
+    },
+    {
       "number": 29,
       "category": "category-documentary",
       "slug": "029",

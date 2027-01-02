@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · **zh-TW** · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (35)](browse-zh-TW.md#comparisons) · [完整提示詞 (55)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (35)](browse-zh-TW.md#comparisons) · [完整提示詞 (56)](browse-zh-TW.md#prompts)
 
 <a id="category-product"></a>
 

@@ -15,8 +15,8 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [Videos umgestalten](#tag-remix) (15)
 - [Schnitt im Takt der Musik](#tag-beat-sync) (10)
 - [Modellvergleiche](#comparisons) (35)
-- [Vollständige Prompts](#prompts) (55)
-- [Ohne Tags](#untagged) (357)
+- [Vollständige Prompts](#prompts) (56)
+- [Ohne Tags](#untagged) (358)
 
 <a id="tag-talking-avatar"></a>
 
@@ -814,7 +814,7 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 
 <a id="prompts"></a>
 
-## Vollständige Prompts (55)
+## Vollständige Prompts (56)
 
 - [1 · Seilspringen, stolpern und einen Schluck trinken](../usecases/de/001.md)
 - [37 · Sechs Modevorlagen vor dem Eiffelturm](../usecases/de/037.md)
@@ -871,12 +871,13 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [892 · Vom Selfie zum Tor im Fernsehen](../usecases/de/892.md)
 - [899 · Ein Satz über einen Thermobecher in drei Varianten](../usecases/de/899.md)
 - [900 · Ein Weihnachtspullover in einer Büro-Mockumentary](../usecases/de/900.md)
+- [901 · So plant man den Lauf einer weißen Katze übers Dach](../usecases/de/901.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)
 
 <a id="untagged"></a>
 
-## Ohne Tags (357)
+## Ohne Tags (358)
 
 - [3 · Eine Tuschelandschaft in zwei langen Einstellungen](../usecases/de/003.md)
 - [4 · Zwei Varianten eines rosa Trinkbechers](../usecases/de/004.md)
@@ -1235,5 +1236,6 @@ Jedes Beispiel gehört zu einem Anwendungsbereich und kann mehrere Tags für die
 - [848 · Ein Sturz unterbricht die Verabredung](../usecases/de/848.md)
 - [853 · Muse erscheint auf dem Dach](../usecases/de/853.md)
 - [855 · Ein Maskottchen im Vorspann](../usecases/de/855.md)
+- [901 · So plant man den Lauf einer weißen Katze übers Dach](../usecases/de/901.md)
 
 [↑ Zurück zur Galerie](../README_de.md#menu)

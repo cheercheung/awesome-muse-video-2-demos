@@ -4,7 +4,7 @@
 
 [en](gallery-music-en.md) · [es](gallery-music-es.md) · [pt](gallery-music-pt.md) · **ja** · [ko](gallery-music-ko.md) · [de](gallery-music-de.md) · [fr](gallery-music-fr.md) · [tr](gallery-music-tr.md) · [zh-TW](gallery-music-zh-TW.md) · [zh-CN](gallery-music-zh-CN.md) · [ru](gallery-music-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (35)](browse-ja.md#comparisons) · [プロンプト全文 (55)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (35)](browse-ja.md#comparisons) · [プロンプト全文 (56)](browse-ja.md#prompts)
 
 <a id="category-music"></a>
 

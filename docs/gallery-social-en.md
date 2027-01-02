@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · [ru](gallery-social-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (55)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (56)](browse-en.md#prompts)
 
 <a id="category-social"></a>
 

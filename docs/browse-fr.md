@@ -15,8 +15,8 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [Transformation de vidéos](#tag-remix) (15)
 - [Montage au rythme de la musique](#tag-beat-sync) (10)
 - [Comparatifs de modèles](#comparisons) (35)
-- [Consignes de génération complètes](#prompts) (55)
-- [Sans étiquette](#untagged) (357)
+- [Consignes de génération complètes](#prompts) (56)
+- [Sans étiquette](#untagged) (358)
 
 <a id="tag-talking-avatar"></a>
 
@@ -814,7 +814,7 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 
 <a id="prompts"></a>
 
-## Consignes de génération complètes (55)
+## Consignes de génération complètes (56)
 
 - [1 · Corde à sauter, faux pas et pause pour boire](../usecases/fr/001.md)
 - [37 · Six références de mode devant la tour Eiffel](../usecases/fr/037.md)
@@ -871,12 +871,13 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [892 · Un selfie pour marquer un but à la télévision](../usecases/fr/892.md)
 - [899 · Trois versions d’une réplique sur un mug de voyage](../usecases/fr/899.md)
 - [900 · Un pull de Noël dans un faux documentaire au bureau](../usecases/fr/900.md)
+- [901 · Préparer le plan d’un chat blanc qui court sur un toit](../usecases/fr/901.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)
 
 <a id="untagged"></a>
 
-## Sans étiquette (357)
+## Sans étiquette (358)
 
 - [3 · Un paysage à l’encre en deux longs plans](../usecases/fr/003.md)
 - [4 · Deux prises autour d’un gobelet rose](../usecases/fr/004.md)
@@ -1235,5 +1236,6 @@ Chaque exemple relève d’un seul usage et peut porter plusieurs étiquettes d�
 - [848 · Un rendez-vous interrompu par une chute](../usecases/fr/848.md)
 - [853 · Muse sur le toit](../usecases/fr/853.md)
 - [855 · Une mascotte au générique](../usecases/fr/855.md)
+- [901 · Préparer le plan d’un chat blanc qui court sur un toit](../usecases/fr/901.md)
 
 [↑ Retour à la galerie](../README_fr.md#menu)

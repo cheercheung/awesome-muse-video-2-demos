@@ -2,7 +2,7 @@
 
 [Video gallery](../README.md) · [CSV](use-cases.csv) · [JSON](use-cases.json)
 
-900 cases from 934 public posts. Select a title to see the example, or a post number to open its source.
+901 cases from 938 public posts. Select a title to see the example, or a post number to open its source.
 
 ## 🤳 UGC content
 
@@ -759,6 +759,7 @@
 | 581 | [A mascot clicks Follow](../usecases/581.md) | [@ItsRealAhmad_x](https://x.com/ItsRealAhmad_x) | 2026-12-17 | [1](https://x.com/ItsRealAhmad_x/status/2133524933347066317) |
 | 711 | [A guided walk around Tokyo Station](../usecases/711.md) | [@aonoshion](https://x.com/aonoshion) | 2026-12-18 | [1](https://x.com/aonoshion/status/2133800027806224555) |
 | 868 | [Dialogue, a backflip and a wardrobe change](../usecases/868.md) | [@ccb117117](https://x.com/ccb117117) | 2026-12-21 | [1](https://x.com/ccb117117/status/2135155097755631843) |
+| 901 | [Planning a rooftop run for a white cat](../usecases/901.md) | [@0xluffy_eth](https://x.com/0xluffy_eth) | 2027-01-02 | [1](https://x.com/0xluffy_eth/status/2139153505139237307) · [2](https://x.com/0xluffy_eth/status/2139153507395768322) · [3](https://x.com/0xluffy_eth/status/2139153511254552984) · [4](https://x.com/0xluffy_eth/status/2139153513959899328) |
 
 ## 🏛️ Documentaries and historical reenactments
 

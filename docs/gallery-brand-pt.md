@@ -4,7 +4,7 @@
 
 [en](gallery-brand-en.md) · [es](gallery-brand-es.md) · **pt** · [ja](gallery-brand-ja.md) · [ko](gallery-brand-ko.md) · [de](gallery-brand-de.md) · [fr](gallery-brand-fr.md) · [tr](gallery-brand-tr.md) · [zh-TW](gallery-brand-zh-TW.md) · [zh-CN](gallery-brand-zh-CN.md) · [ru](gallery-brand-ru.md)
 
-[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (35)](browse-pt.md#comparisons) · [Instruções de geração completas (55)](browse-pt.md#prompts)
+[Explorar por técnica (10)](browse-pt.md) · [Comparações entre modelos (35)](browse-pt.md#comparisons) · [Instruções de geração completas (56)](browse-pt.md#prompts)
 
 <a id="category-brand"></a>
 

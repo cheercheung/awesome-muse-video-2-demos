@@ -4,7 +4,7 @@
 
 [en](gallery-tutorial-en.md) · [es](gallery-tutorial-es.md) · [pt](gallery-tutorial-pt.md) · [ja](gallery-tutorial-ja.md) · [ko](gallery-tutorial-ko.md) · **de** · [fr](gallery-tutorial-fr.md) · [tr](gallery-tutorial-tr.md) · [zh-TW](gallery-tutorial-zh-TW.md) · [zh-CN](gallery-tutorial-zh-CN.md) · [ru](gallery-tutorial-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (55)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (56)](browse-de.md#prompts)
 
 <a id="category-tutorial"></a>
 
@@ -155,7 +155,17 @@
 
 </div><a href="https://x.com/ccb117117"><div><sub>@ccb117117</sub></div></a><a href="../usecases/de/868.md">Details</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-901"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.gif" alt="№ 901" width="100%">][mv-preview]
+
+<div>
+
+[<b>So plant man den Lauf einer weißen Katze übers Dach</b>][mv-title]
+
+</div><a href="https://x.com/0xluffy_eth"><div><sub>@0xluffy_eth</sub></div></a><a href="../usecases/de/901.md">Details</a>
+
+</td></tr>
 </table>
 
 [← 🎙️ Interviews und Nachrichten](gallery-interview-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [🏛️ Dokumentationen und historische Nachstellungen →](gallery-documentary-de.md)

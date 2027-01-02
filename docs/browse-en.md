@@ -15,8 +15,8 @@ Each example has one primary use and can have several technique tags. Select a t
 - [Video remixing](#tag-remix) (15)
 - [Editing to the beat](#tag-beat-sync) (10)
 - [Model comparisons](#comparisons) (35)
-- [Full prompts](#prompts) (55)
-- [No technique tag](#untagged) (357)
+- [Full prompts](#prompts) (56)
+- [No technique tag](#untagged) (358)
 
 <a id="tag-talking-avatar"></a>
 
@@ -814,7 +814,7 @@ Each example has one primary use and can have several technique tags. Select a t
 
 <a id="prompts"></a>
 
-## Full prompts (55)
+## Full prompts (56)
 
 - [1 · Jump rope, a stumble and a drink](../usecases/001.md)
 - [37 · Six fashion references in front of the Eiffel Tower](../usecases/037.md)
@@ -871,12 +871,13 @@ Each example has one primary use and can have several technique tags. Select a t
 - [892 · A selfie becomes a televised goal](../usecases/892.md)
 - [899 · Three takes on a single line about a travel mug](../usecases/899.md)
 - [900 · A Christmas sweater in an office mockumentary](../usecases/900.md)
+- [901 · Planning a rooftop run for a white cat](../usecases/901.md)
 
 [↑ Back to gallery](../README.md#menu)
 
 <a id="untagged"></a>
 
-## No technique tag (357)
+## No technique tag (358)
 
 - [3 · An ink landscape in two long takes](../usecases/003.md)
 - [4 · Two takes on a pink tumbler](../usecases/004.md)
@@ -1235,5 +1236,6 @@ Each example has one primary use and can have several technique tags. Select a t
 - [848 · A date interrupted by a fall](../usecases/848.md)
 - [853 · A building sign spells out Muse](../usecases/853.md)
 - [855 · A mascot walks into a title card](../usecases/855.md)
+- [901 · Planning a rooftop run for a white cat](../usecases/901.md)
 
 [↑ Back to gallery](../README.md#menu)

@@ -4,7 +4,7 @@
 
 [en](gallery-tutorial-en.md) · [es](gallery-tutorial-es.md) · [pt](gallery-tutorial-pt.md) · [ja](gallery-tutorial-ja.md) · **ko** · [de](gallery-tutorial-de.md) · [fr](gallery-tutorial-fr.md) · [tr](gallery-tutorial-tr.md) · [zh-TW](gallery-tutorial-zh-TW.md) · [zh-CN](gallery-tutorial-zh-CN.md) · [ru](gallery-tutorial-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (35)](browse-ko.md#comparisons) · [프롬프트 전문 (55)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (35)](browse-ko.md#comparisons) · [프롬프트 전문 (56)](browse-ko.md#prompts)
 
 <a id="category-tutorial"></a>
 
@@ -155,7 +155,17 @@
 
 </div><a href="https://x.com/ccb117117"><div><sub>@ccb117117</sub></div></a><a href="../usecases/ko/868.md">상세 보기</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-901"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.gif" alt="№ 901" width="100%">][mv-preview]
+
+<div>
+
+[<b>흰 고양이가 지붕 위를 달리는 장면 설계하기</b>][mv-title]
+
+</div><a href="https://x.com/0xluffy_eth"><div><sub>@0xluffy_eth</sub></div></a><a href="../usecases/ko/901.md">상세 보기</a>
+
+</td></tr>
 </table>
 
 [← 🎙️ 인터뷰와 뉴스](gallery-interview-ko.md) · [갤러리로 돌아가기](../README_ko.md#menu) · [🏛️ 다큐멘터리와 역사 재현 →](gallery-documentary-ko.md)

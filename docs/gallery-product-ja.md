@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · **ja** · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (35)](browse-ja.md#comparisons) · [プロンプト全文 (55)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (35)](browse-ja.md#comparisons) · [プロンプト全文 (56)](browse-ja.md#prompts)
 
 <a id="category-product"></a>
 

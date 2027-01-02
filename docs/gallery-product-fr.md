@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · **fr** · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (35)](browse-fr.md#comparisons) · [Consignes de génération complètes (55)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (35)](browse-fr.md#comparisons) · [Consignes de génération complètes (56)](browse-fr.md#prompts)
 
 <a id="category-product"></a>
 

@@ -15,8 +15,8 @@
 - [影片改造](#tag-remix) (15)
 - [音樂對拍](#tag-beat-sync) (10)
 - [模型比較](#comparisons) (35)
-- [完整提示詞](#prompts) (55)
-- [未標註](#untagged) (357)
+- [完整提示詞](#prompts) (56)
+- [未標註](#untagged) (358)
 
 <a id="tag-talking-avatar"></a>
 
@@ -814,7 +814,7 @@
 
 <a id="prompts"></a>
 
-## 完整提示詞 (55)
+## 完整提示詞 (56)
 
 - [1 · 跳繩、絆腳與喝水](../usecases/zh-TW/001.md)
 - [37 · 艾菲爾鐵塔前的六份時尚參考素材](../usecases/zh-TW/037.md)
@@ -871,12 +871,13 @@
 - [892 · 自拍照變成足球賽轉播](../usecases/zh-TW/892.md)
 - [899 · 同一句隨行杯推薦詞，三個模型怎麼說](../usecases/zh-TW/899.md)
 - [900 · 辦公室偽紀錄片裡的聖誕毛衣](../usecases/zh-TW/900.md)
+- [901 · 白貓跑過屋頂，鏡頭怎麼安排](../usecases/zh-TW/901.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)
 
 <a id="untagged"></a>
 
-## 未標註 (357)
+## 未標註 (358)
 
 - [3 · 兩段長鏡頭裡的水墨山水](../usecases/zh-TW/003.md)
 - [4 · 粉紅隨行杯的兩種拍法](../usecases/zh-TW/004.md)
@@ -1235,5 +1236,6 @@
 - [848 · 一跤打斷了約會](../usecases/zh-TW/848.md)
 - [853 · 樓頂招牌逐字拼出 Muse](../usecases/zh-TW/853.md)
 - [855 · 吉祥物走進片頭](../usecases/zh-TW/855.md)
+- [901 · 白貓跑過屋頂，鏡頭怎麼安排](../usecases/zh-TW/901.md)
 
 [↑ 回到作品集](../README_zh-TW.md#menu)

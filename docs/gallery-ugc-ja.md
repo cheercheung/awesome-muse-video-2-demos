@@ -4,7 +4,7 @@
 
 [en](gallery-ugc-en.md) · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · **ja** · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · [fr](gallery-ugc-fr.md) · [tr](gallery-ugc-tr.md) · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (35)](browse-ja.md#comparisons) · [プロンプト全文 (55)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (35)](browse-ja.md#comparisons) · [プロンプト全文 (56)](browse-ja.md#prompts)
 
 <a id="category-ugc"></a>
 

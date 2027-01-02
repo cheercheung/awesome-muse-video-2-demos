@@ -15,8 +15,8 @@
 - [视频改造](#tag-remix) (15)
 - [音乐卡点](#tag-beat-sync) (10)
 - [模型对比](#comparisons) (35)
-- [完整提示词](#prompts) (55)
-- [未标注玩法](#untagged) (357)
+- [完整提示词](#prompts) (56)
+- [未标注玩法](#untagged) (358)
 
 <a id="tag-talking-avatar"></a>
 
@@ -814,7 +814,7 @@
 
 <a id="prompts"></a>
 
-## 完整提示词 (55)
+## 完整提示词 (56)
 
 - [1 · 跳绳、绊脚与喝水](../usecases/zh-CN/001.md)
 - [37 · 埃菲尔铁塔前的六组时装参考](../usecases/zh-CN/037.md)
@@ -871,12 +871,13 @@
 - [892 · 从自拍到足球进球直播](../usecases/zh-CN/892.md)
 - [899 · 一句随行杯推荐词，三个模型怎么说](../usecases/zh-CN/899.md)
 - [900 · 办公室伪纪录片里的圣诞毛衣](../usecases/zh-CN/900.md)
+- [901 · 白猫跑过屋顶，镜头怎么安排](../usecases/zh-CN/901.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)
 
 <a id="untagged"></a>
 
-## 未标注玩法 (357)
+## 未标注玩法 (358)
 
 - [3 · 两个长镜头里的水墨山水](../usecases/zh-CN/003.md)
 - [4 · 同一只粉色随行杯的两种拍法](../usecases/zh-CN/004.md)
@@ -1235,5 +1236,6 @@
 - [848 · 一跤打断了约会](../usecases/zh-CN/848.md)
 - [853 · 楼顶招牌逐字拼出 Muse](../usecases/zh-CN/853.md)
 - [855 · 吉祥物走进片头](../usecases/zh-CN/855.md)
+- [901 · 白猫跑过屋顶，镜头怎么安排](../usecases/zh-CN/901.md)
 
 [↑ 返回画廊](../README_zh-CN.md#menu)

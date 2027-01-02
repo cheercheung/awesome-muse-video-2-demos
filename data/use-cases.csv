@@ -1253,6 +1253,77 @@ No subtitles, no text, no narration, no cuts, no fade to black.""",e3d0fe9835765
 581,x-2133524933347066317,category-tutorial,A mascot clicks Follow,ItsRealAhmad_x,https://x.com/ItsRealAhmad_x/status/2133524933347066317,2026-12-17,Demo,False,Track the figure against the moving interface.,A fuzzy character reaches for an oversized button and then walks beside a progress bar.,usecases/581.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/acffd772bd1ef4.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/acffd772bd1ef4.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/acffd772bd1ef4.mp4""}]",[],"[""https://x.com/ItsRealAhmad_x/status/2133524933347066317""]",,,,[]
 711,x-2133800027806224555,category-tutorial,A guided walk around Tokyo Station,aonoshion,https://x.com/aonoshion/status/2133800027806224555,2026-12-18,Demo,False,Check how the station entrance anchors each stop.,Two presenters introduce the landmark in a sequence of short exterior shots.,usecases/711.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/eef8dd58438e21.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/eef8dd58438e21.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/eef8dd58438e21.mp4""}]",[],"[""https://x.com/aonoshion/status/2133800027806224555""]",,,,[]
 868,x-2135155097755631843,category-tutorial,"Dialogue, a backflip and a wardrobe change",ccb117117,https://x.com/ccb117117/status/2135155097755631843,2026-12-21,Tutorial,False,"Compare speech, body movement and clothing in one edit.",The vertical video moves from a conversation at a bun shop to a backflip and a wardrobe change.,usecases/868.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/08e545db0aa28c.mp4""}]",[],"[""https://x.com/ccb117117/status/2135155097755631843""]",,,,"[""dialogue"",""action""]"
+901,x-2139153505139237307,category-tutorial,Planning a rooftop run for a white cat,0xluffy_eth,https://x.com/0xluffy_eth/status/2139153505139237307,2027-01-02,Tutorial,False,Watch the camera track the cat across the tiles and settle as the cat stops to face the sunset.,"The ten-second Muse Video 2 clip opens a tutorial on planning a shot. The six sheets cover camera moves, timing and how to revise the ending. The Chinese prompt below asks an assistant to plan the scene. The English example on sheet five illustrates the format. The author did not publish the exact English prompt used for the clip.",usecases/901.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/681eb454524c7d.mp4""}]","[""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9e9c098bb65599.jpg"",""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3cc5cf86ee078f.jpg"",""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b7e7214789af1b.jpg"",""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d2c169bb354560.jpg"",""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bbd1be08994f25.jpg"",""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/73db3d61f23114.jpg""]","[""https://x.com/0xluffy_eth/status/2139153505139237307"",""https://x.com/0xluffy_eth/status/2139153507395768322"",""https://x.com/0xluffy_eth/status/2139153511254552984"",""https://x.com/0xluffy_eth/status/2139153513959899328""]",post,"你是专业导演。我用一行字告诉你想拍的视频，请按 Muse Video 2 不容易翻车的方式做演出设计。这次只做文字设计。我明确提出之前，不要生成视频。
+
+（在这里用一行字写下想拍的视频。例如：傍晚的东京，一只白猫沿着屋顶跑过去，要有电影感。）
+
+从下面 36 项里，只挑这条视频需要的来设计。不要全部堆上。互相矛盾的指定要避开，并排出优先顺序。
+
+【基本 5 项，必须设计】
+1. 每秒在干什么
+2. 镜头：位置、角度、什么在动、什么不动
+3. 禁止事项：先列出来方便检查，写进生成指令时改成想看到的样子
+4. 声音：环境声、效果声。不要对白或背景音乐，要写明
+5. 开头画面和结尾画面，两段怎么接
+
+【画面】
+6. 一个镜头只做一件事
+7. 角色固定：位置、大小、服装、表情
+8. 光和颜色：时间、冷暖、鲜艳程度
+9. 速度有快有慢
+10. 画面比例：16:9、9:16、4:3、3:4、1:1、21:9
+11. 避免乱生成文字和标志
+12. 构图
+13. 背景疏密和颜色对比
+14. 质感和空气感
+
+【动作】
+15. 物理：重力、加速、头发和衣服怎么动
+16. 视线和表情
+17. 纵深：前景、中间、远景
+18. 镜头：广角、望远、背景虚实
+
+【开工前】
+19. 开头 1 秒抓住人
+20. 不要照抄参考片
+21. 需要循环时才做循环
+22. 分镜：每个镜头和秒数
+23. 要不要角色参考图，包括先用 Muse Image 2 做
+24. 需要时先做大约 4 秒试拍
+25. 合格标准
+26. 好版本怎么留下来
+27. 生成次数怎么分配，给修改留余量
+28. 记下提示词
+
+【收尾】
+29. 两段怎么接
+30. 颜色统一
+31. 清晰度和流畅度：按 720p、每秒 24 帧，后期再处理
+32. 声音对齐和音量平衡
+33. 封面和发布准备
+34. 检查脸、手、衣服、声音错位
+35. 用手机看一遍
+36. 记下别人的反应
+
+【请交出】
+1. 演出设计摘要：选了哪些项、为什么，写短
+2. 分镜表：镜头编号、秒数、内容、镜头、声音
+3. 每个镜头一段能直接粘贴的英文生成提示词
+4. 禁止事项清单，方便检查
+5. 合格标准清单
+6. 开头 5 分钟先做什么
+
+【注意】
+· 我指定的题材、动作、世界观优先
+· 不要擅自加我没要的东西
+· 禁止事项先列出来方便检查，写进画面生成指令时尽量改成想看到的样子
+· 不要对白或音乐时要写明
+· 同一个镜头里的时间安排，不要拆成几次生成
+· 生成提示词里只写画面和声音。剪辑、发布准备、次数管理另外说明
+· 译成英文时，专有名词和台词原文、所用语言保持不变
+· 不清楚就只问我 1 个问题。能不问就继续
+· 判断要不要先试拍。不需要就直接建议正式做
+· 这次只做文字设计。我明确提出之前，不要生成视频。",6101ca94785b1a6c004cc2b435ca0d65eb96267a85265522a4ba142691655355,[]
 29,x-2133382600681209881,category-documentary,Two body cameras at a pyramid site,0xPrajwal_,https://x.com/0xPrajwal_/status/2133382600681209881,2026-12-17,Evaluation,True,Follow the rope from the foreground to the moving stone.,The labels put Muse Video 2 above HappyWan as a crew pulls a stone block. The second clip shows the worksite in a single frame.,usecases/029.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/327df94ee60fb5.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/327df94ee60fb5.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/327df94ee60fb5.mp4""},{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bd63a30fa0a09a.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bd63a30fa0a09a.mp4""}]",[],"[""https://x.com/0xPrajwal_/status/2133382600681209881"",""https://x.com/birmeya/status/2133407714176798963""]",,,,[]
 68,x-2133455804590420248,category-documentary,A mountain walk with a separate voice,lyra_x_jp,https://x.com/lyra_x_jp/status/2133455804590420248,2026-12-17,Demo,False,Compare the face in close-up with the wide view of the ridge.,The creator generated a widescreen walk in one take and added an Irodori voice afterward.,usecases/068.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7935245e4d4bd8.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7935245e4d4bd8.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7935245e4d4bd8.mp4""}]",[],"[""https://x.com/lyra_x_jp/status/2133455804590420248""]",,,,[]
 71,x-2133431627086967246,category-documentary,A summer day planned in a storyboard,SDT_side,https://x.com/SDT_side/status/2133431627086967246,2026-12-17,Tutorial,False,Match the close-ups to the corresponding panels.,The creator pairs a visual plan with a soft vertical sequence of a walk and a terrace view.,usecases/071.md,https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9682e13900d082.gif,"[{""poster_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9682e13900d082.jpg"",""playable_video_url"":""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9682e13900d082.mp4""}]","[""https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/04e3ba4b47cfc1.jpg""]","[""https://x.com/SDT_side/status/2133431627086967246""]",,,,[]

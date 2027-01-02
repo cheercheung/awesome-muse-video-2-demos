@@ -15,8 +15,8 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [Transformación de vídeos](#tag-remix) (15)
 - [Montaje al ritmo de la música](#tag-beat-sync) (10)
 - [Comparativas de modelos](#comparisons) (35)
-- [Instrucciones de generación completas](#prompts) (55)
-- [Sin etiquetas](#untagged) (357)
+- [Instrucciones de generación completas](#prompts) (56)
+- [Sin etiquetas](#untagged) (358)
 
 <a id="tag-talking-avatar"></a>
 
@@ -814,7 +814,7 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 
 <a id="prompts"></a>
 
-## Instrucciones de generación completas (55)
+## Instrucciones de generación completas (56)
 
 - [1 · Saltos de cuerda, un tropiezo y un trago](../usecases/es/001.md)
 - [37 · Seis referencias de moda ante la Torre Eiffel](../usecases/es/037.md)
@@ -871,12 +871,13 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [892 · De un selfi a un gol televisado](../usecases/es/892.md)
 - [899 · Una frase sobre un vaso térmico en tres tomas](../usecases/es/899.md)
 - [900 · Un jersey navideño en un falso documental de oficina](../usecases/es/900.md)
+- [901 · Cómo planificar la carrera de un gato blanco por el tejado](../usecases/es/901.md)
 
 [↑ Volver a la galería](../README_es.md#menu)
 
 <a id="untagged"></a>
 
-## Sin etiquetas (357)
+## Sin etiquetas (358)
 
 - [3 · Un paisaje a tinta en dos planos largos](../usecases/es/003.md)
 - [4 · Dos versiones de un vaso rosa con asa](../usecases/es/004.md)
@@ -1235,5 +1236,6 @@ Cada ejemplo pertenece a una sola categoría y puede tener varias etiquetas que 
 - [848 · Una caída interrumpe una cita](../usecases/es/848.md)
 - [853 · Muse aparece en la azotea](../usecases/es/853.md)
 - [855 · Una mascota en la cabecera](../usecases/es/855.md)
+- [901 · Cómo planificar la carrera de un gato blanco por el tejado](../usecases/es/901.md)
 
 [↑ Volver a la galería](../README_es.md#menu)

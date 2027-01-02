@@ -15,8 +15,8 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [Videoyu dönüştürme](#tag-remix) (15)
 - [Müziğin ritmine göre kurgu](#tag-beat-sync) (10)
 - [Model karşılaştırmaları](#comparisons) (35)
-- [Tam istemler](#prompts) (55)
-- [Etiketsiz](#untagged) (357)
+- [Tam istemler](#prompts) (56)
+- [Etiketsiz](#untagged) (358)
 
 <a id="tag-talking-avatar"></a>
 
@@ -814,7 +814,7 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 
 <a id="prompts"></a>
 
-## Tam istemler (55)
+## Tam istemler (56)
 
 - [1 · İp atlama, tökezleme ve bir yudum](../usecases/tr/001.md)
 - [37 · Eyfel Kulesi önünde altı moda referansı](../usecases/tr/037.md)
@@ -871,12 +871,13 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [892 · Özçekimden televizyonda gol sevincine](../usecases/tr/892.md)
 - [899 · Termos bardakla ilgili tek cümlenin üç yorumu](../usecases/tr/899.md)
 - [900 · Ofiste geçen bir sahte belgeselde Noel kazağı](../usecases/tr/900.md)
+- [901 · Beyaz bir kedinin çatıda koştuğu çekimi planlamak](../usecases/tr/901.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
 
 <a id="untagged"></a>
 
-## Etiketsiz (357)
+## Etiketsiz (358)
 
 - [3 · İki uzun planda mürekkep manzarası](../usecases/tr/003.md)
 - [4 · Pembe bardağın iki yorumu](../usecases/tr/004.md)
@@ -1235,5 +1236,6 @@ Her örnek tek bir kullanım alanına girer ve birden fazla teknik etiketi taş�
 - [848 · Düşmeyle bölünen buluşma](../usecases/tr/848.md)
 - [853 · Çatıda beliren Muse yazısı](../usecases/tr/853.md)
 - [855 · Açılışta pembe maskot](../usecases/tr/855.md)
+- [901 · Beyaz bir kedinin çatıda koştuğu çekimi planlamak](../usecases/tr/901.md)
 
 [↑ Galeriye dön](../README_tr.md#menu)
