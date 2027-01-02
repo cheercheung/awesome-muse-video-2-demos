@@ -4,7 +4,7 @@
 
 [en](gallery-drama-en.md) · [es](gallery-drama-es.md) · [pt](gallery-drama-pt.md) · [ja](gallery-drama-ja.md) · [ko](gallery-drama-ko.md) · [de](gallery-drama-de.md) · [fr](gallery-drama-fr.md) · [tr](gallery-drama-tr.md) · **zh-TW** · [zh-CN](gallery-drama-zh-CN.md) · [ru](gallery-drama-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (35)](browse-zh-TW.md#comparisons) · [完整提示詞 (56)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (72)](browse-zh-TW.md#comparisons) · [完整提示詞 (101)](browse-zh-TW.md#prompts)
 
 <a id="category-drama"></a>
 
@@ -1819,7 +1819,389 @@
 
 </div><a href="https://x.com/KenTheRogers"><div><sub>@KenTheRogers</sub></div></a><a href="../usecases/zh-TW/900.md">詳情</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-916"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a015fa982ff17e.gif" alt="№ 916" width="100%">][mv-preview]
+
+<div>
+
+[<b>海面 · 下落動作</b>][mv-title]
+
+</div><a href="https://x.com/HBCoop_"><div><sub>@HBCoop_</sub></div></a><a href="../usecases/zh-TW/916.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-941"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e06da443d099b3.gif" alt="№ 941" width="100%">][mv-preview]
+
+<div>
+
+[<b>校園生活 · 鏡頭銜接</b>][mv-title]
+
+</div><a href="https://x.com/tenteketen77poo"><div><sub>@tenteketen77poo</sub></div></a><a href="../usecases/zh-TW/941.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-959"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6404c0c9f112bd.gif" alt="№ 959" width="100%">][mv-preview]
+
+<div>
+
+[<b>水面 · 鏡頭銜接</b>][mv-title]
+
+</div><a href="https://x.com/soundsof_echoes"><div><sub>@soundsof_echoes</sub></div></a><a href="../usecases/zh-TW/959.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-962"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8adc96f12b3324.gif" alt="№ 962" width="100%">][mv-preview]
+
+<div>
+
+[<b>森林裡 · 視角移動</b>][mv-title]
+
+</div><a href="https://x.com/JMMind"><div><sub>@JMMind</sub></div></a><a href="../usecases/zh-TW/962.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-967"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5f0eac9d04d2a9.gif" alt="№ 967" width="100%">][mv-preview]
+
+<div>
+
+[<b>音樂場景 · 鏡頭銜接</b>][mv-title]
+
+</div><a href="https://x.com/murathasari"><div><sub>@murathasari</sub></div></a><a href="../usecases/zh-TW/967.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-969"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4f33f4799184bc.gif" alt="№ 969" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作現場 · 雙人同框</b>][mv-title]
+
+</div><a href="https://x.com/Uncanny_Harry"><div><sub>@Uncanny_Harry</sub></div></a><a href="../usecases/zh-TW/969.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-981"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/99835fc6060d78.gif" alt="№ 981" width="100%">][mv-preview]
+
+<div>
+
+[<b>冬日景色 · 步伐</b>][mv-title]
+
+</div><a href="https://x.com/MADCREATE_AI"><div><sub>@MADCREATE_AI</sub></div></a><a href="../usecases/zh-TW/981.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1024"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/54c542730bca3e.gif" alt="№ 1024" width="100%">][mv-preview]
+
+<div>
+
+[<b>煙火 · 鏡頭銜接 · 146.3 秒</b>][mv-title]
+
+</div><a href="https://x.com/simonmeyer_"><div><sub>@simonmeyer_</sub></div></a><a href="../usecases/zh-TW/1024.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1031"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4199b2c10cd658.gif" alt="№ 1031" width="100%">][mv-preview]
+
+<div>
+
+[<b>廣播室 · 眼神變化</b>][mv-title]
+
+</div><a href="https://x.com/maxescu"><div><sub>@maxescu</sub></div></a><a href="../usecases/zh-TW/1031.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1049"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e71a99b689b5e8.gif" alt="№ 1049" width="100%">][mv-preview]
+
+<div>
+
+[<b>城堡 · 雙人同框</b>][mv-title]
+
+</div><a href="https://x.com/ChrisGwinnLA"><div><sub>@ChrisGwinnLA</sub></div></a><a href="../usecases/zh-TW/1049.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1055"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/81720affe66eee.gif" alt="№ 1055" width="100%">][mv-preview]
+
+<div>
+
+[<b>冬日景色 · 攻防節奏</b>][mv-title]
+
+</div><a href="https://x.com/aiproxyai"><div><sub>@aiproxyai</sub></div></a><a href="../usecases/zh-TW/1055.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1065"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e5a60cce12e4f8.gif" alt="№ 1065" width="100%">][mv-preview]
+
+<div>
+
+[<b>孩童入鏡 · 眼神變化</b>][mv-title]
+
+</div><a href="https://x.com/dirtymoty"><div><sub>@dirtymoty</sub></div></a><a href="../usecases/zh-TW/1065.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1068"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/354edf8cd5734c.gif" alt="№ 1068" width="100%">][mv-preview]
+
+<div>
+
+[<b>窗邊 · 眼神變化</b>][mv-title]
+
+</div><a href="https://x.com/Tsubuyakujiro"><div><sub>@Tsubuyakujiro</sub></div></a><a href="../usecases/zh-TW/1068.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1070"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5b1a35b023ffdd.gif" alt="№ 1070" width="100%">][mv-preview]
+
+<div>
+
+[<b>森林裡 · 追逐</b>][mv-title]
+
+</div><a href="https://x.com/1BVPcom"><div><sub>@1BVPcom</sub></div></a><a href="../usecases/zh-TW/1070.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1079"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1aae2bcd451a96.gif" alt="№ 1079" width="100%">][mv-preview]
+
+<div>
+
+[<b>河岸 · 眼神變化</b>][mv-title]
+
+</div><a href="https://x.com/morningfznl1"><div><sub>@morningfznl1</sub></div></a><a href="../usecases/zh-TW/1079.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1081"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0c8abc624521ed.gif" alt="№ 1081" width="100%">][mv-preview]
+
+<div>
+
+[<b>麵包店 · 鏡頭銜接</b>][mv-title]
+
+</div><a href="https://x.com/rutinelabo"><div><sub>@rutinelabo</sub></div></a><a href="../usecases/zh-TW/1081.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1082"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a58146ffc2c1dc.gif" alt="№ 1082" width="100%">][mv-preview]
+
+<div>
+
+[<b>臉部特寫 · 說話節奏 · 15 秒</b>][mv-title]
+
+</div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/zh-TW/1082.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1103"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9e4ec390affe33.gif" alt="№ 1103" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作現場 · 雙人同框 · 45 秒</b>][mv-title]
+
+</div><a href="https://x.com/Selim31z"><div><sub>@Selim31z</sub></div></a><a href="../usecases/zh-TW/1103.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1105"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b88545c097c987.gif" alt="№ 1105" width="100%">][mv-preview]
+
+<div>
+
+[<b>城市景觀 · 攻防節奏</b>][mv-title]
+
+</div><a href="https://x.com/Selim31z"><div><sub>@Selim31z</sub></div></a><a href="../usecases/zh-TW/1105.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1108"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/13fa4bf173a9d5.gif" alt="№ 1108" width="100%">][mv-preview]
+
+<div>
+
+[<b>車站 · 眼神變化</b>][mv-title]
+
+</div><a href="https://x.com/oohiro35"><div><sub>@oohiro35</sub></div></a><a href="../usecases/zh-TW/1108.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1130"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/58aa6f0cd8d27b.gif" alt="№ 1130" width="100%">][mv-preview]
+
+<div>
+
+[<b>巷弄 · 攻防節奏</b>][mv-title]
+
+</div><a href="https://x.com/gzzstudios"><div><sub>@gzzstudios</sub></div></a><a href="../usecases/zh-TW/1130.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1131"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9e5e2317e06094.gif" alt="№ 1131" width="100%">][mv-preview]
+
+<div>
+
+[<b>森林裡 · 步伐</b>][mv-title]
+
+</div><a href="https://x.com/turkayworks"><div><sub>@turkayworks</sub></div></a><a href="../usecases/zh-TW/1131.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1140"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7264b6b007043f.gif" alt="№ 1140" width="100%">][mv-preview]
+
+<div>
+
+[<b>森林裡 · 雙人同框</b>][mv-title]
+
+</div><a href="https://x.com/Aqib__786Ai"><div><sub>@Aqib__786Ai</sub></div></a><a href="../usecases/zh-TW/1140.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1155"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/94c510116ce58d.gif" alt="№ 1155" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作現場 · 說話節奏</b>][mv-title]
+
+</div><a href="https://x.com/yatmita43616"><div><sub>@yatmita43616</sub></div></a><a href="../usecases/zh-TW/1155.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1174"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/92b881d52deda6.gif" alt="№ 1174" width="100%">][mv-preview]
+
+<div>
+
+[<b>室內一幕 · 說話節奏 · 316.2 秒</b>][mv-title]
+
+</div><a href="https://x.com/emrefiratyildiz"><div><sub>@emrefiratyildiz</sub></div></a><a href="../usecases/zh-TW/1174.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1177"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/acc908ad712424.gif" alt="№ 1177" width="100%">][mv-preview]
+
+<div>
+
+[<b>餐桌旁 · 說話節奏</b>][mv-title]
+
+</div><a href="https://x.com/second_bassoon"><div><sub>@second_bassoon</sub></div></a><a href="../usecases/zh-TW/1177.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1178"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/805447d8df9f28.gif" alt="№ 1178" width="100%">][mv-preview]
+
+<div>
+
+[<b>鐵道場景 · 攻防節奏</b>][mv-title]
+
+</div><a href="https://x.com/SNKUnfiltered"><div><sub>@SNKUnfiltered</sub></div></a><a href="../usecases/zh-TW/1178.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1180"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f5e6b5cfe852d1.gif" alt="№ 1180" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作現場 · 說話節奏 · 328 秒</b>][mv-title]
+
+</div><a href="https://x.com/lmsalgadoal"><div><sub>@lmsalgadoal</sub></div></a><a href="../usecases/zh-TW/1180.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1190"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/58494f43ef396b.gif" alt="№ 1190" width="100%">][mv-preview]
+
+<div>
+
+[<b>街頭一幕 · 鏡頭銜接 · 30 秒</b>][mv-title]
+
+</div><a href="https://x.com/DanielAtik"><div><sub>@DanielAtik</sub></div></a><a href="../usecases/zh-TW/1190.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1193"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c3e9bae5c896e1.gif" alt="№ 1193" width="100%">][mv-preview]
+
+<div>
+
+[<b>巷弄 · 攻防節奏 · 10 秒</b>][mv-title]
+
+</div><a href="https://x.com/NeoHideyoshi"><div><sub>@NeoHideyoshi</sub></div></a><a href="../usecases/zh-TW/1193.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1201"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8bd7b1007b19ed.gif" alt="№ 1201" width="100%">][mv-preview]
+
+<div>
+
+[<b>山景 · 空中飛行</b>][mv-title]
+
+</div><a href="https://x.com/RGryangao"><div><sub>@RGryangao</sub></div></a><a href="../usecases/zh-TW/1201.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1207"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3520626fa0bde2.gif" alt="№ 1207" width="100%">][mv-preview]
+
+<div>
+
+[<b>玩具公仔 · 眼神變化</b>][mv-title]
+
+</div><a href="https://x.com/minmin_4410"><div><sub>@minmin_4410</sub></div></a><a href="../usecases/zh-TW/1207.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1234"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/827fe95864a553.gif" alt="№ 1234" width="100%">][mv-preview]
+
+<div>
+
+[<b>河岸 · 攻防節奏</b>][mv-title]
+
+</div><a href="https://x.com/wsmarinho86"><div><sub>@wsmarinho86</sub></div></a><a href="../usecases/zh-TW/1234.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1246"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/981661511ba420.gif" alt="№ 1246" width="100%">][mv-preview]
+
+<div>
+
+[<b>餐桌旁 · 雙人同框 · 29.3 秒</b>][mv-title]
+
+</div><a href="https://x.com/neuralbrew_ai"><div><sub>@neuralbrew_ai</sub></div></a><a href="../usecases/zh-TW/1246.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1267"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/43401489af7941.gif" alt="№ 1267" width="100%">][mv-preview]
+
+<div>
+
+[<b>室內一幕 · 首次亮相</b>][mv-title]
+
+</div><a href="https://x.com/dreamina_ai"><div><sub>@dreamina_ai</sub></div></a><a href="../usecases/zh-TW/1267.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1296"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2cc9ea09902f80.gif" alt="№ 1296" width="100%">][mv-preview]
+
+<div>
+
+[<b>餐桌旁 · 鏡頭銜接</b>][mv-title]
+
+</div><a href="https://x.com/rutinelabo"><div><sub>@rutinelabo</sub></div></a><a href="../usecases/zh-TW/1296.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1303"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/097863e5ca420c.gif" alt="№ 1303" width="100%">][mv-preview]
+
+<div>
+
+[<b>工作現場 · 說話節奏 · 128.1 秒</b>][mv-title]
+
+</div><a href="https://x.com/RickyBabaTweets"><div><sub>@RickyBabaTweets</sub></div></a><a href="../usecases/zh-TW/1303.md">詳情</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📱 社群短影音](gallery-social-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [🎨 動漫製作 →](gallery-animation-zh-TW.md)

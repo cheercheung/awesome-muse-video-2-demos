@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · **zh-CN** · [ru](gallery-product-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (35)](browse-zh-CN.md#comparisons) · [完整提示词 (56)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (72)](browse-zh-CN.md#comparisons) · [完整提示词 (101)](browse-zh-CN.md#prompts)
 
 <a id="category-product"></a>
 
@@ -133,6 +133,99 @@
 [<b>压蒜器的两&#8203;次挤压</b>][mv-title]
 
 </div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/zh-CN/890.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-973"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/747faf20b1dc84.gif" alt="№ 973" width="100%">][mv-preview]
+
+<div>
+
+[<b>门前 · 商品特写</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/zh-CN/973.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1060"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f5f22e72ec0526.gif" alt="№ 1060" width="100%">][mv-preview]
+
+<div>
+
+[<b>桌面近景 · 首次亮相 · 15.7 秒</b>][mv-title]
+
+</div><a href="https://x.com/mauricioo_ai"><div><sub>@mauricioo_ai</sub></div></a><a href="../usecases/zh-CN/1060.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1062"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4d47ca6c3cf9b1.gif" alt="№ 1062" width="100%">][mv-preview]
+
+<div>
+
+[<b>野餐篮 · 打开的瞬间</b>][mv-title]
+
+</div><a href="https://x.com/harboriis"><div><sub>@harboriis</sub></div></a><a href="../usecases/zh-CN/1062.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1164"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ddee8b11c3f98e.gif" alt="№ 1164" width="100%">][mv-preview]
+
+<div>
+
+[<b>穿搭 · 首次亮相</b>][mv-title]
+
+</div><a href="https://x.com/ShahidA15852"><div><sub>@ShahidA15852</sub></div></a><a href="../usecases/zh-CN/1164.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1167"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/29b40f1fb8d946.gif" alt="№ 1167" width="100%">][mv-preview]
+
+<div>
+
+[<b>美食特写 · 镜头衔接</b>][mv-title]
+
+</div><a href="https://x.com/kumo0x"><div><sub>@kumo0x</sub></div></a><a href="../usecases/zh-CN/1167.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1274"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e897c78f9a97e2.gif" alt="№ 1274" width="100%">][mv-preview]
+
+<div>
+
+[<b>水上场景 · 接触瞬间</b>][mv-title]
+
+</div><a href="https://x.com/arsalannazir07"><div><sub>@arsalannazir07</sub></div></a><a href="../usecases/zh-CN/1274.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1277"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/22f31d6b9a25fd.gif" alt="№ 1277" width="100%">][mv-preview]
+
+<div>
+
+[<b>吉他 · 分步演示</b>][mv-title]
+
+</div><a href="https://x.com/meng_dagg695"><div><sub>@meng_dagg695</sub></div></a><a href="../usecases/zh-CN/1277.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1283"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c540e4fa28a334.gif" alt="№ 1283" width="100%">][mv-preview]
+
+<div>
+
+[<b>毛线和针脚 · 分步演示</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/zh-CN/1283.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1292"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b163aa4fbb3728.gif" alt="№ 1292" width="100%">][mv-preview]
+
+<div>
+
+[<b>日常用品 · 分步演示</b>][mv-title]
+
+</div><a href="https://x.com/RizwanAly07"><div><sub>@RizwanAly07</sub></div></a><a href="../usecases/zh-CN/1292.md">详情</a>
 
 </td></tr>
 </table>

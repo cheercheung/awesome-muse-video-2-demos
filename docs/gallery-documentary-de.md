@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · **de** · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (56)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (72)](browse-de.md#comparisons) · [Vollständige Prompts (101)](browse-de.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -290,6 +290,79 @@
 </div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/de/879.md">Details</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-903"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/662d616f7679c1.gif" alt="№ 903" width="100%">][mv-preview]
+
+<div>
+
+[<b>Rom in einer Einst&#8203;ellun&#8203;g</b>][mv-title]
+
+</div><a href="https://x.com/ImageGardener"><div><sub>@ImageGardener</sub></div></a><a href="../usecases/de/903.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-931"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/77dd6c121eeb18.gif" alt="№ 931" width="100%">][mv-preview]
+
+<div>
+
+[<b>Bergp&#8203;anora&#8203;ma · Kamer&#8203;afahr&#8203;t</b>][mv-title]
+
+</div><a href="https://x.com/KeaMorganink"><div><sub>@KeaMorganink</sub></div></a><a href="../usecases/de/931.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1084"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/16e863d4370377.gif" alt="№ 1084" width="100%">][mv-preview]
+
+<div>
+
+[<b>Palas&#8203;tanla&#8203;ge · Kamer&#8203;afahr&#8203;t</b>][mv-title]
+
+</div><a href="https://x.com/du_zt523523523"><div><sub>@du_zt523523523</sub></div></a><a href="../usecases/de/1084.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1196"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1374a915c174b7.gif" alt="№ 1196" width="100%">][mv-preview]
+
+<div>
+
+[<b>Straß&#8203;ensze&#8203;ne · Kamer&#8203;afahr&#8203;t · 53.1 Sekun&#8203;den</b>][mv-title]
+
+</div><a href="https://x.com/yooyoyoy"><div><sub>@yooyoyoy</sub></div></a><a href="../usecases/de/1196.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1203"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ff35b811460174.gif" alt="№ 1203" width="100%">][mv-preview]
+
+<div>
+
+[<b>Planet Erde · Schni&#8203;ttfol&#8203;ge · 60 Sekun&#8203;den</b>][mv-title]
+
+</div><a href="https://x.com/LaurenTelsaz"><div><sub>@LaurenTelsaz</sub></div></a><a href="../usecases/de/1203.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1236"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dd6908b85ca52e.gif" alt="№ 1236" width="100%">][mv-preview]
+
+<div>
+
+[<b>Fußba&#8203;ll · Der Schuss</b>][mv-title]
+
+</div><a href="https://x.com/Aqib__786Ai"><div><sub>@Aqib__786Ai</sub></div></a><a href="../usecases/de/1236.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1297"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a082483997dbc.gif" alt="№ 1297" width="100%">][mv-preview]
+
+<div>
+
+[<b>Burgm&#8203;auern · Im Flug</b>][mv-title]
+
+</div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/de/1297.md">Details</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📚 Anleitungen und Erklärvideos](gallery-tutorial-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [🧪 Kreative Experimente →](gallery-experiment-de.md)

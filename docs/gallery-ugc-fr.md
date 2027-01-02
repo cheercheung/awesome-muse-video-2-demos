@@ -4,7 +4,7 @@
 
 [en](gallery-ugc-en.md) · [es](gallery-ugc-es.md) · [pt](gallery-ugc-pt.md) · [ja](gallery-ugc-ja.md) · [ko](gallery-ugc-ko.md) · [de](gallery-ugc-de.md) · **fr** · [tr](gallery-ugc-tr.md) · [zh-TW](gallery-ugc-zh-TW.md) · [zh-CN](gallery-ugc-zh-CN.md) · [ru](gallery-ugc-ru.md)
 
-[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (35)](browse-fr.md#comparisons) · [Consignes de génération complètes (56)](browse-fr.md#prompts)
+[Explorer par technique (10)](browse-fr.md) · [Comparatifs de modèles (72)](browse-fr.md#comparisons) · [Consignes de génération complètes (101)](browse-fr.md#prompts)
 
 <a id="category-ugc"></a>
 
@@ -567,6 +567,564 @@
 [<b>Des baske&#8203;ts qui compt&#8203;ent les répét&#8203;ition&#8203;s</b>][mv-title]
 
 </div><a href="https://x.com/iamcodemagician"><div><sub>@iamcodemagician</sub></div></a><a href="../usecases/fr/875.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-902"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0ef066863b88b5.gif" alt="№ 902" width="100%">][mv-preview]
+
+<div>
+
+[<b>Une créat&#8203;rice à partir d’une fiche</b>][mv-title]
+
+</div><a href="https://x.com/Kyroscales"><div><sub>@Kyroscales</sub></div></a><a href="../usecases/fr/902.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-910"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/41283c24f5853d.gif" alt="№ 910" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tenue · Chang&#8203;ement d’angle</b>][mv-title]
+
+</div><a href="https://x.com/chrisonss"><div><sub>@chrisonss</sub></div></a><a href="../usecases/fr/910.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-913"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/22fcc957134360.gif" alt="№ 913" width="100%">][mv-preview]
+
+<div>
+
+[<b>Entra&#8203;îneme&#8203;nt · Tenue de la pose</b>][mv-title]
+
+</div><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="../usecases/fr/913.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-918"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/05c3119a5a6f93.gif" alt="№ 918" width="100%">][mv-preview]
+
+<div>
+
+[<b>Au télép&#8203;hone · Pas à pas</b>][mv-title]
+
+</div><a href="https://x.com/CanberkS1175"><div><sub>@CanberkS1175</sub></div></a><a href="../usecases/fr/918.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-925"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9b24e464e3f8a4.gif" alt="№ 925" width="100%">][mv-preview]
+
+<div>
+
+[<b>À la nuit tombée · Cadra&#8203;ge en selfie</b>][mv-title]
+
+</div><a href="https://x.com/0xmomonifty"><div><sub>@0xmomonifty</sub></div></a><a href="../usecases/fr/925.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-935"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1b4e26d53a60b2.gif" alt="№ 935" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène en intér&#8203;ieur · Petits gestes</b>][mv-title]
+
+</div><a href="https://x.com/bobolv235824"><div><sub>@bobolv235824</sub></div></a><a href="../usecases/fr/935.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-936"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/6e847fa8a7f89b.gif" alt="№ 936" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Cadra&#8203;ge en selfie</b>][mv-title]
+
+</div><a href="https://x.com/underwoodxie96"><div><sub>@underwoodxie96</sub></div></a><a href="../usecases/fr/936.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-964"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e151e544cc5b27.gif" alt="№ 964" width="100%">][mv-preview]
+
+<div>
+
+[<b>Au chevet · Au bord des larmes</b>][mv-title]
+
+</div><a href="https://x.com/traqscales"><div><sub>@traqscales</sub></div></a><a href="../usecases/fr/964.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-965"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1e4ac918f5c650.gif" alt="№ 965" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Au bord des larmes</b>][mv-title]
+
+</div><a href="https://x.com/MdHamid_10"><div><sub>@MdHamid_10</sub></div></a><a href="../usecases/fr/965.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-970"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0e7f74a7b29a69.gif" alt="№ 970" width="100%">][mv-preview]
+
+<div>
+
+[<b>Dans l’ascen&#8203;seur · Tenue de la pose</b>][mv-title]
+
+</div><a href="https://x.com/entyper"><div><sub>@entyper</sub></div></a><a href="../usecases/fr/970.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-974"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d39e6b12852190.gif" alt="№ 974" width="100%">][mv-preview]
+
+<div>
+
+[<b>Au chevet · Au bord des larmes · 15 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/simonecanciello"><div><sub>@simonecanciello</sub></div></a><a href="../usecases/fr/974.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-984"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d7c359c8f33b68.gif" alt="№ 984" width="100%">][mv-preview]
+
+<div>
+
+[<b>Beauté en gros plan · Pas à pas</b>][mv-title]
+
+</div><a href="https://x.com/Kiber_Alla"><div><sub>@Kiber_Alla</sub></div></a><a href="../usecases/fr/984.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1001"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/39dd252325aee8.gif" alt="№ 1001" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Tenue de la pose</b>][mv-title]
+
+</div><a href="https://x.com/MeME2P00"><div><sub>@MeME2P00</sub></div></a><a href="../usecases/fr/1001.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1012"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0c411e0f89b0d6.gif" alt="№ 1012" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tenue · Encha&#8203;îneme&#8203;nt des plans</b>][mv-title]
+
+</div><a href="https://x.com/1ohayou_okita"><div><sub>@1ohayou_okita</sub></div></a><a href="../usecases/fr/1012.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1019"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/330dbdc9e243fd.gif" alt="№ 1019" width="100%">][mv-preview]
+
+<div>
+
+[<b>Beauté en gros plan · Encha&#8203;îneme&#8203;nt des plans</b>][mv-title]
+
+</div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/fr/1019.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1034"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/46077b94500cca.gif" alt="№ 1034" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène en intér&#8203;ieur · Pas de danse · 9 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/chrisonss"><div><sub>@chrisonss</sub></div></a><a href="../usecases/fr/1034.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1039"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b9aa64f4682565.gif" alt="№ 1039" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tenue · Pas de danse</b>][mv-title]
+
+</div><a href="https://x.com/entyper"><div><sub>@entyper</sub></div></a><a href="../usecases/fr/1039.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1044"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3438f5d19ede77.gif" alt="№ 1044" width="100%">][mv-preview]
+
+<div>
+
+[<b>Au chevet · Cadra&#8203;ge en selfie</b>][mv-title]
+
+</div><a href="https://x.com/EndrewBiz"><div><sub>@EndrewBiz</sub></div></a><a href="../usecases/fr/1044.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1051"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5df87b04a9649c.gif" alt="№ 1051" width="100%">][mv-preview]
+
+<div>
+
+[<b>Bol de nouil&#8203;les · La premi&#8203;ère bouch&#8203;ée · 15 secon&#8203;des · @john_my07</b>][mv-title]
+
+</div><a href="https://x.com/john_my07"><div><sub>@john_my07</sub></div></a><a href="../usecases/fr/1051.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1054"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cad0256cf35638.gif" alt="№ 1054" width="100%">][mv-preview]
+
+<div>
+
+[<b>Beauté en gros plan · Pas à pas · 39 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/jasonye18317588"><div><sub>@jasonye18317588</sub></div></a><a href="../usecases/fr/1054.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1059"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/749c63d259f56e.gif" alt="№ 1059" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène en intér&#8203;ieur · Pas de danse · 10.7 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/entyper"><div><sub>@entyper</sub></div></a><a href="../usecases/fr/1059.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1061"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0a0e77cb146236.gif" alt="№ 1061" width="100%">][mv-preview]
+
+<div>
+
+[<b>Au bord de la mer · Cadra&#8203;ge en selfie</b>][mv-title]
+
+</div><a href="https://x.com/spwfeijen"><div><sub>@spwfeijen</sub></div></a><a href="../usecases/fr/1061.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1063"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/16f48f50565778.gif" alt="№ 1063" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène en intér&#8203;ieur · Parole à l’écran</b>][mv-title]
+
+</div><a href="https://x.com/kumo0x"><div><sub>@kumo0x</sub></div></a><a href="../usecases/fr/1063.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1064"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/23b5ef1a3c7e40.gif" alt="№ 1064" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Parole à l’écran</b>][mv-title]
+
+</div><a href="https://x.com/FynCas"><div><sub>@FynCas</sub></div></a><a href="../usecases/fr/1064.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1097"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/07b58e5d642a62.gif" alt="№ 1097" width="100%">][mv-preview]
+
+<div>
+
+[<b>Séance de sport · Tenue de la pose</b>][mv-title]
+
+</div><a href="https://x.com/sakatayasha"><div><sub>@sakatayasha</sub></div></a><a href="../usecases/fr/1097.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1101"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0dec006f4df82c.gif" alt="№ 1101" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tenue · Pas de danse · 18.9 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/iambiluchan"><div><sub>@iambiluchan</sub></div></a><a href="../usecases/fr/1101.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1116"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/12749b16f06864.gif" alt="№ 1116" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tenue · Pas de danse · 11 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/iFrankTech"><div><sub>@iFrankTech</sub></div></a><a href="../usecases/fr/1116.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1121"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/11480ff79e852e.gif" alt="№ 1121" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tenue · Pas de danse · 15 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/fujino_kaede_ai"><div><sub>@fujino_kaede_ai</sub></div></a><a href="../usecases/fr/1121.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1153"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/aa036caa19bdd7.gif" alt="№ 1153" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène hiver&#8203;nale · Jeu de pas · 10 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/count3to1interr"><div><sub>@count3to1interr</sub></div></a><a href="../usecases/fr/1153.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1158"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a4feb7bd8d6755.gif" alt="№ 1158" width="100%">][mv-preview]
+
+<div>
+
+[<b>Au jardin · Cadra&#8203;ge en selfie · 8 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/0xHeishu"><div><sub>@0xHeishu</sub></div></a><a href="../usecases/fr/1158.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1171"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c51f1679c82ae8.gif" alt="№ 1171" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tenue · Tenue de la pose</b>][mv-title]
+
+</div><a href="https://x.com/nathamarte"><div><sub>@nathamarte</sub></div></a><a href="../usecases/fr/1171.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1172"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8c6453d232a28b.gif" alt="№ 1172" width="100%">][mv-preview]
+
+<div>
+
+[<b>Un verre à la main · Parole à l’écran</b>][mv-title]
+
+</div><a href="https://x.com/twid"><div><sub>@twid</sub></div></a><a href="../usecases/fr/1172.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1179"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/284d4251bbcb4a.gif" alt="№ 1179" width="100%">][mv-preview]
+
+<div>
+
+[<b>Séance de sport · Tenue de la pose · 15 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/chrisonss"><div><sub>@chrisonss</sub></div></a><a href="../usecases/fr/1179.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1183"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/00621f06fbd4e4.gif" alt="№ 1183" width="100%">][mv-preview]
+
+<div>
+
+[<b>Au chevet · Pas à pas</b>][mv-title]
+
+</div><a href="https://x.com/venturetwins"><div><sub>@venturetwins</sub></div></a><a href="../usecases/fr/1183.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1184"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a0c5b949825c01.gif" alt="№ 1184" width="100%">][mv-preview]
+
+<div>
+
+[<b>Beauté en gros plan · Cadra&#8203;ge en selfie</b>][mv-title]
+
+</div><a href="https://x.com/xKiteretsu"><div><sub>@xKiteretsu</sub></div></a><a href="../usecases/fr/1184.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1191"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/36cbe4ec5aa6f3.gif" alt="№ 1191" width="100%">][mv-preview]
+
+<div>
+
+[<b>En cuisi&#8203;ne · Prépa&#8203;ratio&#8203;n du repas · 20 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/philippmochine"><div><sub>@philippmochine</sub></div></a><a href="../usecases/fr/1191.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1205"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/59eeda78e3cd33.gif" alt="№ 1205" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène de rue · Cadra&#8203;ge en selfie</b>][mv-title]
+
+</div><a href="https://x.com/MarkeetingCode"><div><sub>@MarkeetingCode</sub></div></a><a href="../usecases/fr/1205.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1208"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dbe49453b777dc.gif" alt="№ 1208" width="100%">][mv-preview]
+
+<div>
+
+[<b>En voitu&#8203;re · Cadra&#8203;ge en selfie · 54.5 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/Oviliongaming"><div><sub>@Oviliongaming</sub></div></a><a href="../usecases/fr/1208.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1217"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/51d94d676fd009.gif" alt="№ 1217" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène hiver&#8203;nale · Cadra&#8203;ge en selfie</b>][mv-title]
+
+</div><a href="https://x.com/catfish01090122"><div><sub>@catfish01090122</sub></div></a><a href="../usecases/fr/1217.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1220"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b2334232e97145.gif" alt="№ 1220" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène de rue · Duo à l’écran · 25.4 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/aonoshion"><div><sub>@aonoshion</sub></div></a><a href="../usecases/fr/1220.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1227"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/286381a84d4adc.gif" alt="№ 1227" width="100%">][mv-preview]
+
+<div>
+
+[<b>À la nuit tombée · Cadra&#8203;ge en selfie · 10 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/Allin1828"><div><sub>@Allin1828</sub></div></a><a href="../usecases/fr/1227.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1229"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/33f9e2db01771f.gif" alt="№ 1229" width="100%">][mv-preview]
+
+<div>
+
+[<b>À la nuit tombée · Tenue de la pose</b>][mv-title]
+
+</div><a href="https://x.com/FioreGloves"><div><sub>@FioreGloves</sub></div></a><a href="../usecases/fr/1229.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1237"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/21e28396fb6231.gif" alt="№ 1237" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène de rue · Chang&#8203;ement d’angle · 20 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/MasonMosen"><div><sub>@MasonMosen</sub></div></a><a href="../usecases/fr/1237.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1268"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3b330870a7f77d.gif" alt="№ 1268" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène de rue · Cadra&#8203;ge en selfie · 18.9 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/kuri_matsu1"><div><sub>@kuri_matsu1</sub></div></a><a href="../usecases/fr/1268.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1270"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/43440191c92c57.gif" alt="№ 1270" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Jeu de regar&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/bobolv235824"><div><sub>@bobolv235824</sub></div></a><a href="../usecases/fr/1270.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1271"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c2a35c2cb2f3af.gif" alt="№ 1271" width="100%">][mv-preview]
+
+<div>
+
+[<b>À la nuit tombée · Jeu de regar&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/kreaix"><div><sub>@kreaix</sub></div></a><a href="../usecases/fr/1271.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1273"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7046d31c03f125.gif" alt="№ 1273" width="100%">][mv-preview]
+
+<div>
+
+[<b>Séance de sport · Chang&#8203;ement d’angle</b>][mv-title]
+
+</div><a href="https://x.com/AJCreatesAI"><div><sub>@AJCreatesAI</sub></div></a><a href="../usecases/fr/1273.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1278"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5a15f035ed58a7.gif" alt="№ 1278" width="100%">][mv-preview]
+
+<div>
+
+[<b>Beauté en gros plan · Parole à l’écran</b>][mv-title]
+
+</div><a href="https://x.com/anujbhargava50"><div><sub>@anujbhargava50</sub></div></a><a href="../usecases/fr/1278.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1279"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dd374d46ef99da.gif" alt="№ 1279" width="100%">][mv-preview]
+
+<div>
+
+[<b>Séance de sport · Pas à pas</b>][mv-title]
+
+</div><a href="https://x.com/entyper"><div><sub>@entyper</sub></div></a><a href="../usecases/fr/1279.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1284"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c23590c3aba975.gif" alt="№ 1284" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tenue · Métam&#8203;orpho&#8203;se · 17.2 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/iambiluchan"><div><sub>@iambiluchan</sub></div></a><a href="../usecases/fr/1284.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1285"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/82dee60490f7e4.gif" alt="№ 1285" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Tenue de la pose · 20 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/johnAGI168"><div><sub>@johnAGI168</sub></div></a><a href="../usecases/fr/1285.md">Détails</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1299"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8649bafdfbb126.gif" alt="№ 1299" width="100%">][mv-preview]
+
+<div>
+
+[<b>Scène hiver&#8203;nale · Jeu de pas · 30 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/follow8801"><div><sub>@follow8801</sub></div></a><a href="../usecases/fr/1299.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1302"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/8a1716d7025326.gif" alt="№ 1302" width="100%">][mv-preview]
+
+<div>
+
+[<b>À la nuit tombée · Pas de danse</b>][mv-title]
+
+</div><a href="https://x.com/iambiluchan"><div><sub>@iambiluchan</sub></div></a><a href="../usecases/fr/1302.md">Détails</a>
+
+</td><td width="33%" valign="top"><a id="case-1306"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bd3c569ad2b770.gif" alt="№ 1306" width="100%">][mv-preview]
+
+<div>
+
+[<b>Visage à l’écran · Chang&#8203;ement d’angle · 15 secon&#8203;des</b>][mv-title]
+
+</div><a href="https://x.com/FioreGloves"><div><sub>@FioreGloves</sub></div></a><a href="../usecases/fr/1306.md">Détails</a>
 
 </td></tr>
 </table>

@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · [ja](gallery-interview-ja.md) · **ko** · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (35)](browse-ko.md#comparisons) · [프롬프트 전문 (56)](browse-ko.md#prompts)
+[표현 기법별로 보기 (10)](browse-ko.md) · [모델 비교 (72)](browse-ko.md#comparisons) · [프롬프트 전문 (101)](browse-ko.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -207,7 +207,17 @@
 
 </div><a href="https://x.com/SyntaxDiffusion"><div><sub>@SyntaxDiffusion</sub></div></a><a href="../usecases/ko/762.md">상세 보기</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-914"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b6c15e389fed.gif" alt="№ 914" width="100%">][mv-preview]
+
+<div>
+
+[<b>거리 풍경 · 마이크 앞에서</b>][mv-title]
+
+</div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/ko/914.md">상세 보기</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🎵 뮤직비디오](gallery-music-ko.md) · [갤러리로 돌아가기](../README_ko.md#menu) · [📚 튜토리얼과 지식 해설 →](gallery-tutorial-ko.md)

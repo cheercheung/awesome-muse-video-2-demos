@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · [ja](gallery-interview-ja.md) · [ko](gallery-interview-ko.md) · **de** · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (56)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (72)](browse-de.md#comparisons) · [Vollständige Prompts (101)](browse-de.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -207,7 +207,17 @@
 
 </div><a href="https://x.com/SyntaxDiffusion"><div><sub>@SyntaxDiffusion</sub></div></a><a href="../usecases/de/762.md">Details</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-914"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b6c15e389fed.gif" alt="№ 914" width="100%">][mv-preview]
+
+<div>
+
+[<b>Straß&#8203;ensze&#8203;ne · Am Mikro&#8203;fon</b>][mv-title]
+
+</div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/de/914.md">Details</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🎵 Musikvideos](gallery-music-de.md) · [Zurück zur Galerie](../README_de.md#menu) · [📚 Anleitungen und Erklärvideos →](gallery-tutorial-de.md)

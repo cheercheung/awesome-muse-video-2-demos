@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (35)](browse-ru.md#comparisons) · [Полные промпты (56)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (72)](browse-ru.md#comparisons) · [Полные промпты (101)](browse-ru.md#prompts)
 
 <a id="category-product"></a>
 
@@ -133,6 +133,99 @@
 [<b>Два нажат&#8203;ия на пресс для чесно&#8203;ка</b>][mv-title]
 
 </div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/ru/890.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-973"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/747faf20b1dc84.gif" alt="№ 973" width="100%">][mv-preview]
+
+<div>
+
+[<b>У двери · Товар крупн&#8203;ым планом</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/ru/973.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1060"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f5f22e72ec0526.gif" alt="№ 1060" width="100%">][mv-preview]
+
+<div>
+
+[<b>На столе · Первое появл&#8203;ение · 15.7 с</b>][mv-title]
+
+</div><a href="https://x.com/mauricioo_ai"><div><sub>@mauricioo_ai</sub></div></a><a href="../usecases/ru/1060.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1062"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4d47ca6c3cf9b1.gif" alt="№ 1062" width="100%">][mv-preview]
+
+<div>
+
+[<b>Корзи&#8203;на для пикни&#8203;ка · Момент откры&#8203;тия</b>][mv-title]
+
+</div><a href="https://x.com/harboriis"><div><sub>@harboriis</sub></div></a><a href="../usecases/ru/1062.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1164"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ddee8b11c3f98e.gif" alt="№ 1164" width="100%">][mv-preview]
+
+<div>
+
+[<b>Наряд · Первое появл&#8203;ение</b>][mv-title]
+
+</div><a href="https://x.com/ShahidA15852"><div><sub>@ShahidA15852</sub></div></a><a href="../usecases/ru/1164.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1167"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/29b40f1fb8d946.gif" alt="№ 1167" width="100%">][mv-preview]
+
+<div>
+
+[<b>Еда крупн&#8203;ым планом · Смена планов</b>][mv-title]
+
+</div><a href="https://x.com/kumo0x"><div><sub>@kumo0x</sub></div></a><a href="../usecases/ru/1167.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1274"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e897c78f9a97e2.gif" alt="№ 1274" width="100%">][mv-preview]
+
+<div>
+
+[<b>На воде · Момент касан&#8203;ия</b>][mv-title]
+
+</div><a href="https://x.com/arsalannazir07"><div><sub>@arsalannazir07</sub></div></a><a href="../usecases/ru/1274.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1277"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/22f31d6b9a25fd.gif" alt="№ 1277" width="100%">][mv-preview]
+
+<div>
+
+[<b>Гитара · По шагам</b>][mv-title]
+
+</div><a href="https://x.com/meng_dagg695"><div><sub>@meng_dagg695</sub></div></a><a href="../usecases/ru/1277.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1283"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c540e4fa28a334.gif" alt="№ 1283" width="100%">][mv-preview]
+
+<div>
+
+[<b>Пряжа и петли · По шагам</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/ru/1283.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1292"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b163aa4fbb3728.gif" alt="№ 1292" width="100%">][mv-preview]
+
+<div>
+
+[<b>Бытов&#8203;ой предм&#8203;ет · По шагам</b>][mv-title]
+
+</div><a href="https://x.com/RizwanAly07"><div><sub>@RizwanAly07</sub></div></a><a href="../usecases/ru/1292.md">Детали</a>
 
 </td></tr>
 </table>

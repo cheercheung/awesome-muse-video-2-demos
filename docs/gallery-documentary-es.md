@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · **es** · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (35)](browse-es.md#comparisons) · [Instrucciones de generación completas (56)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (72)](browse-es.md#comparisons) · [Instrucciones de generación completas (101)](browse-es.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -290,6 +290,79 @@
 </div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/es/879.md">Detalles</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-903"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/662d616f7679c1.gif" alt="№ 903" width="100%">][mv-preview]
+
+<div>
+
+[<b>Roma en una toma</b>][mv-title]
+
+</div><a href="https://x.com/ImageGardener"><div><sub>@ImageGardener</sub></div></a><a href="../usecases/es/903.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-931"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/77dd6c121eeb18.gif" alt="№ 931" width="100%">][mv-preview]
+
+<div>
+
+[<b>Vista de monta&#8203;ña · Punto de vista móvil</b>][mv-title]
+
+</div><a href="https://x.com/KeaMorganink"><div><sub>@KeaMorganink</sub></div></a><a href="../usecases/es/931.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1084"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/16e863d4370377.gif" alt="№ 1084" width="100%">][mv-preview]
+
+<div>
+
+[<b>Recin&#8203;to del palac&#8203;io · Punto de vista móvil</b>][mv-title]
+
+</div><a href="https://x.com/du_zt523523523"><div><sub>@du_zt523523523</sub></div></a><a href="../usecases/es/1084.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1196"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1374a915c174b7.gif" alt="№ 1196" width="100%">][mv-preview]
+
+<div>
+
+[<b>Escena calle&#8203;jera · Punto de vista móvil · 53.1 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/yooyoyoy"><div><sub>@yooyoyoy</sub></div></a><a href="../usecases/es/1196.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1203"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ff35b811460174.gif" alt="№ 1203" width="100%">][mv-preview]
+
+<div>
+
+[<b>Plane&#8203;ta Tierra · Cambi&#8203;os de plano · 60 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/LaurenTelsaz"><div><sub>@LaurenTelsaz</sub></div></a><a href="../usecases/es/1203.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1236"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dd6908b85ca52e.gif" alt="№ 1236" width="100%">][mv-preview]
+
+<div>
+
+[<b>Fútbol · El dispa&#8203;ro</b>][mv-title]
+
+</div><a href="https://x.com/Aqib__786Ai"><div><sub>@Aqib__786Ai</sub></div></a><a href="../usecases/es/1236.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1297"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a082483997dbc.gif" alt="№ 1297" width="100%">][mv-preview]
+
+<div>
+
+[<b>Mural&#8203;las del casti&#8203;llo · En vuelo</b>][mv-title]
+
+</div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/es/1297.md">Detalles</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📚 Tutoriales y divulgación](gallery-tutorial-es.md) · [Volver a la galería](../README_es.md#menu) · [🧪 Experimentos creativos →](gallery-experiment-es.md)

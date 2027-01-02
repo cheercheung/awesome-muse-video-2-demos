@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (56)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (72)](browse-en.md#comparisons) · [Full prompts (101)](browse-en.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -290,6 +290,79 @@
 </div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/879.md">Details</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-903"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/662d616f7679c1.gif" alt="№ 903" width="100%">][mv-preview]
+
+<div>
+
+[<b>Rome in a single take</b>][mv-title]
+
+</div><a href="https://x.com/ImageGardener"><div><sub>@ImageGardener</sub></div></a><a href="../usecases/903.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-931"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/77dd6c121eeb18.gif" alt="№ 931" width="100%">][mv-preview]
+
+<div>
+
+[<b>Mount&#8203;ain view · A moving viewp&#8203;oint</b>][mv-title]
+
+</div><a href="https://x.com/KeaMorganink"><div><sub>@KeaMorganink</sub></div></a><a href="../usecases/931.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1084"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/16e863d4370377.gif" alt="№ 1084" width="100%">][mv-preview]
+
+<div>
+
+[<b>Palace groun&#8203;ds · A moving viewp&#8203;oint</b>][mv-title]
+
+</div><a href="https://x.com/du_zt523523523"><div><sub>@du_zt523523523</sub></div></a><a href="../usecases/1084.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1196"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1374a915c174b7.gif" alt="№ 1196" width="100%">][mv-preview]
+
+<div>
+
+[<b>Street scene · A moving viewp&#8203;oint · 53.1 secon&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/yooyoyoy"><div><sub>@yooyoyoy</sub></div></a><a href="../usecases/1196.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1203"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ff35b811460174.gif" alt="№ 1203" width="100%">][mv-preview]
+
+<div>
+
+[<b>Planet Earth · Shot trans&#8203;ition&#8203;s · 60 secon&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/LaurenTelsaz"><div><sub>@LaurenTelsaz</sub></div></a><a href="../usecases/1203.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1236"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dd6908b85ca52e.gif" alt="№ 1236" width="100%">][mv-preview]
+
+<div>
+
+[<b>Footb&#8203;all · The strike</b>][mv-title]
+
+</div><a href="https://x.com/Aqib__786Ai"><div><sub>@Aqib__786Ai</sub></div></a><a href="../usecases/1236.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1297"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a082483997dbc.gif" alt="№ 1297" width="100%">][mv-preview]
+
+<div>
+
+[<b>Castle walls · In flight</b>][mv-title]
+
+</div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/1297.md">Details</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📚 Tutorials and explainers](gallery-tutorial-en.md) · [Back to gallery](../README.md#menu) · [🧪 Creative experiments →](gallery-experiment-en.md)

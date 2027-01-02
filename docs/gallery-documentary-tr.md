@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · **tr** · [zh-TW](gallery-documentary-zh-TW.md) · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (35)](browse-tr.md#comparisons) · [Tam istemler (56)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (72)](browse-tr.md#comparisons) · [Tam istemler (101)](browse-tr.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -290,6 +290,79 @@
 </div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/tr/879.md">Detay</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-903"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/662d616f7679c1.gif" alt="№ 903" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tek planda Roma</b>][mv-title]
+
+</div><a href="https://x.com/ImageGardener"><div><sub>@ImageGardener</sub></div></a><a href="../usecases/tr/903.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-931"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/77dd6c121eeb18.gif" alt="№ 931" width="100%">][mv-preview]
+
+<div>
+
+[<b>Dağ manza&#8203;rası · Harek&#8203;etli bakış açısı</b>][mv-title]
+
+</div><a href="https://x.com/KeaMorganink"><div><sub>@KeaMorganink</sub></div></a><a href="../usecases/tr/931.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1084"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/16e863d4370377.gif" alt="№ 1084" width="100%">][mv-preview]
+
+<div>
+
+[<b>Saray · Harek&#8203;etli bakış açısı</b>][mv-title]
+
+</div><a href="https://x.com/du_zt523523523"><div><sub>@du_zt523523523</sub></div></a><a href="../usecases/tr/1084.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1196"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1374a915c174b7.gif" alt="№ 1196" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sokak sahne&#8203;si · Harek&#8203;etli bakış açısı · 53.1 saniye</b>][mv-title]
+
+</div><a href="https://x.com/yooyoyoy"><div><sub>@yooyoyoy</sub></div></a><a href="../usecases/tr/1196.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1203"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ff35b811460174.gif" alt="№ 1203" width="100%">][mv-preview]
+
+<div>
+
+[<b>Dünya · Plan geçiş&#8203;leri · 60 saniye</b>][mv-title]
+
+</div><a href="https://x.com/LaurenTelsaz"><div><sub>@LaurenTelsaz</sub></div></a><a href="../usecases/tr/1203.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1236"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dd6908b85ca52e.gif" alt="№ 1236" width="100%">][mv-preview]
+
+<div>
+
+[<b>Futbol · Vuruş</b>][mv-title]
+
+</div><a href="https://x.com/Aqib__786Ai"><div><sub>@Aqib__786Ai</sub></div></a><a href="../usecases/tr/1236.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1297"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a082483997dbc.gif" alt="№ 1297" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kale surla&#8203;rı · Uçuşta</b>][mv-title]
+
+</div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/tr/1297.md">Detay</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📚 Eğitim ve bilim videoları](gallery-tutorial-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🧪 Yaratıcı denemeler →](gallery-experiment-tr.md)

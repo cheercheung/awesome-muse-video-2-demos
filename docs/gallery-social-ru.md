@@ -4,7 +4,7 @@
 
 [en](gallery-social-en.md) · [es](gallery-social-es.md) · [pt](gallery-social-pt.md) · [ja](gallery-social-ja.md) · [ko](gallery-social-ko.md) · [de](gallery-social-de.md) · [fr](gallery-social-fr.md) · [tr](gallery-social-tr.md) · [zh-TW](gallery-social-zh-TW.md) · [zh-CN](gallery-social-zh-CN.md) · **ru**
 
-[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (35)](browse-ru.md#comparisons) · [Полные промпты (56)](browse-ru.md#prompts)
+[Поиск по приёмам (10)](browse-ru.md) · [Сравнение моделей (72)](browse-ru.md#comparisons) · [Полные промпты (101)](browse-ru.md#prompts)
 
 <a id="category-social"></a>
 
@@ -1509,7 +1509,337 @@
 
 </div><a href="https://x.com/AIMevzulari"><div><sub>@AIMevzulari</sub></div></a><a href="../usecases/ru/898.md">Детали</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-907"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/49e4f8058a9432.gif" alt="№ 907" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Момент касан&#8203;ия</b>][mv-title]
+
+</div><a href="https://x.com/Marine_Masahisa"><div><sub>@Marine_Masahisa</sub></div></a><a href="../usecases/ru/907.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-912"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/240ea69f3f40aa.gif" alt="№ 912" width="100%">][mv-preview]
+
+<div>
+
+[<b>У бассе&#8203;йна · Ракурс селфи</b>][mv-title]
+
+</div><a href="https://x.com/PromptSin"><div><sub>@PromptSin</sub></div></a><a href="../usecases/ru/912.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-921"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/acbeac4d3f95f2.gif" alt="№ 921" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Двое в кадре</b>][mv-title]
+
+</div><a href="https://x.com/hide_AI_hukugyo"><div><sub>@hide_AI_hukugyo</sub></div></a><a href="../usecases/ru/921.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-924"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d3273173c2c671.gif" alt="№ 924" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Мелкие жесты</b>][mv-title]
+
+</div><a href="https://x.com/NekozeBGM"><div><sub>@NekozeBGM</sub></div></a><a href="../usecases/ru/924.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-928"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/eaa3cc4b1dc43b.gif" alt="№ 928" width="100%">][mv-preview]
+
+<div>
+
+[<b>У двери · Двое в кадре</b>][mv-title]
+
+</div><a href="https://x.com/teghral"><div><sub>@teghral</sub></div></a><a href="../usecases/ru/928.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-929"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5f01e2066a6ba8.gif" alt="№ 929" width="100%">][mv-preview]
+
+<div>
+
+[<b>В магаз&#8203;ине · Шаги</b>][mv-title]
+
+</div><a href="https://x.com/teghral"><div><sub>@teghral</sub></div></a><a href="../usecases/ru/929.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-945"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7c1dd73818c26f.gif" alt="№ 945" width="100%">][mv-preview]
+
+<div>
+
+[<b>За столом · Товар крупн&#8203;ым планом</b>][mv-title]
+
+</div><a href="https://x.com/kawaii_chikyugi"><div><sub>@kawaii_chikyugi</sub></div></a><a href="../usecases/ru/945.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-946"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e721b0a5313960.gif" alt="№ 946" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Шаги</b>][mv-title]
+
+</div><a href="https://x.com/count3to1interr"><div><sub>@count3to1interr</sub></div></a><a href="../usecases/ru/946.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-950"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7749d44444e8e7.gif" alt="№ 950" width="100%">][mv-preview]
+
+<div>
+
+[<b>Горный пейзаж · В движе&#8203;нии</b>][mv-title]
+
+</div><a href="https://x.com/nagata_hideyuki"><div><sub>@nagata_hideyuki</sub></div></a><a href="../usecases/ru/950.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-954"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e9492341d68c4a.gif" alt="№ 954" width="100%">][mv-preview]
+
+<div>
+
+[<b>Фейер&#8203;верк · Ракурс селфи</b>][mv-title]
+
+</div><a href="https://x.com/PixeliaPictures"><div><sub>@PixeliaPictures</sub></div></a><a href="../usecases/ru/954.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-980"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0d74e256ca9331.gif" alt="№ 980" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Первый кусоч&#8203;ек</b>][mv-title]
+
+</div><a href="https://x.com/8hEF2ykFWy1710"><div><sub>@8hEF2ykFWy1710</sub></div></a><a href="../usecases/ru/980.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-982"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/da4de0b0c6d6a2.gif" alt="№ 982" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Групп&#8203;овая сцена</b>][mv-title]
+
+</div><a href="https://x.com/NekozeBGM"><div><sub>@NekozeBGM</sub></div></a><a href="../usecases/ru/982.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-983"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5a15eb06cb50bc.gif" alt="№ 983" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Прыжок и призе&#8203;млени&#8203;е</b>][mv-title]
+
+</div><a href="https://x.com/8hEF2ykFWy1710"><div><sub>@8hEF2ykFWy1710</sub></div></a><a href="../usecases/ru/983.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-985"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/86c3c89e32ed47.gif" alt="№ 985" width="100%">][mv-preview]
+
+<div>
+
+[<b>Подар&#8203;ки · Групп&#8203;овая сцена</b>][mv-title]
+
+</div><a href="https://x.com/AJCreatesAI"><div><sub>@AJCreatesAI</sub></div></a><a href="../usecases/ru/985.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-993"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/45720ee8fedcc3.gif" alt="№ 993" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Прыжок и призе&#8203;млени&#8203;е · 23.5 с</b>][mv-title]
+
+</div><a href="https://x.com/wagachanmini"><div><sub>@wagachanmini</sub></div></a><a href="../usecases/ru/993.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-994"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a257c413f5951e.gif" alt="№ 994" width="100%">][mv-preview]
+
+<div>
+
+[<b>Миска лапши · Первый кусоч&#8203;ек</b>][mv-title]
+
+</div><a href="https://x.com/bikkurisitafish"><div><sub>@bikkurisitafish</sub></div></a><a href="../usecases/ru/994.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-999"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/94e5fa79594d39.gif" alt="№ 999" width="100%">][mv-preview]
+
+<div>
+
+[<b>Фейер&#8203;верк · Смена планов</b>][mv-title]
+
+</div><a href="https://x.com/siropo_ai"><div><sub>@siropo_ai</sub></div></a><a href="../usecases/ru/999.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1002"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2329da8c8d5d15.gif" alt="№ 1002" width="100%">][mv-preview]
+
+<div>
+
+[<b>Футбол · Групп&#8203;овая сцена</b>][mv-title]
+
+</div><a href="https://x.com/teghral"><div><sub>@teghral</sub></div></a><a href="../usecases/ru/1002.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1003"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/38d2699c84b6cd.gif" alt="№ 1003" width="100%">][mv-preview]
+
+<div>
+
+[<b>Футбол · Ускор&#8203;ение</b>][mv-title]
+
+</div><a href="https://x.com/teghral"><div><sub>@teghral</sub></div></a><a href="../usecases/ru/1003.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1004"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0b3958af43629e.gif" alt="№ 1004" width="100%">][mv-preview]
+
+<div>
+
+[<b>Талис&#8203;ман · Смена планов</b>][mv-title]
+
+</div><a href="https://x.com/otofuuu_ai"><div><sub>@otofuuu_ai</sub></div></a><a href="../usecases/ru/1004.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1025"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/033dc456002fd5.gif" alt="№ 1025" width="100%">][mv-preview]
+
+<div>
+
+[<b>Футбол · Погоня</b>][mv-title]
+
+</div><a href="https://x.com/SuzukiMisaki04"><div><sub>@SuzukiMisaki04</sub></div></a><a href="../usecases/ru/1025.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1050"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f615d752ba4b03.gif" alt="№ 1050" width="100%">][mv-preview]
+
+<div>
+
+[<b>На работе · Смена угла</b>][mv-title]
+
+</div><a href="https://x.com/Romi2656"><div><sub>@Romi2656</sub></div></a><a href="../usecases/ru/1050.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1056"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/fcc95ba8049e9c.gif" alt="№ 1056" width="100%">][mv-preview]
+
+<div>
+
+[<b>Земля · Вспыш&#8203;ки света</b>][mv-title]
+
+</div><a href="https://x.com/LenaAiTools"><div><sub>@LenaAiTools</sub></div></a><a href="../usecases/ru/1056.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1107"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d3a7b6a443f8d2.gif" alt="№ 1107" width="100%">][mv-preview]
+
+<div>
+
+[<b>Кошки в кадре · Паден&#8203;ие</b>][mv-title]
+
+</div><a href="https://x.com/LinkModel_ai"><div><sub>@LinkModel_ai</sub></div></a><a href="../usecases/ru/1107.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1120"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/814da8e90fe3bc.gif" alt="№ 1120" width="100%">][mv-preview]
+
+<div>
+
+[<b>Собака в кадре · В движе&#8203;нии</b>][mv-title]
+
+</div><a href="https://x.com/Kerionlocb"><div><sub>@Kerionlocb</sub></div></a><a href="../usecases/ru/1120.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1199"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e1da9127cb6f3e.gif" alt="№ 1199" width="100%">][mv-preview]
+
+<div>
+
+[<b>Трени&#8203;ровка · Ускор&#8203;ение</b>][mv-title]
+
+</div><a href="https://x.com/kizyisback"><div><sub>@kizyisback</sub></div></a><a href="../usecases/ru/1199.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1226"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/98707d4ce1a779.gif" alt="№ 1226" width="100%">][mv-preview]
+
+<div>
+
+[<b>Город&#8203;ской пейзаж · Движе&#8203;ние камеры · 9.5 с</b>][mv-title]
+
+</div><a href="https://x.com/Ryuichi2R2"><div><sub>@Ryuichi2R2</sub></div></a><a href="../usecases/ru/1226.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1249"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/909c54313e753b.gif" alt="№ 1249" width="100%">][mv-preview]
+
+<div>
+
+[<b>Город&#8203;ской пейзаж · Танце&#8203;вальн&#8203;ые движе&#8203;ния</b>][mv-title]
+
+</div><a href="https://x.com/Alarel2026"><div><sub>@Alarel2026</sub></div></a><a href="../usecases/ru/1249.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1261"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a95e8a95404543.gif" alt="№ 1261" width="100%">][mv-preview]
+
+<div>
+
+[<b>Уличн&#8203;ая сцена · Ракурс селфи · 32.9 с</b>][mv-title]
+
+</div><a href="https://x.com/dreamina_ai"><div><sub>@dreamina_ai</sub></div></a><a href="../usecases/ru/1261.md">Детали</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1262"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d3addbcbfb349.gif" alt="№ 1262" width="100%">][mv-preview]
+
+<div>
+
+[<b>Футбол · Удар ногой · 41.3 с</b>][mv-title]
+
+</div><a href="https://x.com/dreamina_ai"><div><sub>@dreamina_ai</sub></div></a><a href="../usecases/ru/1262.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1287"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d1297ff06d9987.gif" alt="№ 1287" width="100%">][mv-preview]
+
+<div>
+
+[<b>Зимняя сцена · Погоня</b>][mv-title]
+
+</div><a href="https://x.com/art_MManowska"><div><sub>@art_MManowska</sub></div></a><a href="../usecases/ru/1287.md">Детали</a>
+
+</td><td width="33%" valign="top"><a id="case-1289"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5543ed4ccc9fff.gif" alt="№ 1289" width="100%">][mv-preview]
+
+<div>
+
+[<b>Миска лапши · В полёте</b>][mv-title]
+
+</div><a href="https://x.com/itxsarmadd"><div><sub>@itxsarmadd</sub></div></a><a href="../usecases/ru/1289.md">Детали</a>
+
+</td></tr>
 </table>
 
 [← 📣 Продвижение бренда](gallery-brand-ru.md) · [К галерее](../README_ru.md#menu) · [🎬 Игровое кино и мини-сериалы →](gallery-drama-ru.md)

@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · **ja** · [ko](gallery-interview-ko.md) · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · [zh-CN](gallery-interview-zh-CN.md) · [ru](gallery-interview-ru.md)
 
-[表現技法から探す (10)](browse-ja.md) · [モデル比較 (35)](browse-ja.md#comparisons) · [プロンプト全文 (56)](browse-ja.md#prompts)
+[表現技法から探す (10)](browse-ja.md) · [モデル比較 (72)](browse-ja.md#comparisons) · [プロンプト全文 (101)](browse-ja.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -207,7 +207,17 @@
 
 </div><a href="https://x.com/SyntaxDiffusion"><div><sub>@SyntaxDiffusion</sub></div></a><a href="../usecases/ja/762.md">詳細</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-914"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b6c15e389fed.gif" alt="№ 914" width="100%">][mv-preview]
+
+<div>
+
+[<b>街角 · マイクの前で</b>][mv-title]
+
+</div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/ja/914.md">詳細</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🎵 ミュージックビデオ](gallery-music-ja.md) · [ギャラリーに戻る](../README_ja.md#menu) · [📚 チュートリアル・解説 →](gallery-tutorial-ja.md)

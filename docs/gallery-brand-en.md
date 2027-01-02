@@ -4,7 +4,7 @@
 
 **en** · [es](gallery-brand-es.md) · [pt](gallery-brand-pt.md) · [ja](gallery-brand-ja.md) · [ko](gallery-brand-ko.md) · [de](gallery-brand-de.md) · [fr](gallery-brand-fr.md) · [tr](gallery-brand-tr.md) · [zh-TW](gallery-brand-zh-TW.md) · [zh-CN](gallery-brand-zh-CN.md) · [ru](gallery-brand-ru.md)
 
-[Techniques (10)](browse-en.md) · [Model comparisons (35)](browse-en.md#comparisons) · [Full prompts (56)](browse-en.md#prompts)
+[Techniques (10)](browse-en.md) · [Model comparisons (72)](browse-en.md#comparisons) · [Full prompts (101)](browse-en.md#prompts)
 
 <a id="category-brand"></a>
 
@@ -186,7 +186,152 @@
 
 </div><a href="https://x.com/Picsart"><div><sub>@Picsart</sub></div></a><a href="../usecases/883.md">Details</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-919"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/04296e6bf3279f.gif" alt="№ 919" width="100%">][mv-preview]
+
+<div>
+
+[<b>Cat scene · Produ&#8203;ct focus</b>][mv-title]
+
+</div><a href="https://x.com/mauricioo_ai"><div><sub>@mauricioo_ai</sub></div></a><a href="../usecases/919.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-956"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9c14de7ec3b35a.gif" alt="№ 956" width="100%">][mv-preview]
+
+<div>
+
+[<b>At work · Shot trans&#8203;ition&#8203;s</b>][mv-title]
+
+</div><a href="https://x.com/AlexeiErchov"><div><sub>@AlexeiErchov</sub></div></a><a href="../usecases/956.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-986"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f615ec5637f459.gif" alt="№ 986" width="100%">][mv-preview]
+
+<div>
+
+[<b>Mascot · Build&#8203;ing the scene</b>][mv-title]
+
+</div><a href="https://x.com/noa_ai_lover"><div><sub>@noa_ai_lover</sub></div></a><a href="../usecases/986.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1028"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ab5bb66a27d5f9.gif" alt="№ 1028" width="100%">][mv-preview]
+
+<div>
+
+[<b>At home · First appea&#8203;rance</b>][mv-title]
+
+</div><a href="https://x.com/acobp"><div><sub>@acobp</sub></div></a><a href="../usecases/1028.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1074"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/999fce4a9ae44f.gif" alt="№ 1074" width="100%">][mv-preview]
+
+<div>
+
+[<b>Mascot · Shot trans&#8203;ition&#8203;s · 28.2 secon&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/thexelta"><div><sub>@thexelta</sub></div></a><a href="../usecases/1074.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1091"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a53a04581b500e.gif" alt="№ 1091" width="100%">][mv-preview]
+
+<div>
+
+[<b>Around the table · Two in frame · 30 secon&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/LaurenTelsaz"><div><sub>@LaurenTelsaz</sub></div></a><a href="../usecases/1091.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1138"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1e94f4a3f7381b.gif" alt="№ 1138" width="100%">][mv-preview]
+
+<div>
+
+[<b>Citys&#8203;cape · A moving viewp&#8203;oint</b>][mv-title]
+
+</div><a href="https://x.com/count3to1interr"><div><sub>@count3to1interr</sub></div></a><a href="../usecases/1138.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1161"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0936b2ab22ea6e.gif" alt="№ 1161" width="100%">][mv-preview]
+
+<div>
+
+[<b>Holid&#8203;ay gifts · Shot trans&#8203;ition&#8203;s</b>][mv-title]
+
+</div><a href="https://x.com/lopez_gillopez"><div><sub>@lopez_gillopez</sub></div></a><a href="../usecases/1161.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1163"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/52fc319bd15aa5.gif" alt="№ 1163" width="100%">][mv-preview]
+
+<div>
+
+[<b>Winter scene · In flight</b>][mv-title]
+
+</div><a href="https://x.com/DesignaAI"><div><sub>@DesignaAI</sub></div></a><a href="../usecases/1163.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1194"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/37de103ccfdb59.gif" alt="№ 1194" width="100%">][mv-preview]
+
+<div>
+
+[<b>Winter scene · In flight · 30 secon&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/savchov50191"><div><sub>@savchov50191</sub></div></a><a href="../usecases/1194.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1251"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/bd1bbf076eff45.gif" alt="№ 1251" width="100%">][mv-preview]
+
+<div>
+
+[<b>Street scene · Selfie frami&#8203;ng · 10 secon&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/DVaryom"><div><sub>@DVaryom</sub></div></a><a href="../usecases/1251.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1259"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/283ce9fa4a61fd.gif" alt="№ 1259" width="100%">][mv-preview]
+
+<div>
+
+[<b>Winter scene · Ensem&#8203;ble scene</b>][mv-title]
+
+</div><a href="https://x.com/Alarel2026"><div><sub>@Alarel2026</sub></div></a><a href="../usecases/1259.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1282"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3c4d6158a8cef6.gif" alt="№ 1282" width="100%">][mv-preview]
+
+<div>
+
+[<b>A drink in hand · Picki&#8203;ng up speed</b>][mv-title]
+
+</div><a href="https://x.com/MonetizationDon"><div><sub>@MonetizationDon</sub></div></a><a href="../usecases/1282.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1293"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9c2536934c6562.gif" alt="№ 1293" width="100%">][mv-preview]
+
+<div>
+
+[<b>Citys&#8203;cape · Shot trans&#8203;ition&#8203;s · 20 secon&#8203;ds</b>][mv-title]
+
+</div><a href="https://x.com/lufei_cn"><div><sub>@lufei_cn</sub></div></a><a href="../usecases/1293.md">Details</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🛍️ Product showcases](gallery-product-en.md) · [Back to gallery](../README.md#menu) · [📱 Social shorts →](gallery-social-en.md)

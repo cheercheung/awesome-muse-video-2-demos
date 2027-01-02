@@ -4,7 +4,7 @@
 
 [en](gallery-interview-en.md) · [es](gallery-interview-es.md) · [pt](gallery-interview-pt.md) · [ja](gallery-interview-ja.md) · [ko](gallery-interview-ko.md) · [de](gallery-interview-de.md) · [fr](gallery-interview-fr.md) · [tr](gallery-interview-tr.md) · [zh-TW](gallery-interview-zh-TW.md) · **zh-CN** · [ru](gallery-interview-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (35)](browse-zh-CN.md#comparisons) · [完整提示词 (56)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (72)](browse-zh-CN.md#comparisons) · [完整提示词 (101)](browse-zh-CN.md#prompts)
 
 <a id="category-interview"></a>
 
@@ -207,7 +207,17 @@
 
 </div><a href="https://x.com/SyntaxDiffusion"><div><sub>@SyntaxDiffusion</sub></div></a><a href="../usecases/zh-CN/762.md">详情</a>
 
-</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-914"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/90b6c15e389fed.gif" alt="№ 914" width="100%">][mv-preview]
+
+<div>
+
+[<b>街头一幕 · 麦克风前</b>][mv-title]
+
+</div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/zh-CN/914.md">详情</a>
+
+</td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🎵 音乐 MV](gallery-music-zh-CN.md) · [返回案例集](../README_zh-CN.md#menu) · [📚 教程与科普 →](gallery-tutorial-zh-CN.md)

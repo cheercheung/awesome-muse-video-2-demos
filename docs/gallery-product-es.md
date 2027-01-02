@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · **es** · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · [de](gallery-product-de.md) · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (35)](browse-es.md#comparisons) · [Instrucciones de generación completas (56)](browse-es.md#prompts)
+[Explorar por técnica (10)](browse-es.md) · [Comparativas de modelos (72)](browse-es.md#comparisons) · [Instrucciones de generación completas (101)](browse-es.md#prompts)
 
 <a id="category-product"></a>
 
@@ -133,6 +133,99 @@
 [<b>Dos apret&#8203;ones al prens&#8203;ar ajo</b>][mv-title]
 
 </div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/es/890.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-973"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/747faf20b1dc84.gif" alt="№ 973" width="100%">][mv-preview]
+
+<div>
+
+[<b>En la puerta · Produ&#8203;cto en primer plano</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/es/973.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1060"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f5f22e72ec0526.gif" alt="№ 1060" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sobre la mesa · Prime&#8203;ra apari&#8203;ción · 15.7 segun&#8203;dos</b>][mv-title]
+
+</div><a href="https://x.com/mauricioo_ai"><div><sub>@mauricioo_ai</sub></div></a><a href="../usecases/es/1060.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1062"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4d47ca6c3cf9b1.gif" alt="№ 1062" width="100%">][mv-preview]
+
+<div>
+
+[<b>Cesta de pícnic · Al abrir</b>][mv-title]
+
+</div><a href="https://x.com/harboriis"><div><sub>@harboriis</sub></div></a><a href="../usecases/es/1062.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1164"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ddee8b11c3f98e.gif" alt="№ 1164" width="100%">][mv-preview]
+
+<div>
+
+[<b>Estil&#8203;ismo · Prime&#8203;ra apari&#8203;ción</b>][mv-title]
+
+</div><a href="https://x.com/ShahidA15852"><div><sub>@ShahidA15852</sub></div></a><a href="../usecases/es/1164.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1167"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/29b40f1fb8d946.gif" alt="№ 1167" width="100%">][mv-preview]
+
+<div>
+
+[<b>Comida en primer plano · Cambi&#8203;os de plano</b>][mv-title]
+
+</div><a href="https://x.com/kumo0x"><div><sub>@kumo0x</sub></div></a><a href="../usecases/es/1167.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1274"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e897c78f9a97e2.gif" alt="№ 1274" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sobre el agua · Punto de conta&#8203;cto</b>][mv-title]
+
+</div><a href="https://x.com/arsalannazir07"><div><sub>@arsalannazir07</sub></div></a><a href="../usecases/es/1274.md">Detalles</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1277"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/22f31d6b9a25fd.gif" alt="№ 1277" width="100%">][mv-preview]
+
+<div>
+
+[<b>Guita&#8203;rra · Paso a paso</b>][mv-title]
+
+</div><a href="https://x.com/meng_dagg695"><div><sub>@meng_dagg695</sub></div></a><a href="../usecases/es/1277.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1283"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c540e4fa28a334.gif" alt="№ 1283" width="100%">][mv-preview]
+
+<div>
+
+[<b>Lana y puntos · Paso a paso</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/es/1283.md">Detalles</a>
+
+</td><td width="33%" valign="top"><a id="case-1292"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b163aa4fbb3728.gif" alt="№ 1292" width="100%">][mv-preview]
+
+<div>
+
+[<b>Objeto cotid&#8203;iano · Paso a paso</b>][mv-title]
+
+</div><a href="https://x.com/RizwanAly07"><div><sub>@RizwanAly07</sub></div></a><a href="../usecases/es/1292.md">Detalles</a>
 
 </td></tr>
 </table>

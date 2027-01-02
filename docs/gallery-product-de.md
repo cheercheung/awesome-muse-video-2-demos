@@ -4,7 +4,7 @@
 
 [en](gallery-product-en.md) · [es](gallery-product-es.md) · [pt](gallery-product-pt.md) · [ja](gallery-product-ja.md) · [ko](gallery-product-ko.md) · **de** · [fr](gallery-product-fr.md) · [tr](gallery-product-tr.md) · [zh-TW](gallery-product-zh-TW.md) · [zh-CN](gallery-product-zh-CN.md) · [ru](gallery-product-ru.md)
 
-[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (35)](browse-de.md#comparisons) · [Vollständige Prompts (56)](browse-de.md#prompts)
+[Nach Technik stöbern (10)](browse-de.md) · [Modellvergleiche (72)](browse-de.md#comparisons) · [Vollständige Prompts (101)](browse-de.md#prompts)
 
 <a id="category-product"></a>
 
@@ -133,6 +133,99 @@
 [<b>Zweim&#8203;al die Knobl&#8203;auchp&#8203;resse drück&#8203;en</b>][mv-title]
 
 </div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/de/890.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-973"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/747faf20b1dc84.gif" alt="№ 973" width="100%">][mv-preview]
+
+<div>
+
+[<b>An der Tür · Produ&#8203;kt im Fokus</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/de/973.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1060"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f5f22e72ec0526.gif" alt="№ 1060" width="100%">][mv-preview]
+
+<div>
+
+[<b>Auf dem Tisch · Erster Auftr&#8203;itt · 15.7 Sekun&#8203;den</b>][mv-title]
+
+</div><a href="https://x.com/mauricioo_ai"><div><sub>@mauricioo_ai</sub></div></a><a href="../usecases/de/1060.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1062"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/4d47ca6c3cf9b1.gif" alt="№ 1062" width="100%">][mv-preview]
+
+<div>
+
+[<b>Pickn&#8203;ickko&#8203;rb · Beim Öffnen</b>][mv-title]
+
+</div><a href="https://x.com/harboriis"><div><sub>@harboriis</sub></div></a><a href="../usecases/de/1062.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1164"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ddee8b11c3f98e.gif" alt="№ 1164" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kleid&#8203;ung · Erster Auftr&#8203;itt</b>][mv-title]
+
+</div><a href="https://x.com/ShahidA15852"><div><sub>@ShahidA15852</sub></div></a><a href="../usecases/de/1164.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1167"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/29b40f1fb8d946.gif" alt="№ 1167" width="100%">][mv-preview]
+
+<div>
+
+[<b>Essen in Nahau&#8203;fnahm&#8203;e · Schni&#8203;ttfol&#8203;ge</b>][mv-title]
+
+</div><a href="https://x.com/kumo0x"><div><sub>@kumo0x</sub></div></a><a href="../usecases/de/1167.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1274"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e897c78f9a97e2.gif" alt="№ 1274" width="100%">][mv-preview]
+
+<div>
+
+[<b>Auf dem Wasser · Berüh&#8203;rungs&#8203;punkt</b>][mv-title]
+
+</div><a href="https://x.com/arsalannazir07"><div><sub>@arsalannazir07</sub></div></a><a href="../usecases/de/1274.md">Details</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1277"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/22f31d6b9a25fd.gif" alt="№ 1277" width="100%">][mv-preview]
+
+<div>
+
+[<b>Gitar&#8203;re · Schri&#8203;tt für Schri&#8203;tt</b>][mv-title]
+
+</div><a href="https://x.com/meng_dagg695"><div><sub>@meng_dagg695</sub></div></a><a href="../usecases/de/1277.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1283"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c540e4fa28a334.gif" alt="№ 1283" width="100%">][mv-preview]
+
+<div>
+
+[<b>Garn und Masch&#8203;en · Schri&#8203;tt für Schri&#8203;tt</b>][mv-title]
+
+</div><a href="https://x.com/ElaraVisionAI"><div><sub>@ElaraVisionAI</sub></div></a><a href="../usecases/de/1283.md">Details</a>
+
+</td><td width="33%" valign="top"><a id="case-1292"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b163aa4fbb3728.gif" alt="№ 1292" width="100%">][mv-preview]
+
+<div>
+
+[<b>Allta&#8203;gsgeg&#8203;ensta&#8203;nd · Schri&#8203;tt für Schri&#8203;tt</b>][mv-title]
+
+</div><a href="https://x.com/RizwanAly07"><div><sub>@RizwanAly07</sub></div></a><a href="../usecases/de/1292.md">Details</a>
 
 </td></tr>
 </table>

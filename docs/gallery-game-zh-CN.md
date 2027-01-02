@@ -4,7 +4,7 @@
 
 [en](gallery-game-en.md) · [es](gallery-game-es.md) · [pt](gallery-game-pt.md) · [ja](gallery-game-ja.md) · [ko](gallery-game-ko.md) · [de](gallery-game-de.md) · [fr](gallery-game-fr.md) · [tr](gallery-game-tr.md) · [zh-TW](gallery-game-zh-TW.md) · **zh-CN** · [ru](gallery-game-ru.md)
 
-[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (35)](browse-zh-CN.md#comparisons) · [完整提示词 (56)](browse-zh-CN.md#prompts)
+[玩法标签 (10)](browse-zh-CN.md) · [模型对比 (72)](browse-zh-CN.md#comparisons) · [完整提示词 (101)](browse-zh-CN.md#prompts)
 
 <a id="category-game"></a>
 
@@ -102,6 +102,161 @@
 [<b>冲刺后亮出&#8203;稀有角色卡</b>][mv-title]
 
 </div><a href="https://x.com/Ukiyo_il"><div><sub>@Ukiyo_il</sub></div></a><a href="../usecases/zh-CN/881.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-917"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/09e8ce24e86a07.gif" alt="№ 917" width="100%">][mv-preview]
+
+<div>
+
+[<b>比赛日 · 追逐</b>][mv-title]
+
+</div><a href="https://x.com/rmncore7"><div><sub>@rmncore7</sub></div></a><a href="../usecases/zh-CN/917.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-961"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f5d758f3615ee4.gif" alt="№ 961" width="100%">][mv-preview]
+
+<div>
+
+[<b>机械角色 · 场景搭建</b>][mv-title]
+
+</div><a href="https://x.com/getkomusen"><div><sub>@getkomusen</sub></div></a><a href="../usecases/zh-CN/961.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1017"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/53d82a3ce30971.gif" alt="№ 1017" width="100%">][mv-preview]
+
+<div>
+
+[<b>机械角色 · 定格姿势</b>][mv-title]
+
+</div><a href="https://x.com/zzz202O"><div><sub>@zzz202O</sub></div></a><a href="../usecases/zh-CN/1017.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1018"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/de811085d4b95f.gif" alt="№ 1018" width="100%">][mv-preview]
+
+<div>
+
+[<b>奇幻世界 · 攻防节奏</b>][mv-title]
+
+</div><a href="https://x.com/CiferFusion"><div><sub>@CiferFusion</sub></div></a><a href="../usecases/zh-CN/1018.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1042"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f2b816a6d0c254.gif" alt="№ 1042" width="100%">][mv-preview]
+
+<div>
+
+[<b>太空 · 镜头衔接</b>][mv-title]
+
+</div><a href="https://x.com/AShilon"><div><sub>@AShilon</sub></div></a><a href="../usecases/zh-CN/1042.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1089"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/92f4fe48091ef9.gif" alt="№ 1089" width="100%">][mv-preview]
+
+<div>
+
+[<b>飞龙现身 · 攻防节奏</b>][mv-title]
+
+</div><a href="https://x.com/cwayne_tan"><div><sub>@cwayne_tan</sub></div></a><a href="../usecases/zh-CN/1089.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1117"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c8ce959b3139e9.gif" alt="№ 1117" width="100%">][mv-preview]
+
+<div>
+
+[<b>城市风光 · 逐步加速</b>][mv-title]
+
+</div><a href="https://x.com/Pasta_Aquila"><div><sub>@Pasta_Aquila</sub></div></a><a href="../usecases/zh-CN/1117.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1147"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ecff70a99cf7ce.gif" alt="№ 1147" width="100%">][mv-preview]
+
+<div>
+
+[<b>机械角色 · 攻防节奏</b>][mv-title]
+
+</div><a href="https://x.com/munimuni"><div><sub>@munimuni</sub></div></a><a href="../usecases/zh-CN/1147.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1157"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7a9047916652a5.gif" alt="№ 1157" width="100%">][mv-preview]
+
+<div>
+
+[<b>机械角色 · 下落动作</b>][mv-title]
+
+</div><a href="https://x.com/old_pgmrs_will"><div><sub>@old_pgmrs_will</sub></div></a><a href="../usecases/zh-CN/1157.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1185"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/da1aecb5a1324b.gif" alt="№ 1185" width="100%">][mv-preview]
+
+<div>
+
+[<b>太空 · 空中飞行</b>][mv-title]
+
+</div><a href="https://x.com/ttchuong7891"><div><sub>@ttchuong7891</sub></div></a><a href="../usecases/zh-CN/1185.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1224"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/2daca44910121e.gif" alt="№ 1224" width="100%">][mv-preview]
+
+<div>
+
+[<b>比赛日 · 空中飞行</b>][mv-title]
+
+</div><a href="https://x.com/mave_yukikaze_"><div><sub>@mave_yukikaze_</sub></div></a><a href="../usecases/zh-CN/1224.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1264"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b913750e3de29c.gif" alt="№ 1264" width="100%">][mv-preview]
+
+<div>
+
+[<b>游戏画面 · 攻防节奏</b>][mv-title]
+
+</div><a href="https://x.com/MengTo"><div><sub>@MengTo</sub></div></a><a href="../usecases/zh-CN/1264.md">详情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1266"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/31acc9268a3804.gif" alt="№ 1266" width="100%">][mv-preview]
+
+<div>
+
+[<b>城堡 · 镜头衔接</b>][mv-title]
+
+</div><a href="https://x.com/FableForge_AI"><div><sub>@FableForge_AI</sub></div></a><a href="../usecases/zh-CN/1266.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1312"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ce0cd50433bdf3.gif" alt="№ 1312" width="100%">][mv-preview]
+
+<div>
+
+[<b>披甲战士 · 定格姿势</b>][mv-title]
+
+</div><a href="https://x.com/KROKENHEIM"><div><sub>@KROKENHEIM</sub></div></a><a href="../usecases/zh-CN/1312.md">详情</a>
+
+</td><td width="33%" valign="top"><a id="case-1315"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e93c6af1a2956e.gif" alt="№ 1315" width="100%">][mv-preview]
+
+<div>
+
+[<b>怪物现身 · 攻防节奏</b>][mv-title]
+
+</div><a href="https://x.com/Sweety06Ai"><div><sub>@Sweety06Ai</sub></div></a><a href="../usecases/zh-CN/1315.md">详情</a>
 
 </td></tr>
 </table>

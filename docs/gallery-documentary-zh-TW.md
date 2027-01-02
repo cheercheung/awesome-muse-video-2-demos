@@ -4,7 +4,7 @@
 
 [en](gallery-documentary-en.md) · [es](gallery-documentary-es.md) · [pt](gallery-documentary-pt.md) · [ja](gallery-documentary-ja.md) · [ko](gallery-documentary-ko.md) · [de](gallery-documentary-de.md) · [fr](gallery-documentary-fr.md) · [tr](gallery-documentary-tr.md) · **zh-TW** · [zh-CN](gallery-documentary-zh-CN.md) · [ru](gallery-documentary-ru.md)
 
-[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (35)](browse-zh-TW.md#comparisons) · [完整提示詞 (56)](browse-zh-TW.md#prompts)
+[依創作手法瀏覽 (10)](browse-zh-TW.md) · [模型比較 (72)](browse-zh-TW.md#comparisons) · [完整提示詞 (101)](browse-zh-TW.md#prompts)
 
 <a id="category-documentary"></a>
 
@@ -290,6 +290,79 @@
 </div><a href="https://x.com/khangnguyen_ai"><div><sub>@khangnguyen_ai</sub></div></a><a href="../usecases/zh-TW/879.md">詳情</a>
 
 </td></tr>
+<tr><td width="33%" valign="top"><a id="case-903"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/662d616f7679c1.gif" alt="№ 903" width="100%">][mv-preview]
+
+<div>
+
+[<b>一鏡走過羅馬</b>][mv-title]
+
+</div><a href="https://x.com/ImageGardener"><div><sub>@ImageGardener</sub></div></a><a href="../usecases/zh-TW/903.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-931"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/77dd6c121eeb18.gif" alt="№ 931" width="100%">][mv-preview]
+
+<div>
+
+[<b>山景 · 視角移動</b>][mv-title]
+
+</div><a href="https://x.com/KeaMorganink"><div><sub>@KeaMorganink</sub></div></a><a href="../usecases/zh-TW/931.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1084"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/16e863d4370377.gif" alt="№ 1084" width="100%">][mv-preview]
+
+<div>
+
+[<b>宮殿 · 視角移動</b>][mv-title]
+
+</div><a href="https://x.com/du_zt523523523"><div><sub>@du_zt523523523</sub></div></a><a href="../usecases/zh-TW/1084.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1196"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1374a915c174b7.gif" alt="№ 1196" width="100%">][mv-preview]
+
+<div>
+
+[<b>街頭一幕 · 視角移動 · 53.1 秒</b>][mv-title]
+
+</div><a href="https://x.com/yooyoyoy"><div><sub>@yooyoyoy</sub></div></a><a href="../usecases/zh-TW/1196.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1203"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ff35b811460174.gif" alt="№ 1203" width="100%">][mv-preview]
+
+<div>
+
+[<b>地球 · 鏡頭銜接 · 60 秒</b>][mv-title]
+
+</div><a href="https://x.com/LaurenTelsaz"><div><sub>@LaurenTelsaz</sub></div></a><a href="../usecases/zh-TW/1203.md">詳情</a>
+
+</td><td width="33%" valign="top"><a id="case-1236"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dd6908b85ca52e.gif" alt="№ 1236" width="100%">][mv-preview]
+
+<div>
+
+[<b>足球 · 踢出的瞬間</b>][mv-title]
+
+</div><a href="https://x.com/Aqib__786Ai"><div><sub>@Aqib__786Ai</sub></div></a><a href="../usecases/zh-TW/1236.md">詳情</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1297"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1a082483997dbc.gif" alt="№ 1297" width="100%">][mv-preview]
+
+<div>
+
+[<b>城堡 · 空中飛行</b>][mv-title]
+
+</div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/zh-TW/1297.md">詳情</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 📚 教學與科普](gallery-tutorial-zh-TW.md) · [回到作品集](../README_zh-TW.md#menu) · [🧪 創意實驗 →](gallery-experiment-zh-TW.md)

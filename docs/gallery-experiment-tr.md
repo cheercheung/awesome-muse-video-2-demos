@@ -4,7 +4,7 @@
 
 [en](gallery-experiment-en.md) · [es](gallery-experiment-es.md) · [pt](gallery-experiment-pt.md) · [ja](gallery-experiment-ja.md) · [ko](gallery-experiment-ko.md) · [de](gallery-experiment-de.md) · [fr](gallery-experiment-fr.md) · **tr** · [zh-TW](gallery-experiment-zh-TW.md) · [zh-CN](gallery-experiment-zh-CN.md) · [ru](gallery-experiment-ru.md)
 
-[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (35)](browse-tr.md#comparisons) · [Tam istemler (56)](browse-tr.md#prompts)
+[Tekniğe göre göz at (10)](browse-tr.md) · [Model karşılaştırmaları (72)](browse-tr.md#comparisons) · [Tam istemler (101)](browse-tr.md#prompts)
 
 <a id="category-experiment"></a>
 
@@ -1736,7 +1736,586 @@
 
 </div><a href="https://x.com/LeoGabrielny"><div><sub>@LeoGabrielny</sub></div></a><a href="../usecases/tr/899.md">Detay</a>
 
-</td><td width="33%" valign="top"></td></tr>
+</td><td width="33%" valign="top"><a id="case-915"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0a506db5f5991c.gif" alt="№ 915" width="100%">][mv-preview]
+
+<div>
+
+[<b>Maden&#8203;de · Koval&#8203;amaca</b>][mv-title]
+
+</div><a href="https://x.com/newmediapioneer"><div><sub>@newmediapioneer</sub></div></a><a href="../usecases/tr/915.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-926"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1be5c70b5356d6.gif" alt="№ 926" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kadra&#8203;jda bir yüz · Sahne kurul&#8203;umu</b>][mv-title]
+
+</div><a href="https://x.com/ezapi_app"><div><sub>@ezapi_app</sub></div></a><a href="../usecases/tr/926.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-943"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/602441a58d8683.gif" alt="№ 943" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kadra&#8203;jda bir yüz · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/muku_sns"><div><sub>@muku_sns</sub></div></a><a href="../usecases/tr/943.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-953"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c4a26d35ee7780.gif" alt="№ 953" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sofra&#8203;da · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/under_dogma"><div><sub>@under_dogma</sub></div></a><a href="../usecases/tr/953.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-955"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5574fc690f4638.gif" alt="№ 955" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kent manza&#8203;rası · Plan geçiş&#8203;leri</b>][mv-title]
+
+</div><a href="https://x.com/PixVerseCreator"><div><sub>@PixVerseCreator</sub></div></a><a href="../usecases/tr/955.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-963"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5b4998526d8fb5.gif" alt="№ 963" width="100%">][mv-preview]
+
+<div>
+
+[<b>Antre&#8203;nman · Kadra&#8203;jda iki kişi</b>][mv-title]
+
+</div><a href="https://x.com/muscle_centric"><div><sub>@muscle_centric</sub></div></a><a href="../usecases/tr/963.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-966"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/81c5e261eb8402.gif" alt="№ 966" width="100%">][mv-preview]
+
+<div>
+
+[<b>İç mekân · Plan geçiş&#8203;leri</b>][mv-title]
+
+</div><a href="https://x.com/arther_ex"><div><sub>@arther_ex</sub></div></a><a href="../usecases/tr/966.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-990"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9661b21ab2db55.gif" alt="№ 990" width="100%">][mv-preview]
+
+<div>
+
+[<b>Oyun sahne&#8203;si · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/Goyart_studio"><div><sub>@Goyart_studio</sub></div></a><a href="../usecases/tr/990.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-995"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3726c777be980b.gif" alt="№ 995" width="100%">][mv-preview]
+
+<div>
+
+[<b>Dağ manza&#8203;rası · Sahne kurul&#8203;umu</b>][mv-title]
+
+</div><a href="https://x.com/niramayo2096"><div><sub>@niramayo2096</sub></div></a><a href="../usecases/tr/995.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-998"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d1a367e13bf8ec.gif" alt="№ 998" width="100%">][mv-preview]
+
+<div>
+
+[<b>Demir&#8203;yolu · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/sakatayasha"><div><sub>@sakatayasha</sub></div></a><a href="../usecases/tr/998.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1008"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ada6f39f9fc9de.gif" alt="№ 1008" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kent manza&#8203;rası · Ters harek&#8203;et</b>][mv-title]
+
+</div><a href="https://x.com/du_zt523523523"><div><sub>@du_zt523523523</sub></div></a><a href="../usecases/tr/1008.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1009"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9af2b1a5756fe1.gif" alt="№ 1009" width="100%">][mv-preview]
+
+<div>
+
+[<b>Araba&#8203;da · Özçek&#8203;im kadra&#8203;jı</b>][mv-title]
+
+</div><a href="https://x.com/sxnjibz"><div><sub>@sxnjibz</sub></div></a><a href="../usecases/tr/1009.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1014"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/7a79b0d9c2b1ec.gif" alt="№ 1014" width="100%">][mv-preview]
+
+<div>
+
+[<b>Anime sahne&#8203;si · Dövüş tempo&#8203;su</b>][mv-title]
+
+</div><a href="https://x.com/ItsAIAndy"><div><sub>@ItsAIAndy</sub></div></a><a href="../usecases/tr/1014.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1021"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b7daa363625d3c.gif" alt="№ 1021" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kadra&#8203;jda bir yüz · Açı değiş&#8203;imi</b>][mv-title]
+
+</div><a href="https://x.com/grankovsky"><div><sub>@grankovsky</sub></div></a><a href="../usecases/tr/1021.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1023"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/9bc46e879c0f9c.gif" alt="№ 1023" width="100%">][mv-preview]
+
+<div>
+
+[<b>Köpek sahne&#8203;si · Ürün odağı</b>][mv-title]
+
+</div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/tr/1023.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1027"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/21bc54429a6f6d.gif" alt="№ 1027" width="100%">][mv-preview]
+
+<div>
+
+[<b>Fabri&#8203;kada · Adım adım</b>][mv-title]
+
+</div><a href="https://x.com/petermdenton"><div><sub>@petermdenton</sub></div></a><a href="../usecases/tr/1027.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1029"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/615ec4e72dae7b.gif" alt="№ 1029" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kedil&#8203;er · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/ItsAIAndy"><div><sub>@ItsAIAndy</sub></div></a><a href="../usecases/tr/1029.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1030"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d46e4ae2e258f6.gif" alt="№ 1030" width="100%">][mv-preview]
+
+<div>
+
+[<b>Yarat&#8203;ıkla karşı&#8203;laşma · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/marcvs"><div><sub>@marcvs</sub></div></a><a href="../usecases/tr/1030.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1037"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/73e8b5b3f4f15c.gif" alt="№ 1037" width="100%">][mv-preview]
+
+<div>
+
+[<b>Oyun sahne&#8203;si · Yan yana · 10 saniye</b>][mv-title]
+
+</div><a href="https://x.com/neoginesis2"><div><sub>@neoginesis2</sub></div></a><a href="../usecases/tr/1037.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1038"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/05b26d4ec82806.gif" alt="№ 1038" width="100%">][mv-preview]
+
+<div>
+
+[<b>Alevl&#8203;er · Açı değiş&#8203;imi</b>][mv-title]
+
+</div><a href="https://x.com/directedbywhite"><div><sub>@directedbywhite</sub></div></a><a href="../usecases/tr/1038.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1041"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/180ff0caad8a3e.gif" alt="№ 1041" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kadra&#8203;jda bir yüz · Dönüş&#8203;üm</b>][mv-title]
+
+</div><a href="https://x.com/PCasino73066"><div><sub>@PCasino73066</sub></div></a><a href="../usecases/tr/1041.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1045"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/c6199e56455334.gif" alt="№ 1045" width="100%">][mv-preview]
+
+<div>
+
+[<b>Tilki karak&#8203;teri · Dönüş&#8203;üm</b>][mv-title]
+
+</div><a href="https://x.com/SnezhBearWolf"><div><sub>@SnezhBearWolf</sub></div></a><a href="../usecases/tr/1045.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1046"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cc74acf5872fb0.gif" alt="№ 1046" width="100%">][mv-preview]
+
+<div>
+
+[<b>Yakın planda güzel&#8203;lik · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/LinkModel_ai"><div><sub>@LinkModel_ai</sub></div></a><a href="../usecases/tr/1046.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1047"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/dcc7d545acc492.gif" alt="№ 1047" width="100%">][mv-preview]
+
+<div>
+
+[<b>Anaht&#8203;ar · Temas nokta&#8203;sı</b>][mv-title]
+
+</div><a href="https://x.com/Leo_clipsAI"><div><sub>@Leo_clipsAI</sub></div></a><a href="../usecases/tr/1047.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1048"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/582248a6ba7e90.gif" alt="№ 1048" width="100%">][mv-preview]
+
+<div>
+
+[<b>Zırhlı savaş&#8203;çı · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/ItsAIAndy"><div><sub>@ItsAIAndy</sub></div></a><a href="../usecases/tr/1048.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1052"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cca14ef6e86432.gif" alt="№ 1052" width="100%">][mv-preview]
+
+<div>
+
+[<b>Telef&#8203;onda · Ağlam&#8203;ak üzere</b>][mv-title]
+
+</div><a href="https://x.com/EZheng66099"><div><sub>@EZheng66099</sub></div></a><a href="../usecases/tr/1052.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1053"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/91be0eb59437a5.gif" alt="№ 1053" width="100%">][mv-preview]
+
+<div>
+
+[<b>Yarat&#8203;ıkla karşı&#8203;laşma · Koval&#8203;amaca</b>][mv-title]
+
+</div><a href="https://x.com/newmediapioneer"><div><sub>@newmediapioneer</sub></div></a><a href="../usecases/tr/1053.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1057"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b1de40876d6c35.gif" alt="№ 1057" width="100%">][mv-preview]
+
+<div>
+
+[<b>Evlen&#8203;me tekli&#8203;fi · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/neuro_ver_ai"><div><sub>@neuro_ver_ai</sub></div></a><a href="../usecases/tr/1057.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1058"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0d9bb0bbfaf0ac.gif" alt="№ 1058" width="100%">][mv-preview]
+
+<div>
+
+[<b>Orman&#8203;da · Dönüş&#8203;üm</b>][mv-title]
+
+</div><a href="https://x.com/analyticsnerd"><div><sub>@analyticsnerd</sub></div></a><a href="../usecases/tr/1058.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1069"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/cbee234a87f7db.gif" alt="№ 1069" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kent manza&#8203;rası · Dönüş&#8203;üm</b>][mv-title]
+
+</div><a href="https://x.com/Manto_ai"><div><sub>@Manto_ai</sub></div></a><a href="../usecases/tr/1069.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1071"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/578bda8b52dda5.gif" alt="№ 1071" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kıyaf&#8203;et · Dönüş&#8203;üm</b>][mv-title]
+
+</div><a href="https://x.com/dhizign"><div><sub>@dhizign</sub></div></a><a href="../usecases/tr/1071.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1073"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/187cb257cad1e7.gif" alt="№ 1073" width="100%">][mv-preview]
+
+<div>
+
+[<b>Uçan çörek · Düşüş harek&#8203;eti</b>][mv-title]
+
+</div><a href="https://x.com/openclipsai"><div><sub>@openclipsai</sub></div></a><a href="../usecases/tr/1073.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1076"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5d77c671f417d9.gif" alt="№ 1076" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kedil&#8203;er · Yan yana · 60 saniye</b>][mv-title]
+
+</div><a href="https://x.com/ItsAIAndy"><div><sub>@ItsAIAndy</sub></div></a><a href="../usecases/tr/1076.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1094"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0c050b2fd64477.gif" alt="№ 1094" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kadra&#8203;jda bir yüz · Dönüş&#8203;üm · 15 saniye</b>][mv-title]
+
+</div><a href="https://x.com/iambiluchan"><div><sub>@iambiluchan</sub></div></a><a href="../usecases/tr/1094.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1099"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a74f4269d75459.gif" alt="№ 1099" width="100%">][mv-preview]
+
+<div>
+
+[<b>Maskot · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/Mesugaki2sideup"><div><sub>@Mesugaki2sideup</sub></div></a><a href="../usecases/tr/1099.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1102"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ec1bb46b48f03d.gif" alt="№ 1102" width="100%">][mv-preview]
+
+<div>
+
+[<b>Çizgi çizim · Dans adıml&#8203;arı</b>][mv-title]
+
+</div><a href="https://x.com/yo4e"><div><sub>@yo4e</sub></div></a><a href="../usecases/tr/1102.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1113"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/3dbc257fc3021d.gif" alt="№ 1113" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kış sahne&#8203;si · Konuş&#8203;ma</b>][mv-title]
+
+</div><a href="https://x.com/NalandaJay"><div><sub>@NalandaJay</sub></div></a><a href="../usecases/tr/1113.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1114"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f9c10fb6dc3362.gif" alt="№ 1114" width="100%">][mv-preview]
+
+<div>
+
+[<b>Buz pisti · Açı değiş&#8203;imi</b>][mv-title]
+
+</div><a href="https://x.com/marulimoai"><div><sub>@marulimoai</sub></div></a><a href="../usecases/tr/1114.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1136"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/68ebe02c28377e.gif" alt="№ 1136" width="100%">][mv-preview]
+
+<div>
+
+[<b>Yatak başı · Konuş&#8203;ma</b>][mv-title]
+
+</div><a href="https://x.com/yesfazalx"><div><sub>@yesfazalx</sub></div></a><a href="../usecases/tr/1136.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1166"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/644c5c51b01398.gif" alt="№ 1166" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kedil&#8203;er · Yemek hazır&#8203;lığı</b>][mv-title]
+
+</div><a href="https://x.com/ItsAIAndy"><div><sub>@ItsAIAndy</sub></div></a><a href="../usecases/tr/1166.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1168"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f83ee7dd7fd6e5.gif" alt="№ 1168" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kadra&#8203;jda bir yüz · Dönüş&#8203;üm · 10 saniye</b>][mv-title]
+
+</div><a href="https://x.com/allforbigfire"><div><sub>@allforbigfire</sub></div></a><a href="../usecases/tr/1168.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1173"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/d31f52a582455d.gif" alt="№ 1173" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sokak sahne&#8203;si · Koval&#8203;amaca</b>][mv-title]
+
+</div><a href="https://x.com/prombt_ai"><div><sub>@prombt_ai</sub></div></a><a href="../usecases/tr/1173.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1175"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/40cadb2d5eda2b.gif" alt="№ 1175" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kıyaf&#8203;et · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/ArmandasPuckus"><div><sub>@ArmandasPuckus</sub></div></a><a href="../usecases/tr/1175.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1176"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/0e5c1bcbecc183.gif" alt="№ 1176" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sokak sahne&#8203;si · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/SUOHA_AI"><div><sub>@SUOHA_AI</sub></div></a><a href="../usecases/tr/1176.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1181"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/e6f0ab8e08fb2d.gif" alt="№ 1181" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kale surla&#8203;rı · Küçük harek&#8203;etler</b>][mv-title]
+
+</div><a href="https://x.com/He_Lennn"><div><sub>@He_Lennn</sub></div></a><a href="../usecases/tr/1181.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1186"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/b00625ddeffc74.gif" alt="№ 1186" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kedil&#8203;er · İlk lokma</b>][mv-title]
+
+</div><a href="https://x.com/ItsAIAndy"><div><sub>@ItsAIAndy</sub></div></a><a href="../usecases/tr/1186.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1187"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/ac5a22cb81f8c4.gif" alt="№ 1187" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kadra&#8203;jda bir yüz · Yan yana · 45.2 saniye</b>][mv-title]
+
+</div><a href="https://x.com/enhance_ai_art"><div><sub>@enhance_ai_art</sub></div></a><a href="../usecases/tr/1187.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1188"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/21bd967bc74416.gif" alt="№ 1188" width="100%">][mv-preview]
+
+<div>
+
+[<b>Demir&#8203;yolu · Dönüş&#8203;üm</b>][mv-title]
+
+</div><a href="https://x.com/hiapi_ai"><div><sub>@hiapi_ai</sub></div></a><a href="../usecases/tr/1188.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1192"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/5e61326001a2c2.gif" alt="№ 1192" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kadra&#8203;jda bir yüz · Dönüş&#8203;üm · 30 saniye</b>][mv-title]
+
+</div><a href="https://x.com/mukuarchives"><div><sub>@mukuarchives</sub></div></a><a href="../usecases/tr/1192.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1195"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/230e5ee11d3264.gif" alt="№ 1195" width="100%">][mv-preview]
+
+<div>
+
+[<b>Kent manza&#8203;rası · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/newmediapioneer"><div><sub>@newmediapioneer</sub></div></a><a href="../usecases/tr/1195.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1197"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/80cacd32ee6c26.gif" alt="№ 1197" width="100%">][mv-preview]
+
+<div>
+
+[<b>Sokak sahne&#8203;si · Dönüş&#8203;üm</b>][mv-title]
+
+</div><a href="https://x.com/lopez_gillopez"><div><sub>@lopez_gillopez</sub></div></a><a href="../usecases/tr/1197.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1219"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/1d7341cdaef35c.gif" alt="№ 1219" width="100%">][mv-preview]
+
+<div>
+
+[<b>Koreo&#8203;grafi · Yan yana · 14.1 saniye</b>][mv-title]
+
+</div><a href="https://x.com/yamitukitarou"><div><sub>@yamitukitarou</sub></div></a><a href="../usecases/tr/1219.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1242"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/f7288844e46bf0.gif" alt="№ 1242" width="100%">][mv-preview]
+
+<div>
+
+[<b>Hizme&#8203;tçi kostü&#8203;mü · Poz verme</b>][mv-title]
+
+</div><a href="https://x.com/teion1221"><div><sub>@teion1221</sub></div></a><a href="../usecases/tr/1242.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1244"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/a71cb61d7b2e89.gif" alt="№ 1244" width="100%">][mv-preview]
+
+<div>
+
+[<b>İç mekân · Poz verme</b>][mv-title]
+
+</div><a href="https://x.com/count3to1interr"><div><sub>@count3to1interr</sub></div></a><a href="../usecases/tr/1244.md">Detay</a>
+
+</td><td width="33%" valign="top"><a id="case-1265"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/42b2daa9011084.gif" alt="№ 1265" width="100%">][mv-preview]
+
+<div>
+
+[<b>Zırhlı savaş&#8203;çı · Dönüş&#8203;üm · 20 saniye</b>][mv-title]
+
+</div><a href="https://x.com/jaschua"><div><sub>@jaschua</sub></div></a><a href="../usecases/tr/1265.md">Detay</a>
+
+</td></tr>
+<tr><td width="33%" valign="top"><a id="case-1291"></a>
+
+[<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-muse-video-2-demos/v1/79e718451093fe.gif" alt="№ 1291" width="100%">][mv-preview]
+
+<div>
+
+[<b>Açık deniz · Yan yana</b>][mv-title]
+
+</div><a href="https://x.com/HeyOpenAI"><div><sub>@HeyOpenAI</sub></div></a><a href="../usecases/tr/1291.md">Detay</a>
+
+</td><td width="33%" valign="top"></td><td width="33%" valign="top"></td></tr>
 </table>
 
 [← 🏛️ Belgeseller ve tarihî canlandırmalar](gallery-documentary-tr.md) · [Galeriye dön](../README_tr.md#menu) · [🤳 UGC tarzı videolar →](gallery-ugc-tr.md)

@@ -2,6 +2,8 @@
 
 ## 2027-01-02
 
+This first group adds 419 examples in eleven languages, bringing the total to 1,320.
+
 [Case 901](usecases/901.md) follows a white cat across a roof at sunset. The author shares six illustrated guides and a complete prompt for planning the shot.
 
 Four additions bring the collection to 900 cases. Compare [an orange-peeling video and its 3D reconstruction](usecases/897.md), follow [a street football game](usecases/898.md), or listen to [three models read the same line](usecases/899.md). The last comparison includes the original prompt. The [office mockumentary](usecases/900.md) includes the instruction that started the planning session with the directing agent.
